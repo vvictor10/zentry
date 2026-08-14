@@ -1,0 +1,17 @@
+Date,Action,Symbol,Quantity,Price,Fees,Amount,Account Type
+2021-01-04,Transfer,,0,0,0,12000,Taxable Brokerage
+2021-01-05,Buy,SCHD,80,70.00,0,-5600,Taxable Brokerage
+2021-02-10,Buy,AAPL,10,135.00,0,-1350,Roth IRA
+2021-06-15,Buy,MSFT,5,260.00,0,-1300,Taxable Brokerage
+2021-09-30,Qualified Dividend,SCHD,0,0,0,42.00,Taxable Brokerage
+2021-10-01,Reinvest Shares,SCHD,0.55,76.36,0,-42.00,Taxable Brokerage
+2022-03-11,Transfer,,0,0,0,5000,Traditional IRA
+2022-03-14,Buy,BND,60,78.00,0,-4680,Traditional IRA
+2022-08-22,Buy,AAPL,5,165.00,0,-825,Roth IRA
+2023-04-03,Buy,SCHD,25,73.50,0,-1837.50,Taxable Brokerage
+2023-07-03,Sell,MSFT,2,335.00,0,670,Taxable Brokerage
+2023-09-29,Qualified Dividend,SCHD,0,0,0,58.00,Taxable Brokerage
+2023-10-02,Reinvest Shares,SCHD,0.80,72.50,0,-58.00,Taxable Brokerage
+2024-01-12,Buy,BND,25,74.00,0,-1850,Traditional IRA
+2024-05-20,Buy,AAPL,3,190.00,0,-570,Roth IRA
+2024-12-27,Qualified Dividend,BND,0,0,0,31.25,Traditional IRA

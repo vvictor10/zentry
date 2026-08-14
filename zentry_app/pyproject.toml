@@ -1,0 +1,22 @@
+[project]
+name = "zentry_app"
+version = "0.1.0"
+description = "Streamlit presentation layer for Zentry"
+authors = [{name = "Zentry Team"}]
+requires-python = ">=3.10"
+dependencies = [
+    "zentry_core",
+    "zentry_ingestion",
+    "zentry_market_data",
+    "streamlit>=1.30.0",
+    "plotly>=5.18.0",
+    "altair>=5.2.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0.0",
+    "mypy>=1.0.0",
+    "ruff>=0.0.280"
+]

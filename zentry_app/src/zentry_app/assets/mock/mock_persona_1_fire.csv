@@ -1,0 +1,1135 @@
+Date,Action,Symbol,Description,Quantity,Price,Fees,Amount,Account Type
+2016-01-03,Buy,VTI,Recurring FIRE contribution to VTI,9.9845,90.14,0.0,-900.0,Roth IRA
+2016-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.5194,99.57,0.0,-450.0,Roth IRA
+2016-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9312,42.15,0.0,-250.0,Taxable Brokerage
+2016-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,7.546,33.13,0.0,-250.0,Roth IRA
+2016-01-09,Buy,BND,Recurring FIRE contribution to BND,1.2883,77.62,0.0,-100.0,Traditional 401k
+2016-02-03,Buy,VTI,Recurring FIRE contribution to VTI,9.7671,92.53,0.0,-903.75,Roth IRA
+2016-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.355,103.76,0.0,-451.87,Roth IRA
+2016-02-06,Buy,VGT,Recurring FIRE contribution to VGT,2.8417,106.01,0.0,-301.25,Taxable Brokerage
+2016-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.4915,43.14,0.0,-150.62,Taxable Brokerage
+2016-03-03,Buy,VTI,Recurring FIRE contribution to VTI,9.5627,94.9,0.0,-907.5,Roth IRA
+2016-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.2033,107.95,0.0,-453.75,Roth IRA
+2016-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7331,43.97,0.0,-252.08,Taxable Brokerage
+2016-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,7.111,35.45,0.0,-252.08,Roth IRA
+2016-03-09,Buy,BND,Recurring FIRE contribution to BND,1.2852,78.46,0.0,-100.84,Traditional 401k
+2016-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,0.47,Taxable Brokerage
+2016-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1.62,Roth IRA
+2016-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,2.13,Roth IRA
+2016-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,0.65,Roth IRA
+2016-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,0.56,Taxable Brokerage
+2016-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,11.89,Roth IRA
+2016-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.1245,95.47,0.0,-11.89,Roth IRA
+2016-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,3.73,Taxable Brokerage
+2016-04-03,Buy,VTI,Recurring FIRE contribution to VTI,9.7616,93.35,0.0,-911.25,Roth IRA
+2016-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.3492,104.76,0.0,-455.62,Roth IRA
+2016-04-06,Buy,VGT,Recurring FIRE contribution to VGT,2.8332,107.21,0.0,-303.75,Taxable Brokerage
+2016-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.5205,43.14,0.0,-151.87,Taxable Brokerage
+2016-05-03,Buy,VTI,Recurring FIRE contribution to VTI,9.5531,95.78,0.0,-915.0,Roth IRA
+2016-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.1946,109.07,0.0,-457.51,Roth IRA
+2016-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7818,43.96,0.0,-254.17,Taxable Brokerage
+2016-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,7.0897,35.85,0.0,-254.17,Roth IRA
+2016-05-09,Buy,BND,Recurring FIRE contribution to BND,1.2956,78.47,0.0,-101.67,Traditional 401k
+2016-06-03,Buy,VTI,Recurring FIRE contribution to VTI,9.7532,94.2,0.0,-918.75,Roth IRA
+2016-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.3423,105.79,0.0,-459.37,Roth IRA
+2016-06-06,Buy,VGT,Recurring FIRE contribution to VGT,2.8239,108.45,0.0,-306.25,Taxable Brokerage
+2016-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.5495,43.14,0.0,-153.13,Taxable Brokerage
+2016-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,1.37,Taxable Brokerage
+2016-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2.42,Roth IRA
+2016-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,4.15,Roth IRA
+2016-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,0.96,Roth IRA
+2016-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,1.63,Taxable Brokerage
+2016-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,23.51,Roth IRA
+2016-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.2481,94.77,0.0,-23.51,Roth IRA
+2016-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,5.46,Taxable Brokerage
+2016-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.1266,43.14,0.0,-5.46,Taxable Brokerage
+2016-07-03,Buy,VTI,Recurring FIRE contribution to VTI,9.5428,96.67,0.0,-922.5,Roth IRA
+2016-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.186,110.19,0.0,-461.26,Roth IRA
+2016-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8292,43.96,0.0,-256.25,Taxable Brokerage
+2016-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,7.069,36.25,0.0,-256.25,Roth IRA
+2016-07-09,Buy,BND,Recurring FIRE contribution to BND,1.3061,78.48,0.0,-102.5,Traditional 401k
+2016-08-03,Buy,VTI,Recurring FIRE contribution to VTI,9.3372,99.2,0.0,-926.25,Roth IRA
+2016-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.0374,114.71,0.0,-463.13,Roth IRA
+2016-08-06,Buy,VGT,Recurring FIRE contribution to VGT,2.5837,119.5,0.0,-308.75,Taxable Brokerage
+2016-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.3328,46.32,0.0,-154.38,Taxable Brokerage
+2016-09-03,Buy,VTI,Recurring FIRE contribution to VTI,9.5306,97.58,0.0,-930.0,Roth IRA
+2016-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.1764,111.34,0.0,-465.0,Roth IRA
+2016-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8766,43.96,0.0,-258.34,Taxable Brokerage
+2016-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,7.0448,36.67,0.0,-258.33,Roth IRA
+2016-09-09,Buy,BND,Recurring FIRE contribution to BND,1.3165,78.49,0.0,-103.33,Traditional 401k
+2016-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,1.87,Taxable Brokerage
+2016-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,4.08,Roth IRA
+2016-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,6.46,Roth IRA
+2016-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.0576,112.21,0.0,-6.46,Roth IRA
+2016-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,1.65,Roth IRA
+2016-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,2.25,Taxable Brokerage
+2016-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,36.21,Roth IRA
+2016-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.3688,98.17,0.0,-36.21,Roth IRA
+2016-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,9.31,Taxable Brokerage
+2016-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.2113,44.06,0.0,-9.31,Taxable Brokerage
+2016-10-03,Buy,VTI,Recurring FIRE contribution to VTI,9.3263,100.12,0.0,-933.75,Roth IRA
+2016-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.0279,115.91,0.0,-466.87,Roth IRA
+2016-10-06,Buy,VGT,Recurring FIRE contribution to VGT,2.5727,120.98,0.0,-311.25,Taxable Brokerage
+2016-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.3576,46.35,0.0,-155.62,Taxable Brokerage
+2016-11-03,Buy,VTI,Recurring FIRE contribution to VTI,9.5207,98.47,0.0,-937.5,Roth IRA
+2016-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.1685,112.45,0.0,-468.75,Roth IRA
+2016-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9253,43.95,0.0,-260.42,Taxable Brokerage
+2016-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,7.025,37.07,0.0,-260.42,Roth IRA
+2016-11-09,Buy,BND,Recurring FIRE contribution to BND,1.327,78.5,0.0,-104.17,Traditional 401k
+2016-12-03,Buy,VTI,Recurring FIRE contribution to VTI,9.3147,101.05,0.0,-941.25,Roth IRA
+2016-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.0187,117.11,0.0,-470.63,Roth IRA
+2016-12-06,Buy,VGT,Recurring FIRE contribution to VGT,2.5623,122.45,0.0,-313.75,Taxable Brokerage
+2016-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.3824,46.38,0.0,-156.88,Taxable Brokerage
+2016-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,2.88,Taxable Brokerage
+2016-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,4.94,Roth IRA
+2016-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,8.95,Roth IRA
+2016-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.0758,118.02,0.0,-8.95,Roth IRA
+2016-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,2.07,Roth IRA
+2016-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,3.5,Taxable Brokerage
+2016-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,49.67,Roth IRA
+2016-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.4886,101.66,0.0,-49.67,Roth IRA
+2016-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,11.44,Taxable Brokerage
+2016-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.2542,45.0,0.0,-11.44,Taxable Brokerage
+2017-01-03,Buy,VTI,Recurring FIRE contribution to VTI,9.4623,99.87,0.0,-945.0,Roth IRA
+2017-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,4.1256,114.53,0.0,-472.5,Roth IRA
+2017-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9443,44.16,0.0,-262.5,Taxable Brokerage
+2017-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.9555,37.74,0.0,-262.5,Roth IRA
+2017-01-09,Buy,BND,Recurring FIRE contribution to BND,1.3357,78.61,0.0,-105.0,Traditional 401k
+2017-02-03,Buy,VTI,Recurring FIRE contribution to VTI,9.2543,102.52,0.0,-948.75,Roth IRA
+2017-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.9753,119.33,0.0,-474.37,Roth IRA
+2017-02-06,Buy,VGT,Recurring FIRE contribution to VGT,2.5254,125.23,0.0,-316.26,Taxable Brokerage
+2017-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.3795,46.79,0.0,-158.13,Taxable Brokerage
+2017-03-03,Buy,VTI,Recurring FIRE contribution to VTI,9.0619,105.11,0.0,-952.5,Roth IRA
+2017-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.8379,124.09,0.0,-476.25,Roth IRA
+2017-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7443,46.06,0.0,-264.58,Taxable Brokerage
+2017-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.5556,40.36,0.0,-264.58,Roth IRA
+2017-03-09,Buy,BND,Recurring FIRE contribution to BND,1.3321,79.45,0.0,-105.84,Traditional 401k
+2017-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,3.5,Taxable Brokerage
+2017-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,6.67,Roth IRA
+2017-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.0839,79.49,0.0,-6.67,Roth IRA
+2017-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,11.73,Roth IRA
+2017-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.0938,125.06,0.0,-11.73,Roth IRA
+2017-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,2.86,Roth IRA
+2017-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,4.34,Taxable Brokerage
+2017-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,64.15,Roth IRA
+2017-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.6066,105.75,0.0,-64.15,Roth IRA
+2017-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,15.65,Taxable Brokerage
+2017-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.339,46.17,0.0,-15.65,Taxable Brokerage
+2017-04-03,Buy,VTI,Recurring FIRE contribution to VTI,9.2481,103.4,0.0,-956.25,Roth IRA
+2017-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.9695,120.45,0.0,-478.13,Roth IRA
+2017-04-06,Buy,VGT,Recurring FIRE contribution to VGT,2.5178,126.6,0.0,-318.75,Taxable Brokerage
+2017-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.4069,46.78,0.0,-159.37,Taxable Brokerage
+2017-05-03,Buy,VTI,Recurring FIRE contribution to VTI,9.0489,106.09,0.0,-960.0,Roth IRA
+2017-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.8281,125.39,0.0,-480.01,Roth IRA
+2017-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7895,46.06,0.0,-266.66,Taxable Brokerage
+2017-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.5327,40.82,0.0,-266.66,Roth IRA
+2017-05-09,Buy,BND,Recurring FIRE contribution to BND,1.3424,79.46,0.0,-106.67,Traditional 401k
+2017-06-03,Buy,VTI,Recurring FIRE contribution to VTI,9.2357,104.35,0.0,-963.75,Roth IRA
+2017-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.9615,121.64,0.0,-481.88,Roth IRA
+2017-06-06,Buy,VGT,Recurring FIRE contribution to VGT,2.5082,128.08,0.0,-321.25,Taxable Brokerage
+2017-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.4329,46.79,0.0,-160.63,Taxable Brokerage
+2017-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,4.35,Taxable Brokerage
+2017-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,7.48,Roth IRA
+2017-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.0946,79.08,0.0,-7.48,Roth IRA
+2017-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,13.66,Roth IRA
+2017-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.1114,122.59,0.0,-13.66,Roth IRA
+2017-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,3.16,Roth IRA
+2017-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,5.37,Taxable Brokerage
+2017-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0416,129.16,0.0,-5.37,Taxable Brokerage
+2017-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,75.97,Roth IRA
+2017-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.7237,104.98,0.0,-75.97,Roth IRA
+2017-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,17.22,Taxable Brokerage
+2017-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.3811,45.19,0.0,-17.22,Taxable Brokerage
+2017-07-03,Buy,VTI,Recurring FIRE contribution to VTI,9.0353,107.08,0.0,-967.5,Roth IRA
+2017-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.8187,126.68,0.0,-483.75,Roth IRA
+2017-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.836,46.05,0.0,-268.75,Taxable Brokerage
+2017-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.5104,41.28,0.0,-268.75,Roth IRA
+2017-07-09,Buy,BND,Recurring FIRE contribution to BND,1.3527,79.47,0.0,-107.5,Traditional 401k
+2017-08-03,Buy,VTI,Recurring FIRE contribution to VTI,8.84,109.87,0.0,-971.25,Roth IRA
+2017-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.6826,131.87,0.0,-485.62,Roth IRA
+2017-08-06,Buy,VGT,Recurring FIRE contribution to VGT,2.295,141.07,0.0,-323.76,Taxable Brokerage
+2017-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.2227,50.23,0.0,-161.88,Taxable Brokerage
+2017-09-03,Buy,VTI,Recurring FIRE contribution to VTI,9.0203,108.09,0.0,-975.0,Roth IRA
+2017-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.8083,128.01,0.0,-487.5,Roth IRA
+2017-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8813,46.05,0.0,-270.83,Taxable Brokerage
+2017-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.4855,41.76,0.0,-270.83,Roth IRA
+2017-09-09,Buy,BND,Recurring FIRE contribution to BND,1.363,79.48,0.0,-108.33,Traditional 401k
+2017-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,4.98,Taxable Brokerage
+2017-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,9.25,Roth IRA
+2017-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.1163,79.52,0.0,-9.25,Roth IRA
+2017-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,16.56,Roth IRA
+2017-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.1284,129.01,0.0,-16.56,Roth IRA
+2017-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,3.99,Roth IRA
+2017-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,6.26,Taxable Brokerage
+2017-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0456,137.29,0.0,-6.26,Taxable Brokerage
+2017-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,91.12,Roth IRA
+2017-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.838,108.74,0.0,-91.12,Roth IRA
+2017-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,21.51,Taxable Brokerage
+2017-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.466,46.16,0.0,-21.51,Taxable Brokerage
+2017-10-03,Buy,VTI,Recurring FIRE contribution to VTI,8.8255,110.9,0.0,-978.75,Roth IRA
+2017-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.6726,133.25,0.0,-489.37,Roth IRA
+2017-10-06,Buy,VGT,Recurring FIRE contribution to VGT,2.2842,142.83,0.0,-326.25,Taxable Brokerage
+2017-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.2456,50.26,0.0,-163.12,Taxable Brokerage
+2017-11-03,Buy,VTI,Recurring FIRE contribution to VTI,9.0072,109.08,0.0,-982.51,Roth IRA
+2017-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.7996,129.29,0.0,-491.25,Roth IRA
+2017-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9278,46.04,0.0,-272.92,Taxable Brokerage
+2017-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.4642,42.22,0.0,-272.92,Roth IRA
+2017-11-09,Buy,BND,Recurring FIRE contribution to BND,1.3733,79.49,0.0,-109.16,Traditional 401k
+2017-12-03,Buy,VTI,Recurring FIRE contribution to VTI,8.8113,111.93,0.0,-986.25,Roth IRA
+2017-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.6628,134.63,0.0,-493.12,Roth IRA
+2017-12-06,Buy,VGT,Recurring FIRE contribution to VGT,2.2738,144.58,0.0,-328.75,Taxable Brokerage
+2017-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.2685,50.29,0.0,-164.37,Taxable Brokerage
+2017-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,6.15,Taxable Brokerage
+2017-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.1219,50.47,0.0,-6.15,Taxable Brokerage
+2017-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,10.18,Roth IRA
+2017-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.1273,79.96,0.0,-10.18,Roth IRA
+2017-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,19.68,Roth IRA
+2017-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.145,135.68,0.0,-19.68,Roth IRA
+2017-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,4.53,Roth IRA
+2017-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,7.81,Taxable Brokerage
+2017-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0536,145.8,0.0,-7.81,Taxable Brokerage
+2017-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,107.1,Roth IRA
+2017-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,0.9512,112.6,0.0,-107.1,Roth IRA
+2017-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,23.99,Taxable Brokerage
+2017-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.5089,47.14,0.0,-23.99,Taxable Brokerage
+2018-01-03,Buy,VTI,Recurring FIRE contribution to VTI,8.9487,110.63,0.0,-989.99,Roth IRA
+2018-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.7591,131.68,0.0,-495.0,Roth IRA
+2018-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9447,46.26,0.0,-275.0,Taxable Brokerage
+2018-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.3983,42.98,0.0,-275.0,Roth IRA
+2018-01-09,Buy,BND,Recurring FIRE contribution to BND,1.3819,79.6,0.0,-110.0,Traditional 401k
+2018-02-03,Buy,VTI,Recurring FIRE contribution to VTI,8.7509,113.56,0.0,-993.75,Roth IRA
+2018-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.6218,137.19,0.0,-496.87,Roth IRA
+2018-02-06,Buy,VGT,Recurring FIRE contribution to VGT,2.2403,147.86,0.0,-331.25,Taxable Brokerage
+2018-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.2642,50.74,0.0,-165.63,Taxable Brokerage
+2018-03-03,Buy,VTI,Recurring FIRE contribution to VTI,8.5674,116.43,0.0,-997.5,Roth IRA
+2018-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.4963,142.65,0.0,-498.75,Roth IRA
+2018-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7427,48.25,0.0,-277.09,Taxable Brokerage
+2018-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.0301,45.95,0.0,-277.08,Roth IRA
+2018-03-09,Buy,BND,Recurring FIRE contribution to BND,1.3777,80.45,0.0,-110.84,Traditional 401k
+2018-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,6.93,Taxable Brokerage
+2018-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.1315,52.71,0.0,-6.93,Taxable Brokerage
+2018-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,12.03,Roth IRA
+2018-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.1495,80.49,0.0,-12.03,Roth IRA
+2018-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,23.2,Roth IRA
+2018-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.1614,143.76,0.0,-23.2,Roth IRA
+2018-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,5.48,Roth IRA
+2018-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.1185,46.24,0.0,-5.48,Roth IRA
+2018-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,8.98,Taxable Brokerage
+2018-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0575,156.22,0.0,-8.98,Taxable Brokerage
+2018-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,124.49,Roth IRA
+2018-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.0628,117.13,0.0,-124.49,Roth IRA
+2018-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,28.71,Taxable Brokerage
+2018-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.5937,48.36,0.0,-28.71,Taxable Brokerage
+2018-04-03,Buy,VTI,Recurring FIRE contribution to VTI,8.7415,114.54,0.0,-1001.25,Roth IRA
+2018-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.6151,138.48,0.0,-500.62,Roth IRA
+2018-04-06,Buy,VGT,Recurring FIRE contribution to VGT,2.2324,149.5,0.0,-333.74,Taxable Brokerage
+2018-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.2888,50.74,0.0,-166.87,Taxable Brokerage
+2018-04-19,Buy,QQQ,Volatility buy during 2018 drawdown QQQ,5.7451,139.25,0.0,-800.01,Roth IRA
+2018-04-19,Buy,VTI,Volatility buy during 2018 drawdown VTI,6.9541,115.04,0.0,-800.0,Roth IRA
+2018-05-03,Buy,VTI,Recurring FIRE contribution to VTI,8.5517,117.52,0.0,-1005.0,Roth IRA
+2018-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.486,144.15,0.0,-502.51,Roth IRA
+2018-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7858,48.25,0.0,-279.16,Taxable Brokerage
+2018-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.0062,46.48,0.0,-279.17,Roth IRA
+2018-05-09,Buy,BND,Recurring FIRE contribution to BND,1.3879,80.46,0.0,-111.67,Traditional 401k
+2018-05-19,Buy,QQQ,Volatility buy during 2018 drawdown QQQ,5.5191,144.95,0.0,-799.99,Roth IRA
+2018-05-19,Buy,VTI,Volatility buy during 2018 drawdown VTI,6.7779,118.03,0.0,-800.0,Roth IRA
+2018-06-03,Buy,VTI,Recurring FIRE contribution to VTI,8.727,115.59,0.0,-1008.75,Roth IRA
+2018-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.6063,139.86,0.0,-504.38,Roth IRA
+2018-06-06,Buy,VGT,Recurring FIRE contribution to VGT,2.2231,151.25,0.0,-336.24,Taxable Brokerage
+2018-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.3128,50.75,0.0,-168.12,Taxable Brokerage
+2018-06-19,Buy,QQQ,Volatility buy during 2018 drawdown QQQ,5.6883,140.64,0.0,-800.0,Roth IRA
+2018-06-19,Buy,VTI,Volatility buy during 2018 drawdown VTI,6.8906,116.1,0.0,-800.0,Roth IRA
+2018-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,7.71,Taxable Brokerage
+2018-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.1514,50.93,0.0,-7.71,Taxable Brokerage
+2018-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,12.85,Roth IRA
+2018-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.1605,80.08,0.0,-12.85,Roth IRA
+2018-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,28.6,Roth IRA
+2018-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.2029,140.95,0.0,-28.6,Roth IRA
+2018-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,5.76,Roth IRA
+2018-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.126,45.72,0.0,-5.76,Roth IRA
+2018-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,9.96,Taxable Brokerage
+2018-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0653,152.53,0.0,-9.96,Taxable Brokerage
+2018-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,146.65,Roth IRA
+2018-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.2611,116.29,0.0,-146.65,Roth IRA
+2018-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,30.09,Taxable Brokerage
+2018-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.6356,47.34,0.0,-30.09,Taxable Brokerage
+2018-07-03,Buy,VTI,Recurring FIRE contribution to VTI,8.5364,118.61,0.0,-1012.5,Roth IRA
+2018-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.476,145.64,0.0,-506.24,Roth IRA
+2018-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8302,48.24,0.0,-281.25,Taxable Brokerage
+2018-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.984,47.0,0.0,-281.25,Roth IRA
+2018-07-09,Buy,BND,Recurring FIRE contribution to BND,1.398,80.47,0.0,-112.5,Traditional 401k
+2018-08-03,Buy,VTI,Recurring FIRE contribution to VTI,8.7127,116.64,0.0,-1016.25,Roth IRA
+2018-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.5979,141.23,0.0,-508.13,Roth IRA
+2018-08-06,Buy,VGT,Recurring FIRE contribution to VGT,2.2142,152.99,0.0,-338.75,Taxable Brokerage
+2018-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.3374,50.75,0.0,-169.37,Taxable Brokerage
+2018-09-03,Buy,VTI,Recurring FIRE contribution to VTI,8.5192,119.73,0.0,-1020.0,Roth IRA
+2018-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.4651,147.18,0.0,-509.99,Roth IRA
+2018-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8734,48.24,0.0,-283.33,Taxable Brokerage
+2018-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.9586,47.55,0.0,-283.33,Roth IRA
+2018-09-09,Buy,BND,Recurring FIRE contribution to BND,1.4082,80.48,0.0,-113.33,Traditional 401k
+2018-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,8.52,Taxable Brokerage
+2018-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.1613,52.81,0.0,-8.52,Taxable Brokerage
+2018-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,14.73,Roth IRA
+2018-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.1829,80.53,0.0,-14.73,Roth IRA
+2018-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,32.44,Roth IRA
+2018-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.2187,148.33,0.0,-32.44,Roth IRA
+2018-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,6.74,Roth IRA
+2018-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.1409,47.85,0.0,-6.74,Roth IRA
+2018-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,11.21,Taxable Brokerage
+2018-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0692,162.11,0.0,-11.21,Taxable Brokerage
+2018-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,165.1,Roth IRA
+2018-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.3706,120.46,0.0,-165.1,Roth IRA
+2018-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,34.84,Taxable Brokerage
+2018-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.7204,48.36,0.0,-34.84,Taxable Brokerage
+2018-10-03,Buy,VTI,Recurring FIRE contribution to VTI,8.334,122.84,0.0,-1023.75,Roth IRA
+2018-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.3417,153.18,0.0,-511.88,Roth IRA
+2018-10-06,Buy,VGT,Recurring FIRE contribution to VGT,2.0237,168.63,0.0,-341.26,Taxable Brokerage
+2018-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.1307,54.5,0.0,-170.62,Taxable Brokerage
+2018-11-03,Buy,VTI,Recurring FIRE contribution to VTI,8.5037,120.83,0.0,-1027.5,Roth IRA
+2018-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.4561,148.65,0.0,-513.75,Roth IRA
+2018-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9178,48.23,0.0,-285.42,Taxable Brokerage
+2018-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.9363,48.08,0.0,-285.42,Roth IRA
+2018-11-09,Buy,BND,Recurring FIRE contribution to BND,1.4184,80.49,0.0,-114.17,Traditional 401k
+2018-12-03,Buy,VTI,Recurring FIRE contribution to VTI,8.3179,123.98,0.0,-1031.25,Roth IRA
+2018-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.3316,154.77,0.0,-515.63,Roth IRA
+2018-12-06,Buy,VGT,Recurring FIRE contribution to VGT,2.0136,170.71,0.0,-343.74,Taxable Brokerage
+2018-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.1514,54.54,0.0,-171.88,Taxable Brokerage
+2018-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,9.86,Taxable Brokerage
+2018-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.1802,54.73,0.0,-9.86,Taxable Brokerage
+2018-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,15.73,Roth IRA
+2018-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.1943,80.97,0.0,-15.73,Roth IRA
+2018-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,36.48,Roth IRA
+2018-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.2339,155.98,0.0,-36.48,Roth IRA
+2018-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,7.42,Roth IRA
+2018-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.1483,50.04,0.0,-7.42,Roth IRA
+2018-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,13.13,Taxable Brokerage
+2018-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0763,172.15,0.0,-13.13,Taxable Brokerage
+2018-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,184.28,Roth IRA
+2018-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.4774,124.73,0.0,-184.28,Roth IRA
+2018-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,37.7,Taxable Brokerage
+2018-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.7635,49.38,0.0,-37.7,Taxable Brokerage
+2019-01-03,Buy,VTI,Recurring FIRE contribution to VTI,8.4455,122.55,0.0,-1035.0,Roth IRA
+2019-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.4179,151.41,0.0,-517.5,Roth IRA
+2019-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9327,48.46,0.0,-287.5,Taxable Brokerage
+2019-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.8745,48.94,0.0,-287.5,Roth IRA
+2019-01-09,Buy,BND,Recurring FIRE contribution to BND,1.4268,80.6,0.0,-115.0,Traditional 401k
+2019-02-03,Buy,VTI,Recurring FIRE contribution to VTI,8.2578,125.79,0.0,-1038.75,Roth IRA
+2019-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.293,157.72,0.0,-519.37,Roth IRA
+2019-02-06,Buy,VGT,Recurring FIRE contribution to VGT,1.9833,174.58,0.0,-346.24,Taxable Brokerage
+2019-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.146,55.03,0.0,-173.12,Taxable Brokerage
+2019-03-03,Buy,VTI,Recurring FIRE contribution to VTI,8.4345,123.6,0.0,-1042.5,Roth IRA
+2019-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.4118,152.78,0.0,-521.25,Roth IRA
+2019-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9782,48.44,0.0,-289.58,Taxable Brokerage
+2019-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.8573,49.44,0.0,-289.58,Roth IRA
+2019-03-09,Buy,BND,Recurring FIRE contribution to BND,1.437,80.61,0.0,-115.84,Traditional 401k
+2019-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,10.1,Taxable Brokerage
+2019-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.1897,53.25,0.0,-10.1,Taxable Brokerage
+2019-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,17.52,Roth IRA
+2019-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.2172,80.65,0.0,-17.52,Roth IRA
+2019-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,38.35,Roth IRA
+2019-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.2491,153.98,0.0,-38.35,Roth IRA
+2019-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,8.11,Roth IRA
+2019-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.163,49.75,0.0,-8.11,Roth IRA
+2019-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,13.51,Taxable Brokerage
+2019-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0797,169.42,0.0,-13.51,Taxable Brokerage
+2019-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,196.99,Roth IRA
+2019-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.5843,124.34,0.0,-196.99,Roth IRA
+2019-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,41.26,Taxable Brokerage
+2019-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.8497,48.56,0.0,-41.26,Taxable Brokerage
+2019-04-03,Buy,VTI,Recurring FIRE contribution to VTI,8.246,126.88,0.0,-1046.25,Roth IRA
+2019-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.2858,159.21,0.0,-523.13,Roth IRA
+2019-04-06,Buy,VGT,Recurring FIRE contribution to VGT,1.9756,176.53,0.0,-348.75,Taxable Brokerage
+2019-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.1693,55.02,0.0,-174.37,Taxable Brokerage
+2019-05-03,Buy,VTI,Recurring FIRE contribution to VTI,8.0664,130.17,0.0,-1050.0,Roth IRA
+2019-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.1682,165.71,0.0,-525.0,Roth IRA
+2019-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.771,50.54,0.0,-291.67,Taxable Brokerage
+2019-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.5115,52.92,0.0,-291.67,Roth IRA
+2019-05-09,Buy,BND,Recurring FIRE contribution to BND,1.4318,81.48,0.0,-116.66,Traditional 401k
+2019-06-03,Buy,VTI,Recurring FIRE contribution to VTI,8.2299,128.04,0.0,-1053.76,Roth IRA
+2019-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.2764,160.81,0.0,-526.88,Roth IRA
+2019-06-06,Buy,VGT,Recurring FIRE contribution to VGT,1.9666,178.61,0.0,-351.25,Taxable Brokerage
+2019-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.1909,55.04,0.0,-175.63,Taxable Brokerage
+2019-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,11.53,Taxable Brokerage
+2019-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.2088,55.23,0.0,-11.53,Taxable Brokerage
+2019-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,18.54,Roth IRA
+2019-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.2286,81.09,0.0,-18.54,Roth IRA
+2019-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,42.73,Roth IRA
+2019-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.2637,162.06,0.0,-42.73,Roth IRA
+2019-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,8.85,Roth IRA
+2019-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.17,52.07,0.0,-8.85,Roth IRA
+2019-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,15.6,Taxable Brokerage
+2019-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0866,180.12,0.0,-15.6,Taxable Brokerage
+2019-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,217.51,Roth IRA
+2019-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.6886,128.81,0.0,-217.51,Roth IRA
+2019-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,44.22,Taxable Brokerage
+2019-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.8915,49.6,0.0,-44.22,Taxable Brokerage
+2019-07-03,Buy,VTI,Recurring FIRE contribution to VTI,8.0492,131.38,0.0,-1057.5,Roth IRA
+2019-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.158,167.43,0.0,-528.74,Roth IRA
+2019-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8122,50.54,0.0,-293.75,Taxable Brokerage
+2019-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.4886,53.52,0.0,-293.75,Roth IRA
+2019-07-09,Buy,BND,Recurring FIRE contribution to BND,1.4419,81.49,0.0,-117.5,Traditional 401k
+2019-08-03,Buy,VTI,Recurring FIRE contribution to VTI,8.2134,129.21,0.0,-1061.25,Roth IRA
+2019-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.2676,162.39,0.0,-530.63,Roth IRA
+2019-08-06,Buy,VGT,Recurring FIRE contribution to VGT,1.9579,180.68,0.0,-353.75,Taxable Brokerage
+2019-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.2136,55.04,0.0,-176.88,Taxable Brokerage
+2019-09-03,Buy,VTI,Recurring FIRE contribution to VTI,8.0299,132.63,0.0,-1065.01,Roth IRA
+2019-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.147,169.21,0.0,-532.5,Roth IRA
+2019-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8534,50.54,0.0,-295.83,Taxable Brokerage
+2019-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.4642,54.14,0.0,-295.83,Roth IRA
+2019-09-09,Buy,BND,Recurring FIRE contribution to BND,1.4519,81.5,0.0,-118.33,Traditional 401k
+2019-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,12.51,Taxable Brokerage
+2019-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.2184,57.27,0.0,-12.51,Taxable Brokerage
+2019-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,20.53,Roth IRA
+2019-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.2518,81.54,0.0,-20.53,Roth IRA
+2019-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,47.41,Roth IRA
+2019-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.278,170.53,0.0,-47.41,Roth IRA
+2019-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,10.0,Roth IRA
+2019-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.1836,54.48,0.0,-10.0,Roth IRA
+2019-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,17.23,Taxable Brokerage
+2019-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.09,191.41,0.0,-17.23,Taxable Brokerage
+2019-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,239.09,Roth IRA
+2019-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.7919,133.43,0.0,-239.09,Roth IRA
+2019-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,49.45,Taxable Brokerage
+2019-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,0.9761,50.66,0.0,-49.45,Taxable Brokerage
+2019-10-03,Buy,VTI,Recurring FIRE contribution to VTI,7.855,136.06,0.0,-1068.75,Roth IRA
+2019-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.0347,176.09,0.0,-534.38,Roth IRA
+2019-10-06,Buy,VGT,Recurring FIRE contribution to VGT,1.7895,199.08,0.0,-356.25,Taxable Brokerage
+2019-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.014,59.1,0.0,-178.13,Taxable Brokerage
+2019-11-03,Buy,VTI,Recurring FIRE contribution to VTI,8.0127,133.85,0.0,-1072.5,Roth IRA
+2019-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.1376,170.91,0.0,-536.25,Roth IRA
+2019-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8958,50.53,0.0,-297.91,Taxable Brokerage
+2019-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.4414,54.75,0.0,-297.92,Roth IRA
+2019-11-09,Buy,BND,Recurring FIRE contribution to BND,1.462,81.51,0.0,-119.17,Traditional 401k
+2019-12-03,Buy,VTI,Recurring FIRE contribution to VTI,7.837,137.33,0.0,-1076.26,Roth IRA
+2019-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.0244,177.93,0.0,-538.13,Roth IRA
+2019-12-06,Buy,VGT,Recurring FIRE contribution to VGT,1.78,201.55,0.0,-358.76,Taxable Brokerage
+2019-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.0331,59.14,0.0,-179.38,Taxable Brokerage
+2019-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,14.04,Taxable Brokerage
+2019-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.2366,59.35,0.0,-14.04,Taxable Brokerage
+2019-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,21.61,Roth IRA
+2019-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.2636,81.99,0.0,-21.61,Roth IRA
+2019-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,52.33,Roth IRA
+2019-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.2918,179.32,0.0,-52.33,Roth IRA
+2019-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,10.85,Roth IRA
+2019-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.1904,56.98,0.0,-10.85,Roth IRA
+2019-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,19.57,Taxable Brokerage
+2019-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0963,203.25,0.0,-19.57,Taxable Brokerage
+2019-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,261.48,Roth IRA
+2019-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,1.8926,138.16,0.0,-261.48,Roth IRA
+2019-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,52.71,Taxable Brokerage
+2019-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.0189,51.73,0.0,-52.71,Taxable Brokerage
+2020-01-03,Buy,VTI,Recurring FIRE contribution to VTI,7.9558,135.75,0.0,-1080.0,Roth IRA
+2020-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.102,174.08,0.0,-540.0,Roth IRA
+2020-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.909,50.77,0.0,-300.0,Taxable Brokerage
+2020-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.3831,55.73,0.0,-300.0,Roth IRA
+2020-01-09,Buy,BND,Recurring FIRE contribution to BND,1.4702,81.62,0.0,-120.0,Traditional 401k
+2020-02-03,Buy,VTI,Recurring FIRE contribution to VTI,7.7783,139.33,0.0,-1083.75,Roth IRA
+2020-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.9885,181.32,0.0,-541.87,Roth IRA
+2020-02-06,Buy,VGT,Recurring FIRE contribution to VGT,1.7525,206.13,0.0,-361.24,Taxable Brokerage
+2020-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.0271,59.67,0.0,-180.63,Taxable Brokerage
+2020-03-03,Buy,VTI,Recurring FIRE contribution to VTI,10.1807,106.82,0.0,-1087.5,Roth IRA
+2020-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.9667,137.08,0.0,-543.76,Roth IRA
+2020-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,7.6303,39.59,0.0,-302.08,Taxable Brokerage
+2020-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.8765,43.93,0.0,-302.08,Roth IRA
+2020-03-09,Buy,BND,Recurring FIRE contribution to BND,1.4371,84.08,0.0,-120.83,Traditional 401k
+2020-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,11.07,Taxable Brokerage
+2020-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.2457,45.06,0.0,-11.07,Taxable Brokerage
+2020-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,24.12,Roth IRA
+2020-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.2867,84.12,0.0,-24.12,Roth IRA
+2020-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,42.4,Roth IRA
+2020-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.3069,138.15,0.0,-42.4,Roth IRA
+2020-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,9.1,Roth IRA
+2020-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2058,44.21,0.0,-9.1,Roth IRA
+2020-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,15.51,Taxable Brokerage
+2020-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.0993,156.13,0.0,-15.51,Taxable Brokerage
+2020-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,215.23,Roth IRA
+2020-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.0027,107.47,0.0,-215.23,Roth IRA
+2020-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,44.33,Taxable Brokerage
+2020-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.1172,39.68,0.0,-44.33,Taxable Brokerage
+2020-04-03,Buy,VTI,Recurring FIRE contribution to VTI,9.9521,109.65,0.0,-1091.25,Roth IRA
+2020-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.8201,142.83,0.0,-545.62,Roth IRA
+2020-04-06,Buy,VGT,Recurring FIRE contribution to VGT,2.2363,162.66,0.0,-363.76,Taxable Brokerage
+2020-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.9071,46.55,0.0,-181.88,Taxable Brokerage
+2020-05-03,Buy,VTI,Recurring FIRE contribution to VTI,9.7342,112.49,0.0,-1095.0,Roth IRA
+2020-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.6836,148.63,0.0,-547.49,Roth IRA
+2020-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,7.3648,41.3,0.0,-304.17,Taxable Brokerage
+2020-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.4689,47.02,0.0,-304.17,Roth IRA
+2020-05-09,Buy,BND,Recurring FIRE contribution to BND,1.4317,84.98,0.0,-121.67,Traditional 401k
+2020-06-03,Buy,VTI,Recurring FIRE contribution to VTI,7.7448,141.87,0.0,-1098.75,Roth IRA
+2020-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.9702,184.96,0.0,-549.37,Roth IRA
+2020-06-06,Buy,VGT,Recurring FIRE contribution to VGT,1.7357,211.01,0.0,-366.25,Taxable Brokerage
+2020-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.0674,59.7,0.0,-183.12,Taxable Brokerage
+2020-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,15.97,Taxable Brokerage
+2020-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.2666,59.91,0.0,-15.97,Taxable Brokerage
+2020-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,24.49,Roth IRA
+2020-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.2982,82.12,0.0,-24.49,Roth IRA
+2020-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,60.14,Roth IRA
+2020-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.3226,186.4,0.0,-60.14,Roth IRA
+2020-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,12.68,Roth IRA
+2020-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2138,59.31,0.0,-12.68,Roth IRA
+2020-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,22.62,Taxable Brokerage
+2020-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1063,212.79,0.0,-22.62,Taxable Brokerage
+2020-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,302.49,Roth IRA
+2020-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.1193,142.73,0.0,-302.49,Roth IRA
+2020-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,60.83,Taxable Brokerage
+2020-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.1705,51.97,0.0,-60.83,Taxable Brokerage
+2020-07-03,Buy,VTI,Recurring FIRE contribution to VTI,7.5742,145.56,0.0,-1102.5,Roth IRA
+2020-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.8629,192.55,0.0,-551.25,Roth IRA
+2020-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7838,52.95,0.0,-306.25,Taxable Brokerage
+2020-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.0238,60.96,0.0,-306.25,Roth IRA
+2020-07-09,Buy,BND,Recurring FIRE contribution to BND,1.4845,82.52,0.0,-122.5,Traditional 401k
+2020-08-03,Buy,VTI,Recurring FIRE contribution to VTI,7.7268,143.17,0.0,-1106.25,Roth IRA
+2020-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.9612,186.79,0.0,-553.12,Roth IRA
+2020-08-06,Buy,VGT,Recurring FIRE contribution to VGT,1.7274,213.47,0.0,-368.75,Taxable Brokerage
+2020-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.0878,59.71,0.0,-184.37,Taxable Brokerage
+2020-09-03,Buy,VTI,Recurring FIRE contribution to VTI,7.5536,146.95,0.0,-1110.0,Roth IRA
+2020-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.852,194.6,0.0,-555.0,Roth IRA
+2020-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8231,52.95,0.0,-308.33,Taxable Brokerage
+2020-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.9997,61.67,0.0,-308.33,Roth IRA
+2020-09-09,Buy,BND,Recurring FIRE contribution to BND,1.4944,82.53,0.0,-123.33,Traditional 401k
+2020-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,17.13,Taxable Brokerage
+2020-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.2758,62.12,0.0,-17.13,Taxable Brokerage
+2020-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,26.59,Roth IRA
+2020-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.322,82.57,0.0,-26.59,Roth IRA
+2020-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,65.82,Roth IRA
+2020-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.3356,196.12,0.0,-65.82,Roth IRA
+2020-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,14.05,Roth IRA
+2020-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2264,62.06,0.0,-14.05,Roth IRA
+2020-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,24.72,Taxable Brokerage
+2020-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1093,226.11,0.0,-24.72,Taxable Brokerage
+2020-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,327.68,Roth IRA
+2020-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.2165,147.84,0.0,-327.68,Roth IRA
+2020-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,66.58,Taxable Brokerage
+2020-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.2546,53.07,0.0,-66.58,Taxable Brokerage
+2020-10-03,Buy,VTI,Recurring FIRE contribution to VTI,7.3881,150.75,0.0,-1113.76,Roth IRA
+2020-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.7501,202.49,0.0,-556.87,Roth IRA
+2020-10-06,Buy,VGT,Recurring FIRE contribution to VGT,1.579,235.12,0.0,-371.25,Taxable Brokerage
+2020-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.8959,64.1,0.0,-185.63,Taxable Brokerage
+2020-11-03,Buy,VTI,Recurring FIRE contribution to VTI,7.5354,148.3,0.0,-1117.5,Roth IRA
+2020-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.8424,196.58,0.0,-558.76,Roth IRA
+2020-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8636,52.94,0.0,-310.42,Taxable Brokerage
+2020-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.9778,62.36,0.0,-310.42,Roth IRA
+2020-11-09,Buy,BND,Recurring FIRE contribution to BND,1.5043,82.54,0.0,-124.16,Traditional 401k
+2020-12-03,Buy,VTI,Recurring FIRE contribution to VTI,7.3694,152.15,0.0,-1121.25,Roth IRA
+2020-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.7398,204.62,0.0,-560.62,Roth IRA
+2020-12-06,Buy,VGT,Recurring FIRE contribution to VGT,1.57,238.06,0.0,-373.75,Taxable Brokerage
+2020-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9135,64.14,0.0,-186.87,Taxable Brokerage
+2020-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,18.87,Taxable Brokerage
+2020-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.2931,64.37,0.0,-18.87,Taxable Brokerage
+2020-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,27.74,Roth IRA
+2020-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.3341,83.03,0.0,-27.74,Roth IRA
+2020-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,71.79,Roth IRA
+2020-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.3481,206.22,0.0,-71.79,Roth IRA
+2020-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,15.09,Roth IRA
+2020-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2325,64.9,0.0,-15.09,Roth IRA
+2020-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,27.57,Taxable Brokerage
+2020-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1148,240.06,0.0,-27.57,Taxable Brokerage
+2020-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,353.77,Roth IRA
+2020-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.3112,153.07,0.0,-353.77,Roth IRA
+2020-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,70.3,Taxable Brokerage
+2020-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.297,54.2,0.0,-70.3,Taxable Brokerage
+2021-01-03,Buy,VTI,Recurring FIRE contribution to VTI,7.4791,150.42,0.0,-1125.01,Roth IRA
+2021-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.8093,200.23,0.0,-562.51,Roth IRA
+2021-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8741,53.2,0.0,-312.5,Taxable Brokerage
+2021-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.9228,63.48,0.0,-312.5,Roth IRA
+2021-01-09,Buy,BND,Recurring FIRE contribution to BND,1.5124,82.65,0.0,-125.0,Traditional 401k
+2021-02-03,Buy,VTI,Recurring FIRE contribution to VTI,7.312,154.37,0.0,-1128.75,Roth IRA
+2021-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.7066,208.52,0.0,-564.38,Roth IRA
+2021-02-06,Buy,VGT,Recurring FIRE contribution to VGT,1.5454,243.47,0.0,-376.26,Taxable Brokerage
+2021-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9068,64.72,0.0,-188.13,Taxable Brokerage
+2021-03-03,Buy,VTI,Recurring FIRE contribution to VTI,7.4649,151.71,0.0,-1132.5,Roth IRA
+2021-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.8024,202.06,0.0,-566.25,Roth IRA
+2021-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.9166,53.17,0.0,-314.59,Taxable Brokerage
+2021-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.9046,64.14,0.0,-314.58,Roth IRA
+2021-03-09,Buy,BND,Recurring FIRE contribution to BND,1.5223,82.66,0.0,-125.83,Traditional 401k
+2021-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,18.92,Taxable Brokerage
+2021-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3019,62.66,0.0,-18.92,Taxable Brokerage
+2021-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,29.64,Roth IRA
+2021-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.3584,82.7,0.0,-29.64,Roth IRA
+2021-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,73.43,Roth IRA
+2021-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.3606,203.64,0.0,-73.43,Roth IRA
+2021-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,15.8,Roth IRA
+2021-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2448,64.54,0.0,-15.8,Roth IRA
+2021-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,27.79,Taxable Brokerage
+2021-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1176,236.39,0.0,-27.79,Taxable Brokerage
+2021-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,367.17,Roth IRA
+2021-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.4058,152.62,0.0,-367.17,Roth IRA
+2021-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,73.69,Taxable Brokerage
+2021-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.3826,53.3,0.0,-73.69,Taxable Brokerage
+2021-04-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2968,155.72,0.0,-1136.26,Roth IRA
+2021-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.6988,210.51,0.0,-568.12,Roth IRA
+2021-04-06,Buy,VGT,Recurring FIRE contribution to VGT,1.5383,246.22,0.0,-378.76,Taxable Brokerage
+2021-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9261,64.72,0.0,-189.38,Taxable Brokerage
+2021-05-03,Buy,VTI,Recurring FIRE contribution to VTI,7.1366,159.74,0.0,-1140.0,Roth IRA
+2021-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.6021,219.05,0.0,-569.99,Roth IRA
+2021-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7088,55.47,0.0,-316.67,Taxable Brokerage
+2021-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.6141,68.63,0.0,-316.67,Roth IRA
+2021-05-09,Buy,BND,Recurring FIRE contribution to BND,1.5161,83.55,0.0,-126.67,Traditional 401k
+2021-06-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2781,157.15,0.0,-1143.75,Roth IRA
+2021-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.6893,212.65,0.0,-571.88,Roth IRA
+2021-06-06,Buy,VGT,Recurring FIRE contribution to VGT,1.5301,249.17,0.0,-381.26,Taxable Brokerage
+2021-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9445,64.74,0.0,-190.63,Taxable Brokerage
+2021-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,20.76,Taxable Brokerage
+2021-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3195,64.98,0.0,-20.76,Taxable Brokerage
+2021-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,30.81,Roth IRA
+2021-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.3705,83.16,0.0,-30.81,Roth IRA
+2021-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,79.85,Roth IRA
+2021-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.3726,214.31,0.0,-79.85,Roth IRA
+2021-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,16.93,Roth IRA
+2021-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2507,67.54,0.0,-16.93,Roth IRA
+2021-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,30.88,Taxable Brokerage
+2021-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1229,251.27,0.0,-30.88,Taxable Brokerage
+2021-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,394.94,Roth IRA
+2021-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.498,158.1,0.0,-394.94,Roth IRA
+2021-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,77.52,Taxable Brokerage
+2021-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.424,54.44,0.0,-77.52,Taxable Brokerage
+2021-07-03,Buy,VTI,Recurring FIRE contribution to VTI,7.1172,161.23,0.0,-1147.51,Roth IRA
+2021-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.592,221.35,0.0,-573.74,Roth IRA
+2021-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7474,55.46,0.0,-318.75,Taxable Brokerage
+2021-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.5916,69.42,0.0,-318.75,Roth IRA
+2021-07-09,Buy,BND,Recurring FIRE contribution to BND,1.5258,83.56,0.0,-127.5,Traditional 401k
+2021-08-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2593,158.59,0.0,-1151.25,Roth IRA
+2021-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.6802,214.77,0.0,-575.63,Roth IRA
+2021-08-06,Buy,VGT,Recurring FIRE contribution to VGT,1.5223,252.09,0.0,-383.76,Taxable Brokerage
+2021-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9629,64.76,0.0,-191.88,Taxable Brokerage
+2021-09-03,Buy,VTI,Recurring FIRE contribution to VTI,7.0959,162.77,0.0,-1155.0,Roth IRA
+2021-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.5814,223.72,0.0,-577.51,Roth IRA
+2021-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7839,55.47,0.0,-320.83,Taxable Brokerage
+2021-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.5683,70.23,0.0,-320.83,Roth IRA
+2021-09-09,Buy,BND,Recurring FIRE contribution to BND,1.5356,83.57,0.0,-128.33,Traditional 401k
+2021-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,22.12,Taxable Brokerage
+2021-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3284,67.36,0.0,-22.12,Taxable Brokerage
+2021-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,33.03,Roth IRA
+2021-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.395,83.62,0.0,-33.03,Roth IRA
+2021-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,86.67,Roth IRA
+2021-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.3844,225.47,0.0,-86.67,Roth IRA
+2021-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,18.52,Roth IRA
+2021-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2621,70.67,0.0,-18.52,Roth IRA
+2021-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,33.53,Taxable Brokerage
+2021-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1256,266.97,0.0,-33.53,Taxable Brokerage
+2021-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,424.03,Roth IRA
+2021-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.5893,163.76,0.0,-424.03,Roth IRA
+2021-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,83.82,Taxable Brokerage
+2021-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.5076,55.6,0.0,-83.82,Taxable Brokerage
+2021-10-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2408,160.03,0.0,-1158.75,Roth IRA
+2021-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.6714,216.88,0.0,-579.37,Roth IRA
+2021-10-06,Buy,VGT,Recurring FIRE contribution to VGT,1.5148,254.99,0.0,-386.26,Taxable Brokerage
+2021-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9822,64.76,0.0,-193.13,Taxable Brokerage
+2021-11-03,Buy,VTI,Recurring FIRE contribution to VTI,7.0763,164.28,0.0,-1162.49,Roth IRA
+2021-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.5719,226.0,0.0,-581.25,Roth IRA
+2021-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8225,55.46,0.0,-322.92,Taxable Brokerage
+2021-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.5475,71.01,0.0,-322.92,Roth IRA
+2021-11-09,Buy,BND,Recurring FIRE contribution to BND,1.5454,83.58,0.0,-129.16,Traditional 401k
+2021-12-03,Buy,VTI,Recurring FIRE contribution to VTI,6.9201,168.53,0.0,-1166.24,Roth IRA
+2021-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.479,235.23,0.0,-583.14,Roth IRA
+2021-12-06,Buy,VGT,Recurring FIRE contribution to VGT,1.3832,281.05,0.0,-388.75,Taxable Brokerage
+2021-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.7948,69.55,0.0,-194.38,Taxable Brokerage
+2021-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,24.14,Taxable Brokerage
+2021-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3458,69.8,0.0,-24.14,Taxable Brokerage
+2021-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,34.25,Roth IRA
+2021-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.4074,84.08,0.0,-34.25,Roth IRA
+2021-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,93.87,Roth IRA
+2021-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.396,237.06,0.0,-93.87,Roth IRA
+2021-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,19.79,Roth IRA
+2021-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2678,73.9,0.0,-19.79,Roth IRA
+2021-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,37.03,Taxable Brokerage
+2021-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1307,283.42,0.0,-37.03,Taxable Brokerage
+2021-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,454.32,Roth IRA
+2021-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.6796,169.55,0.0,-454.32,Roth IRA
+2021-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,87.98,Taxable Brokerage
+2021-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.5498,56.77,0.0,-87.98,Taxable Brokerage
+2022-01-03,Buy,VTI,Recurring FIRE contribution to VTI,7.4703,156.62,0.0,-1170.0,Roth IRA
+2022-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.5294,165.75,0.0,-585.0,Roth IRA
+2022-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,6.2047,52.38,0.0,-325.0,Taxable Brokerage
+2022-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.244,52.05,0.0,-325.0,Roth IRA
+2022-01-09,Buy,BND,Recurring FIRE contribution to BND,1.6523,78.68,0.0,-130.0,Traditional 401k
+2022-02-03,Buy,VTI,Recurring FIRE contribution to VTI,7.3026,160.73,0.0,-1173.75,Roth IRA
+2022-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.4002,172.6,0.0,-586.87,Roth IRA
+2022-02-06,Buy,VGT,Recurring FIRE contribution to VGT,1.8905,206.96,0.0,-391.26,Taxable Brokerage
+2022-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9654,65.97,0.0,-195.63,Taxable Brokerage
+2022-03-03,Buy,VTI,Recurring FIRE contribution to VTI,7.4539,157.97,0.0,-1177.49,Roth IRA
+2022-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.5195,167.28,0.0,-588.74,Roth IRA
+2022-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,6.2468,52.36,0.0,-327.08,Taxable Brokerage
+2022-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.2195,52.59,0.0,-327.08,Roth IRA
+2022-03-09,Buy,BND,Recurring FIRE contribution to BND,1.6629,78.68,0.0,-130.84,Traditional 401k
+2022-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,22.66,Taxable Brokerage
+2022-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3547,63.88,0.0,-22.66,Taxable Brokerage
+2022-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,34.16,Roth IRA
+2022-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.4339,78.72,0.0,-34.16,Roth IRA
+2022-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,69.4,Roth IRA
+2022-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.4116,168.59,0.0,-69.4,Roth IRA
+2022-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,15.0,Roth IRA
+2022-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2834,52.92,0.0,-15.0,Roth IRA
+2022-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,26.93,Taxable Brokerage
+2022-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.134,201.0,0.0,-26.93,Taxable Brokerage
+2022-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,440.85,Roth IRA
+2022-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.774,158.92,0.0,-440.85,Roth IRA
+2022-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,86.09,Taxable Brokerage
+2022-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.6401,52.49,0.0,-86.09,Taxable Brokerage
+2022-04-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2854,162.14,0.0,-1181.25,Roth IRA
+2022-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.3895,174.25,0.0,-590.62,Roth IRA
+2022-04-06,Buy,VGT,Recurring FIRE contribution to VGT,1.8811,209.32,0.0,-393.75,Taxable Brokerage
+2022-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.9839,65.98,0.0,-196.88,Taxable Brokerage
+2022-05-03,Buy,VTI,Recurring FIRE contribution to VTI,7.4337,159.41,0.0,-1185.01,Roth IRA
+2022-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.5076,168.92,0.0,-592.5,Roth IRA
+2022-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,6.2878,52.35,0.0,-329.17,Taxable Brokerage
+2022-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,6.1908,53.17,0.0,-329.16,Roth IRA
+2022-05-09,Buy,BND,Recurring FIRE contribution to BND,1.6732,78.69,0.0,-131.66,Traditional 401k
+2022-06-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2649,163.63,0.0,-1188.76,Roth IRA
+2022-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.3766,176.03,0.0,-594.38,Roth IRA
+2022-06-06,Buy,VGT,Recurring FIRE contribution to VGT,1.8705,211.84,0.0,-396.25,Taxable Brokerage
+2022-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.0019,66.0,0.0,-198.13,Taxable Brokerage
+2022-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,24.68,Taxable Brokerage
+2022-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3726,66.24,0.0,-24.68,Taxable Brokerage
+2022-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,35.41,Roth IRA
+2022-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.4473,79.16,0.0,-35.41,Roth IRA
+2022-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,75.76,Roth IRA
+2022-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.4271,177.4,0.0,-75.76,Roth IRA
+2022-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,16.12,Roth IRA
+2022-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.2911,55.37,0.0,-16.12,Roth IRA
+2022-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,30.02,Taxable Brokerage
+2022-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1405,213.62,0.0,-30.02,Taxable Brokerage
+2022-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,472.04,Roth IRA
+2022-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.8675,164.62,0.0,-472.04,Roth IRA
+2022-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,90.37,Taxable Brokerage
+2022-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.6857,53.61,0.0,-90.37,Taxable Brokerage
+2022-07-03,Buy,VTI,Recurring FIRE contribution to VTI,7.1037,167.87,0.0,-1192.5,Roth IRA
+2022-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.2545,183.21,0.0,-596.26,Roth IRA
+2022-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,6.0657,54.61,0.0,-331.25,Taxable Brokerage
+2022-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.8206,56.91,0.0,-331.25,Roth IRA
+2022-07-09,Buy,BND,Recurring FIRE contribution to BND,1.6658,79.54,0.0,-132.5,Traditional 401k
+2022-08-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2443,165.13,0.0,-1196.25,Roth IRA
+2022-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.3642,177.79,0.0,-598.12,Roth IRA
+2022-08-06,Buy,VGT,Recurring FIRE contribution to VGT,1.8604,214.34,0.0,-398.76,Taxable Brokerage
+2022-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.0199,66.02,0.0,-199.37,Taxable Brokerage
+2022-09-03,Buy,VTI,Recurring FIRE contribution to VTI,7.0805,169.48,0.0,-1200.0,Roth IRA
+2022-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.2401,185.18,0.0,-600.0,Roth IRA
+2022-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,6.1028,54.62,0.0,-333.33,Taxable Brokerage
+2022-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,5.7901,57.57,0.0,-333.34,Roth IRA
+2022-09-09,Buy,BND,Recurring FIRE contribution to BND,1.6761,79.55,0.0,-133.33,Traditional 401k
+2022-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,26.21,Taxable Brokerage
+2022-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3817,68.67,0.0,-26.21,Taxable Brokerage
+2022-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,37.73,Roth IRA
+2022-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.4741,79.59,0.0,-37.73,Roth IRA
+2022-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,82.46,Roth IRA
+2022-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.4418,186.63,0.0,-82.46,Roth IRA
+2022-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,17.7,Roth IRA
+2022-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3055,57.93,0.0,-17.7,Roth IRA
+2022-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,32.63,Taxable Brokerage
+2022-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1438,226.95,0.0,-32.63,Taxable Brokerage
+2022-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,504.43,Roth IRA
+2022-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,2.9585,170.5,0.0,-504.43,Roth IRA
+2022-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,97.12,Taxable Brokerage
+2022-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.7739,54.75,0.0,-97.12,Taxable Brokerage
+2022-10-03,Buy,VTI,Recurring FIRE contribution to VTI,7.2237,166.64,0.0,-1203.76,Roth IRA
+2022-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,3.3521,179.55,0.0,-601.87,Roth IRA
+2022-10-06,Buy,VGT,Recurring FIRE contribution to VGT,1.8506,216.82,0.0,-401.25,Taxable Brokerage
+2022-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,3.0389,66.02,0.0,-200.63,Taxable Brokerage
+2022-11-03,Buy,VTI,Recurring FIRE contribution to VTI,6.6357,181.97,0.0,-1207.5,Roth IRA
+2022-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.3236,259.83,0.0,-603.74,Roth IRA
+2022-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7731,58.1,0.0,-335.42,Taxable Brokerage
+2022-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.1481,80.86,0.0,-335.42,Roth IRA
+2022-11-09,Buy,BND,Recurring FIRE contribution to BND,1.5851,84.64,0.0,-134.16,Traditional 401k
+2022-12-03,Buy,VTI,Recurring FIRE contribution to VTI,6.4884,186.68,0.0,-1211.25,Roth IRA
+2022-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.2397,270.4,0.0,-605.61,Roth IRA
+2022-12-06,Buy,VGT,Recurring FIRE contribution to VGT,1.2168,331.8,0.0,-403.73,Taxable Brokerage
+2022-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.6767,75.42,0.0,-201.88,Taxable Brokerage
+2022-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,30.19,Taxable Brokerage
+2022-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.3989,75.69,0.0,-30.19,Taxable Brokerage
+2022-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,41.44,Roth IRA
+2022-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.4867,85.14,0.0,-41.44,Roth IRA
+2022-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,123.64,Roth IRA
+2022-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.4537,272.52,0.0,-123.64,Roth IRA
+2022-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,26.15,Roth IRA
+2022-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3108,84.14,0.0,-26.15,Roth IRA
+2022-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,49.9,Taxable Brokerage
+2022-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1491,334.6,0.0,-49.9,Taxable Brokerage
+2022-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,571.85,Roth IRA
+2022-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.045,187.8,0.0,-571.85,Roth IRA
+2022-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,107.98,Taxable Brokerage
+2022-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.8157,59.47,0.0,-107.98,Taxable Brokerage
+2023-01-03,Buy,VTI,Recurring FIRE contribution to VTI,6.5832,184.56,0.0,-1215.0,Roth IRA
+2023-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.2953,264.67,0.0,-607.5,Roth IRA
+2023-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7811,58.38,0.0,-337.5,Taxable Brokerage
+2023-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.0999,82.32,0.0,-337.5,Roth IRA
+2023-01-09,Buy,BND,Recurring FIRE contribution to BND,1.5929,84.75,0.0,-135.0,Traditional 401k
+2023-02-03,Buy,VTI,Recurring FIRE contribution to VTI,6.4348,189.4,0.0,-1218.75,Roth IRA
+2023-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.2113,275.57,0.0,-609.37,Roth IRA
+2023-02-06,Buy,VGT,Recurring FIRE contribution to VGT,1.1971,339.37,0.0,-406.26,Taxable Brokerage
+2023-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.6692,76.1,0.0,-203.13,Taxable Brokerage
+2023-03-03,Buy,VTI,Recurring FIRE contribution to VTI,6.5673,186.15,0.0,-1222.5,Roth IRA
+2023-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.2882,267.13,0.0,-611.25,Roth IRA
+2023-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8198,58.35,0.0,-339.59,Taxable Brokerage
+2023-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.0825,83.18,0.0,-339.58,Roth IRA
+2023-03-09,Buy,BND,Recurring FIRE contribution to BND,1.6026,84.76,0.0,-135.84,Traditional 401k
+2023-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,29.98,Taxable Brokerage
+2023-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4068,73.7,0.0,-29.98,Taxable Brokerage
+2023-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,43.44,Roth IRA
+2023-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.5123,84.8,0.0,-43.44,Roth IRA
+2023-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,124.89,Roth IRA
+2023-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.4639,269.21,0.0,-124.89,Roth IRA
+2023-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,26.87,Roth IRA
+2023-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.321,83.7,0.0,-26.87,Roth IRA
+2023-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,49.86,Taxable Brokerage
+2023-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1512,329.66,0.0,-49.86,Taxable Brokerage
+2023-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,585.86,Roth IRA
+2023-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.1283,187.28,0.0,-585.86,Roth IRA
+2023-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,111.12,Taxable Brokerage
+2023-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.8998,58.49,0.0,-111.12,Taxable Brokerage
+2023-04-03,Buy,VTI,Recurring FIRE contribution to VTI,6.4181,191.06,0.0,-1226.24,Roth IRA
+2023-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.2037,278.23,0.0,-613.14,Roth IRA
+2023-04-06,Buy,VGT,Recurring FIRE contribution to VGT,1.1908,343.25,0.0,-408.74,Taxable Brokerage
+2023-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.6853,76.11,0.0,-204.38,Taxable Brokerage
+2023-05-03,Buy,VTI,Recurring FIRE contribution to VTI,6.5478,187.85,0.0,-1230.0,Roth IRA
+2023-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.2798,269.76,0.0,-615.0,Roth IRA
+2023-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.8565,58.34,0.0,-341.67,Taxable Brokerage
+2023-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,4.0631,84.09,0.0,-341.67,Roth IRA
+2023-05-09,Buy,BND,Recurring FIRE contribution to BND,1.6122,84.77,0.0,-136.67,Traditional 401k
+2023-06-03,Buy,VTI,Recurring FIRE contribution to VTI,6.3985,192.82,0.0,-1233.76,Roth IRA
+2023-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.1947,281.08,0.0,-616.89,Roth IRA
+2023-06-06,Buy,VGT,Recurring FIRE contribution to VGT,1.1838,347.41,0.0,-411.26,Taxable Brokerage
+2023-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.7003,76.15,0.0,-205.63,Taxable Brokerage
+2023-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,32.33,Taxable Brokerage
+2023-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4231,76.42,0.0,-32.33,Taxable Brokerage
+2023-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,44.78,Roth IRA
+2023-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.5252,85.27,0.0,-44.78,Roth IRA
+2023-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,134.25,Roth IRA
+2023-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.4739,283.27,0.0,-134.25,Roth IRA
+2023-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,28.56,Roth IRA
+2023-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3261,87.58,0.0,-28.56,Roth IRA
+2023-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,54.44,Taxable Brokerage
+2023-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1554,350.34,0.0,-54.44,Taxable Brokerage
+2023-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,622.81,Roth IRA
+2023-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.2105,193.99,0.0,-622.81,Roth IRA
+2023-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,116.03,Taxable Brokerage
+2023-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,1.9422,59.74,0.0,-116.03,Taxable Brokerage
+2023-07-03,Buy,VTI,Recurring FIRE contribution to VTI,6.256,197.81,0.0,-1237.5,Roth IRA
+2023-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.1153,292.51,0.0,-618.75,Roth IRA
+2023-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.6482,60.86,0.0,-343.75,Taxable Brokerage
+2023-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.8199,89.99,0.0,-343.75,Roth IRA
+2023-07-09,Buy,BND,Recurring FIRE contribution to BND,1.6048,85.68,0.0,-137.5,Traditional 401k
+2023-08-03,Buy,VTI,Recurring FIRE contribution to VTI,6.3785,194.6,0.0,-1241.26,Roth IRA
+2023-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.186,283.91,0.0,-620.63,Roth IRA
+2023-08-06,Buy,VGT,Recurring FIRE contribution to VGT,1.177,351.54,0.0,-413.76,Taxable Brokerage
+2023-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.716,76.17,0.0,-206.88,Taxable Brokerage
+2023-09-03,Buy,VTI,Recurring FIRE contribution to VTI,6.234,199.71,0.0,-1244.99,Roth IRA
+2023-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.1053,295.68,0.0,-622.5,Roth IRA
+2023-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.6815,60.87,0.0,-345.83,Taxable Brokerage
+2023-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.7983,91.05,0.0,-345.84,Roth IRA
+2023-09-09,Buy,BND,Recurring FIRE contribution to BND,1.6142,85.7,0.0,-138.34,Traditional 401k
+2023-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,34.15,Taxable Brokerage
+2023-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4311,79.21,0.0,-34.15,Taxable Brokerage
+2023-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,47.23,Roth IRA
+2023-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.5509,85.74,0.0,-47.23,Roth IRA
+2023-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,144.09,Roth IRA
+2023-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.4835,297.99,0.0,-144.09,Roth IRA
+2023-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,30.75,Roth IRA
+2023-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3356,91.62,0.0,-30.75,Roth IRA
+2023-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,58.6,Taxable Brokerage
+2023-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1575,372.16,0.0,-58.6,Taxable Brokerage
+2023-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,661.18,Roth IRA
+2023-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.2908,200.92,0.0,-661.18,Roth IRA
+2023-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,123.51,Taxable Brokerage
+2023-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.0244,61.01,0.0,-123.51,Taxable Brokerage
+2023-10-03,Buy,VTI,Recurring FIRE contribution to VTI,6.3592,196.37,0.0,-1248.76,Roth IRA
+2023-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.1776,286.73,0.0,-624.38,Roth IRA
+2023-10-06,Buy,VGT,Recurring FIRE contribution to VGT,1.1704,355.64,0.0,-416.24,Taxable Brokerage
+2023-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.7324,76.17,0.0,-208.13,Taxable Brokerage
+2023-11-03,Buy,VTI,Recurring FIRE contribution to VTI,6.214,201.56,0.0,-1252.49,Roth IRA
+2023-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.0964,298.72,0.0,-626.24,Roth IRA
+2023-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7167,60.86,0.0,-347.92,Taxable Brokerage
+2023-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.7784,92.08,0.0,-347.92,Roth IRA
+2023-11-09,Buy,BND,Recurring FIRE contribution to BND,1.6237,85.71,0.0,-139.17,Traditional 401k
+2023-12-03,Buy,VTI,Recurring FIRE contribution to VTI,6.0756,206.77,0.0,-1256.25,Roth IRA
+2023-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.0207,310.84,0.0,-628.11,Roth IRA
+2023-12-06,Buy,VGT,Recurring FIRE contribution to VGT,1.069,391.71,0.0,-418.74,Taxable Brokerage
+2023-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.5602,81.78,0.0,-209.37,Taxable Brokerage
+2023-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,36.69,Taxable Brokerage
+2023-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4471,82.07,0.0,-36.69,Taxable Brokerage
+2023-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,48.61,Roth IRA
+2023-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.5639,86.21,0.0,-48.61,Roth IRA
+2023-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,154.43,Roth IRA
+2023-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.493,313.26,0.0,-154.43,Roth IRA
+2023-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,32.6,Roth IRA
+2023-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3403,95.8,0.0,-32.6,Roth IRA
+2023-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,63.75,Taxable Brokerage
+2023-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1614,395.01,0.0,-63.75,Taxable Brokerage
+2023-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,701.03,Roth IRA
+2023-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.37,208.02,0.0,-701.03,Roth IRA
+2023-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,128.71,Taxable Brokerage
+2023-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.066,62.3,0.0,-128.71,Taxable Brokerage
+2024-01-03,Buy,VTI,Recurring FIRE contribution to VTI,6.1632,204.44,0.0,-1260.0,Roth IRA
+2024-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.0704,304.29,0.0,-630.0,Roth IRA
+2024-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7227,61.16,0.0,-350.0,Taxable Brokerage
+2024-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.7341,93.73,0.0,-350.0,Roth IRA
+2024-01-09,Buy,BND,Recurring FIRE contribution to BND,1.6313,85.82,0.0,-140.0,Traditional 401k
+2024-02-03,Buy,VTI,Recurring FIRE contribution to VTI,6.006,209.79,0.0,-1260.0,Roth IRA
+2024-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.9888,316.78,0.0,-630.01,Roth IRA
+2024-02-06,Buy,VGT,Recurring FIRE contribution to VGT,1.0483,400.65,0.0,-420.0,Taxable Brokerage
+2024-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.5448,82.52,0.0,-210.0,Taxable Brokerage
+2024-03-03,Buy,VTI,Recurring FIRE contribution to VTI,6.1088,206.26,0.0,-1260.0,Roth IRA
+2024-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.0505,307.24,0.0,-630.0,Roth IRA
+2024-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7246,61.14,0.0,-350.0,Taxable Brokerage
+2024-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.6939,94.75,0.0,-350.0,Roth IRA
+2024-03-09,Buy,BND,Recurring FIRE contribution to BND,1.6311,85.83,0.0,-140.0,Traditional 401k
+2024-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,36.35,Taxable Brokerage
+2024-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4547,79.95,0.0,-36.35,Taxable Brokerage
+2024-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,50.67,Roth IRA
+2024-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.59,85.88,0.0,-50.67,Roth IRA
+2024-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,155.48,Roth IRA
+2024-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5021,309.64,0.0,-155.48,Roth IRA
+2024-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,33.33,Roth IRA
+2024-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3496,95.34,0.0,-33.33,Roth IRA
+2024-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,63.56,Taxable Brokerage
+2024-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1632,389.46,0.0,-63.56,Taxable Brokerage
+2024-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,715.43,Roth IRA
+2024-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.4477,207.51,0.0,-715.43,Roth IRA
+2024-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,131.71,Taxable Brokerage
+2024-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.149,61.29,0.0,-131.71,Taxable Brokerage
+2024-04-03,Buy,VTI,Recurring FIRE contribution to VTI,5.9521,211.69,0.0,-1260.0,Roth IRA
+2024-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.9689,319.97,0.0,-629.99,Roth IRA
+2024-04-06,Buy,VGT,Recurring FIRE contribution to VGT,1.0359,405.44,0.0,-420.0,Taxable Brokerage
+2024-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.5439,82.55,0.0,-210.0,Taxable Brokerage
+2024-05-03,Buy,VTI,Recurring FIRE contribution to VTI,6.0533,208.15,0.0,-1259.99,Roth IRA
+2024-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,2.0304,310.29,0.0,-630.01,Roth IRA
+2024-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.7255,61.13,0.0,-350.0,Taxable Brokerage
+2024-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.6538,95.79,0.0,-350.0,Roth IRA
+2024-05-09,Buy,BND,Recurring FIRE contribution to BND,1.6309,85.84,0.0,-140.0,Traditional 401k
+2024-06-03,Buy,VTI,Recurring FIRE contribution to VTI,5.8975,213.65,0.0,-1260.0,Roth IRA
+2024-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.9488,323.27,0.0,-629.99,Roth IRA
+2024-06-06,Buy,VGT,Recurring FIRE contribution to VGT,1.0234,410.38,0.0,-419.98,Taxable Brokerage
+2024-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.5427,82.59,0.0,-210.0,Taxable Brokerage
+2024-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,38.95,Taxable Brokerage
+2024-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4699,82.89,0.0,-38.95,Taxable Brokerage
+2024-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,52.07,Roth IRA
+2024-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.603,86.35,0.0,-52.07,Roth IRA
+2024-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,166.5,Roth IRA
+2024-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5111,325.79,0.0,-166.5,Roth IRA
+2024-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,35.33,Roth IRA
+2024-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3541,99.76,0.0,-35.33,Roth IRA
+2024-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,69.03,Taxable Brokerage
+2024-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1668,413.84,0.0,-69.03,Taxable Brokerage
+2024-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,757.4,Roth IRA
+2024-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.5238,214.94,0.0,-757.4,Roth IRA
+2024-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,137.1,Taxable Brokerage
+2024-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.1904,62.59,0.0,-137.1,Taxable Brokerage
+2024-07-03,Buy,VTI,Recurring FIRE contribution to VTI,5.749,219.17,0.0,-1260.01,Roth IRA
+2024-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.8729,336.37,0.0,-629.99,Roth IRA
+2024-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.4893,63.76,0.0,-350.0,Taxable Brokerage
+2024-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.4146,102.5,0.0,-350.0,Roth IRA
+2024-07-09,Buy,BND,Recurring FIRE contribution to BND,1.6135,86.77,0.0,-140.0,Traditional 401k
+2024-08-03,Buy,VTI,Recurring FIRE contribution to VTI,5.8439,215.61,0.0,-1260.0,Roth IRA
+2024-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.9293,326.54,0.0,-629.99,Roth IRA
+2024-08-06,Buy,VGT,Recurring FIRE contribution to VGT,1.0113,415.29,0.0,-419.98,Taxable Brokerage
+2024-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.5418,82.62,0.0,-210.0,Taxable Brokerage
+2024-09-03,Buy,VTI,Recurring FIRE contribution to VTI,5.6944,221.27,0.0,-1260.0,Roth IRA
+2024-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.8528,340.03,0.0,-630.01,Roth IRA
+2024-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.4885,63.77,0.0,-350.0,Taxable Brokerage
+2024-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.3748,103.71,0.0,-350.0,Roth IRA
+2024-09-09,Buy,BND,Recurring FIRE contribution to BND,1.6133,86.78,0.0,-140.0,Traditional 401k
+2024-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,41.03,Taxable Brokerage
+2024-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4776,85.91,0.0,-41.03,Taxable Brokerage
+2024-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,54.6,Roth IRA
+2024-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.6288,86.83,0.0,-54.6,Roth IRA
+2024-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,178.04,Roth IRA
+2024-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5195,342.69,0.0,-178.04,Roth IRA
+2024-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,37.85,Roth IRA
+2024-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3627,104.36,0.0,-37.85,Roth IRA
+2024-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,74.1,Taxable Brokerage
+2024-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1686,439.57,0.0,-74.1,Taxable Brokerage
+2024-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,800.78,Roth IRA
+2024-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.5972,222.61,0.0,-800.78,Roth IRA
+2024-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,145.1,Taxable Brokerage
+2024-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.27,63.92,0.0,-145.1,Taxable Brokerage
+2024-10-03,Buy,VTI,Recurring FIRE contribution to VTI,5.7907,217.59,0.0,-1260.0,Roth IRA
+2024-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.9102,329.8,0.0,-629.98,Roth IRA
+2024-10-06,Buy,VGT,Recurring FIRE contribution to VGT,0.9996,420.17,0.0,-420.0,Taxable Brokerage
+2024-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.5414,82.63,0.0,-210.0,Taxable Brokerage
+2024-11-03,Buy,VTI,Recurring FIRE contribution to VTI,5.6419,223.33,0.0,-1260.01,Roth IRA
+2024-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.8338,343.55,0.0,-630.0,Roth IRA
+2024-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.4893,63.76,0.0,-350.0,Taxable Brokerage
+2024-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.3371,104.88,0.0,-350.0,Roth IRA
+2024-11-09,Buy,BND,Recurring FIRE contribution to BND,1.6131,86.79,0.0,-140.0,Traditional 401k
+2024-12-03,Buy,VTI,Recurring FIRE contribution to VTI,5.7385,219.57,0.0,-1260.0,Roth IRA
+2024-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.8917,333.04,0.0,-630.01,Roth IRA
+2024-12-06,Buy,VGT,Recurring FIRE contribution to VGT,0.9882,425.0,0.0,-419.99,Taxable Brokerage
+2024-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.5414,82.63,0.0,-210.0,Taxable Brokerage
+2024-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,40.87,Taxable Brokerage
+2024-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4928,82.93,0.0,-40.87,Taxable Brokerage
+2024-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,55.44,Roth IRA
+2024-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.6418,86.38,0.0,-55.44,Roth IRA
+2024-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,177.21,Roth IRA
+2024-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.528,335.64,0.0,-177.21,Roth IRA
+2024-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,37.83,Roth IRA
+2024-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3669,103.11,0.0,-37.83,Roth IRA
+2024-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,73.74,Taxable Brokerage
+2024-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1721,428.58,0.0,-73.74,Taxable Brokerage
+2024-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,810.71,Roth IRA
+2024-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.6702,220.89,0.0,-810.71,Roth IRA
+2024-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,144.48,Taxable Brokerage
+2024-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.3098,62.55,0.0,-144.48,Taxable Brokerage
+2025-01-03,Buy,VTI,Recurring FIRE contribution to VTI,5.5624,226.52,0.0,-1259.99,Roth IRA
+2025-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.8002,349.96,0.0,-630.0,Roth IRA
+2025-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.4619,64.08,0.0,-350.0,Taxable Brokerage
+2025-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.2781,106.77,0.0,-350.0,Roth IRA
+2025-01-09,Buy,BND,Recurring FIRE contribution to BND,1.6109,86.91,0.0,-140.0,Traditional 401k
+2025-02-03,Buy,VTI,Recurring FIRE contribution to VTI,5.421,232.43,0.0,-1260.0,Roth IRA
+2025-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.7294,364.28,0.0,-629.99,Roth IRA
+2025-02-06,Buy,VGT,Recurring FIRE contribution to VGT,0.8876,473.19,0.0,-420.0,Taxable Brokerage
+2025-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.3466,89.49,0.0,-210.0,Taxable Brokerage
+2025-03-03,Buy,VTI,Recurring FIRE contribution to VTI,5.5147,228.48,0.0,-1260.0,Roth IRA
+2025-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.7835,353.24,0.0,-630.0,Roth IRA
+2025-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.4645,64.05,0.0,-350.0,Taxable Brokerage
+2025-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.244,107.89,0.0,-350.0,Roth IRA
+2025-03-09,Buy,BND,Recurring FIRE contribution to BND,1.6109,86.91,0.0,-140.0,Traditional 401k
+2025-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,43.34,Taxable Brokerage
+2025-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.4999,86.7,0.0,-43.34,Taxable Brokerage
+2025-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,58.05,Roth IRA
+2025-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.6675,86.96,0.0,-58.05,Roth IRA
+2025-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,190.8,Roth IRA
+2025-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.536,356.0,0.0,-190.8,Roth IRA
+2025-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,40.71,Roth IRA
+2025-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.375,108.57,0.0,-40.71,Roth IRA
+2025-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,79.84,Taxable Brokerage
+2025-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1736,459.89,0.0,-79.84,Taxable Brokerage
+2025-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,859.75,Roth IRA
+2025-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.7403,229.86,0.0,-859.75,Roth IRA
+2025-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,153.37,Taxable Brokerage
+2025-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.3889,64.2,0.0,-153.37,Taxable Brokerage
+2025-04-03,Buy,VTI,Recurring FIRE contribution to VTI,5.3736,234.48,0.0,-1260.0,Roth IRA
+2025-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.7127,367.83,0.0,-629.98,Roth IRA
+2025-04-06,Buy,VGT,Recurring FIRE contribution to VGT,0.8774,478.67,0.0,-419.99,Taxable Brokerage
+2025-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.3458,89.52,0.0,-210.0,Taxable Brokerage
+2025-05-03,Buy,VTI,Recurring FIRE contribution to VTI,5.4647,230.57,0.0,-1260.0,Roth IRA
+2025-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.7658,356.77,0.0,-629.98,Roth IRA
+2025-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.4653,64.04,0.0,-350.0,Taxable Brokerage
+2025-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.2084,109.09,0.0,-350.0,Roth IRA
+2025-05-09,Buy,BND,Recurring FIRE contribution to BND,1.6107,86.92,0.0,-140.0,Traditional 401k
+2025-06-03,Buy,VTI,Recurring FIRE contribution to VTI,5.3243,236.65,0.0,-1260.0,Roth IRA
+2025-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.6952,371.64,0.0,-630.0,Roth IRA
+2025-06-06,Buy,VGT,Recurring FIRE contribution to VGT,0.8668,484.54,0.0,-420.0,Taxable Brokerage
+2025-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.3445,89.57,0.0,-210.0,Taxable Brokerage
+2025-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,46.19,Taxable Brokerage
+2025-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.5139,89.89,0.0,-46.19,Taxable Brokerage
+2025-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,59.5,Roth IRA
+2025-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.6805,87.44,0.0,-59.5,Roth IRA
+2025-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,203.64,Roth IRA
+2025-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5437,374.54,0.0,-203.64,Roth IRA
+2025-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,43.05,Roth IRA
+2025-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.379,113.59,0.0,-43.05,Roth IRA
+2025-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,86.33,Taxable Brokerage
+2025-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1767,488.63,0.0,-86.33,Taxable Brokerage
+2025-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,906.85,Roth IRA
+2025-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.809,238.08,0.0,-906.85,Roth IRA
+2025-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,159.24,Taxable Brokerage
+2025-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.4285,65.57,0.0,-159.24,Taxable Brokerage
+2025-07-03,Buy,VTI,Recurring FIRE contribution to VTI,5.4154,232.67,0.0,-1260.0,Roth IRA
+2025-07-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.7487,360.27,0.0,-630.0,Roth IRA
+2025-07-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.467,64.02,0.0,-350.0,Taxable Brokerage
+2025-07-07,Buy,SCHG,Recurring FIRE contribution to SCHG,3.1735,110.29,0.0,-350.01,Roth IRA
+2025-07-09,Buy,BND,Recurring FIRE contribution to BND,1.6105,86.93,0.0,-140.0,Traditional 401k
+2025-08-03,Buy,VTI,Recurring FIRE contribution to VTI,5.2755,238.84,0.0,-1260.0,Roth IRA
+2025-08-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.6781,375.43,0.0,-630.01,Roth IRA
+2025-08-06,Buy,VGT,Recurring FIRE contribution to VGT,0.8565,490.38,0.0,-420.01,Taxable Brokerage
+2025-08-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.3438,89.6,0.0,-210.0,Taxable Brokerage
+2025-09-03,Buy,VTI,Recurring FIRE contribution to VTI,5.141,245.09,0.0,-1260.01,Roth IRA
+2025-09-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.6117,390.89,0.0,-630.0,Roth IRA
+2025-09-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.2395,66.8,0.0,-350.0,Taxable Brokerage
+2025-09-07,Buy,SCHG,Recurring FIRE contribution to SCHG,2.9638,118.09,0.0,-350.0,Roth IRA
+2025-09-09,Buy,BND,Recurring FIRE contribution to BND,1.5931,87.88,0.0,-140.0,Traditional 401k
+2025-09-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,48.53,Taxable Brokerage
+2025-09-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.5209,93.16,0.0,-48.53,Taxable Brokerage
+2025-09-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,62.08,Roth IRA
+2025-09-25,Reinvest Shares,BND,Dividend reinvestment BND,0.7061,87.92,0.0,-62.08,Roth IRA
+2025-09-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,217.17,Roth IRA
+2025-09-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5513,393.94,0.0,-217.17,Roth IRA
+2025-09-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,45.95,Roth IRA
+2025-09-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3867,118.82,0.0,-45.95,Roth IRA
+2025-09-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,92.46,Taxable Brokerage
+2025-09-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1782,518.96,0.0,-92.46,Taxable Brokerage
+2025-09-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,955.78,Roth IRA
+2025-09-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.8763,246.57,0.0,-955.78,Roth IRA
+2025-09-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,167.82,Taxable Brokerage
+2025-09-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.5063,66.96,0.0,-167.82,Taxable Brokerage
+2025-10-03,Buy,VTI,Recurring FIRE contribution to VTI,5.2276,241.03,0.0,-1260.01,Roth IRA
+2025-10-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.6614,379.19,0.0,-629.99,Roth IRA
+2025-10-06,Buy,VGT,Recurring FIRE contribution to VGT,0.8465,496.17,0.0,-420.01,Taxable Brokerage
+2025-10-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.3432,89.62,0.0,-210.0,Taxable Brokerage
+2025-11-03,Buy,VTI,Recurring FIRE contribution to VTI,5.0936,247.37,0.0,-1260.0,Roth IRA
+2025-11-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.5951,394.95,0.0,-629.98,Roth IRA
+2025-11-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.2395,66.8,0.0,-350.0,Taxable Brokerage
+2025-11-07,Buy,SCHG,Recurring FIRE contribution to SCHG,2.9306,119.43,0.0,-350.0,Roth IRA
+2025-11-09,Buy,BND,Recurring FIRE contribution to BND,1.5929,87.89,0.0,-140.0,Traditional 401k
+2025-12-03,Buy,VTI,Recurring FIRE contribution to VTI,5.1805,243.22,0.0,-1260.0,Roth IRA
+2025-12-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.6452,382.94,0.0,-630.01,Roth IRA
+2025-12-06,Buy,VGT,Recurring FIRE contribution to VGT,0.8368,501.92,0.0,-420.01,Taxable Brokerage
+2025-12-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.3432,89.62,0.0,-210.0,Taxable Brokerage
+2025-12-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,48.12,Taxable Brokerage
+2025-12-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.535,89.95,0.0,-48.12,Taxable Brokerage
+2025-12-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,62.87,Roth IRA
+2025-12-25,Reinvest Shares,BND,Dividend reinvestment BND,0.7188,87.47,0.0,-62.87,Roth IRA
+2025-12-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,215.59,Roth IRA
+2025-12-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5586,385.93,0.0,-215.59,Roth IRA
+2025-12-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,45.84,Roth IRA
+2025-12-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3904,117.42,0.0,-45.84,Roth IRA
+2025-12-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,91.67,Taxable Brokerage
+2025-12-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1811,506.14,0.0,-91.67,Taxable Brokerage
+2025-12-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,964.61,Roth IRA
+2025-12-25,Reinvest Shares,VTI,Dividend reinvestment VTI,3.9422,244.69,0.0,-964.61,Roth IRA
+2025-12-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,166.72,Taxable Brokerage
+2025-12-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.5442,65.53,0.0,-166.72,Taxable Brokerage
+2026-01-03,Buy,VTI,Recurring FIRE contribution to VTI,5.0217,250.91,0.0,-1259.99,Roth IRA
+2026-01-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.5659,402.32,0.0,-629.99,Roth IRA
+2026-01-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.2145,67.12,0.0,-350.0,Taxable Brokerage
+2026-01-07,Buy,SCHG,Recurring FIRE contribution to SCHG,2.8788,121.58,0.0,-350.0,Roth IRA
+2026-01-09,Buy,BND,Recurring FIRE contribution to BND,1.5907,88.01,0.0,-140.0,Traditional 401k
+2026-02-03,Buy,VTI,Recurring FIRE contribution to VTI,5.1064,246.75,0.0,-1260.0,Roth IRA
+2026-02-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.6147,390.16,0.0,-629.99,Roth IRA
+2026-02-06,Buy,VGT,Recurring FIRE contribution to VGT,0.8184,513.17,0.0,-419.98,Taxable Brokerage
+2026-02-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.3228,90.41,0.0,-210.0,Taxable Brokerage
+2026-03-03,Buy,VTI,Recurring FIRE contribution to VTI,4.9785,253.09,0.0,-1260.01,Roth IRA
+2026-03-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.5513,406.12,0.0,-630.01,Roth IRA
+2026-03-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.2161,67.1,0.0,-350.0,Taxable Brokerage
+2026-03-07,Buy,SCHG,Recurring FIRE contribution to SCHG,2.8488,122.86,0.0,-350.0,Roth IRA
+2026-03-09,Buy,BND,Recurring FIRE contribution to BND,1.5907,88.01,0.0,-140.0,Traditional 401k
+2026-03-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,50.96,Taxable Brokerage
+2026-03-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.542,94.03,0.0,-50.96,Taxable Brokerage
+2026-03-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,65.54,Roth IRA
+2026-03-25,Reinvest Shares,BND,Dividend reinvestment BND,0.7443,88.06,0.0,-65.54,Roth IRA
+2026-03-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,231.55,Roth IRA
+2026-03-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5657,409.3,0.0,-231.55,Roth IRA
+2026-03-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,49.14,Roth IRA
+2026-03-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.3975,123.63,0.0,-49.14,Roth IRA
+2026-03-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,99.13,Taxable Brokerage
+2026-03-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1825,543.03,0.0,-99.13,Taxable Brokerage
+2026-03-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,1020.07,Roth IRA
+2026-03-25,Reinvest Shares,VTI,Dividend reinvestment VTI,4.0064,254.61,0.0,-1020.07,Roth IRA
+2026-03-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,176.21,Taxable Brokerage
+2026-03-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.6198,67.26,0.0,-176.21,Taxable Brokerage
+2026-04-03,Buy,VTI,Recurring FIRE contribution to VTI,4.8514,259.72,0.0,-1260.01,Roth IRA
+2026-04-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.4899,422.85,0.0,-630.0,Roth IRA
+2026-04-06,Buy,VGT,Recurring FIRE contribution to VGT,0.7432,565.12,0.0,-420.0,Taxable Brokerage
+2026-04-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.1634,97.07,0.0,-210.0,Taxable Brokerage
+2026-05-03,Buy,VTI,Recurring FIRE contribution to VTI,4.9332,255.41,0.0,-1259.99,Roth IRA
+2026-05-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.5358,410.2,0.0,-629.99,Roth IRA
+2026-05-05,Buy,VXUS,Recurring FIRE contribution to VXUS,5.2169,67.09,0.0,-350.0,Taxable Brokerage
+2026-05-07,Buy,SCHG,Recurring FIRE contribution to SCHG,2.8176,124.22,0.0,-350.0,Roth IRA
+2026-05-09,Buy,BND,Recurring FIRE contribution to BND,1.5905,88.02,0.0,-140.0,Traditional 401k
+2026-06-03,Buy,VTI,Recurring FIRE contribution to VTI,4.8068,262.13,0.0,-1260.01,Roth IRA
+2026-06-04,Buy,QQQ,Recurring FIRE contribution to QQQ,1.4745,427.25,0.0,-629.98,Roth IRA
+2026-06-06,Buy,VGT,Recurring FIRE contribution to VGT,0.7342,572.09,0.0,-420.03,Taxable Brokerage
+2026-06-08,Buy,AVUV,Recurring FIRE contribution to AVUV,2.1623,97.12,0.0,-210.0,Taxable Brokerage
+2026-06-25,Qualified Dividend,AVUV,AVUV quarterly dividend,0,0,0.0,54.09,Taxable Brokerage
+2026-06-25,Reinvest Shares,AVUV,Dividend reinvestment AVUV,0.5549,97.47,0.0,-54.09,Taxable Brokerage
+2026-06-25,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,67.02,Roth IRA
+2026-06-25,Reinvest Shares,BND,Dividend reinvestment BND,0.7569,88.54,0.0,-67.02,Roth IRA
+2026-06-25,Qualified Dividend,QQQ,QQQ quarterly dividend,0,0,0.0,246.5,Roth IRA
+2026-06-25,Reinvest Shares,QQQ,Dividend reinvestment QQQ,0.5725,430.59,0.0,-246.5,Roth IRA
+2026-06-25,Qualified Dividend,SCHG,SCHG quarterly dividend,0,0,0.0,51.87,Roth IRA
+2026-06-25,Reinvest Shares,SCHG,Dividend reinvestment SCHG,0.401,129.34,0.0,-51.87,Roth IRA
+2026-06-25,Qualified Dividend,VGT,VGT quarterly dividend,0,0,0.0,106.8,Taxable Brokerage
+2026-06-25,Reinvest Shares,VGT,Dividend reinvestment VGT,0.1851,576.91,0.0,-106.8,Taxable Brokerage
+2026-06-25,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,1072.88,Roth IRA
+2026-06-25,Reinvest Shares,VTI,Dividend reinvestment VTI,4.0684,263.71,0.0,-1072.88,Roth IRA
+2026-06-25,Qualified Dividend,VXUS,VXUS quarterly dividend,0,0,0.0,182.56,Taxable Brokerage
+2026-06-25,Reinvest Shares,VXUS,Dividend reinvestment VXUS,2.6577,68.69,0.0,-182.56,Taxable Brokerage

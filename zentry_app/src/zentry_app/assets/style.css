@@ -1,0 +1,264 @@
+/* Modern Streamlit Overrides */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+.stApp, p, h1, h2, h3, h4, h5, h6, label {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    letter-spacing: -0.01em;
+}
+
+/* Global Header Sizing - Restore proper scale for main content window */
+.stApp h1 {
+    font-size: 2.25rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+    color: #0080FE !important;
+}
+.stApp h2 {
+    font-size: 1.75rem !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.01em !important;
+    color: #0080FE !important;
+}
+.stApp h3 {
+    font-size: 1.35rem !important;
+    font-weight: 600 !important;
+    color: #0080FE !important;
+}
+
+/* Widget Labels & Sub-headings (e.g. Investor Persona) */
+[data-testid="stWidgetLabel"] p {
+    font-size: var(--zentry-sidebar-section-label-size) !important;
+    text-transform: uppercase;
+    letter-spacing: var(--zentry-sidebar-section-label-tracking);
+    color: var(--zentry-color-primary) !important;
+    font-weight: var(--zentry-sidebar-section-label-weight) !important;
+}
+
+.zentry-sidebar-section-title {
+    color: var(--zentry-color-primary) !important;
+    font-size: var(--zentry-sidebar-section-label-size) !important;
+    font-weight: var(--zentry-sidebar-section-label-weight) !important;
+    letter-spacing: var(--zentry-sidebar-section-label-tracking) !important;
+    line-height: 1.25 !important;
+    margin-top: var(--zentry-sidebar-section-margin-top) !important;
+    margin-bottom: var(--zentry-sidebar-section-margin-bottom) !important;
+    text-transform: uppercase !important;
+}
+
+/* Metric Labels */
+[data-testid="stMetricLabel"] * {
+    font-size: 0.75rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    opacity: 0.75 !important;
+    color: var(--text-color) !important;
+    font-weight: 600;
+}
+
+/* Force tooltips to wrap beautifully and stand out with elevated styling */
+[data-testid="stTooltipContent"] {
+    max-width: 220px !important;
+    white-space: normal !important;
+    text-align: left !important;
+    background-color: var(--secondary-background-color) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--primary-color) !important;
+    border-radius: 6px !important;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.25) !important;
+    font-size: 0.85rem !important;
+    padding: 0.5rem !important;
+}
+
+/* Protect Streamlit Icons from being overridden by the global font */
+i, .material-icons, [class*="icon"] {
+    font-family: 'Material Symbols Rounded', 'Material Icons', sans-serif !important;
+}
+
+/* Reduce the massive default whitespace above the logo in the sidebar */
+/* Let the sidebar header use block layout so the logo can expand natively and push navigation down */
+[data-testid="stSidebarHeader"] {
+    position: relative !important;
+    display: block !important;
+    padding-top: 2rem !important;
+    padding-bottom: 1rem !important;
+    height: auto !important;
+    min-height: 120px !important;
+}
+
+/* Remove the chevron completely as per user request (Permanent Sidebar) */
+[data-testid="stSidebarCollapseButton"],
+[aria-label="Collapse sidebar"] {
+    display: none !important;
+}
+
+[data-testid="stSidebar"] {
+    position: relative !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSidebarNav"] a,
+section[data-testid="stSidebar"] nav a {
+    padding-top: var(--zentry-sidebar-nav-item-padding-y) !important;
+    padding-bottom: var(--zentry-sidebar-nav-item-padding-y) !important;
+    margin-top: var(--zentry-sidebar-nav-item-margin-y) !important;
+    margin-bottom: var(--zentry-sidebar-nav-item-margin-y) !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSidebarNav"] a,
+section[data-testid="stSidebar"] [data-testid="stSidebarNav"] a span,
+section[data-testid="stSidebar"] nav a,
+section[data-testid="stSidebar"] nav a span {
+    font-size: var(--zentry-sidebar-nav-size) !important;
+    font-weight: var(--zentry-sidebar-nav-weight) !important;
+    line-height: 1.25 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] {
+    margin-top: var(--zentry-sidebar-section-margin-top) !important;
+    margin-bottom: var(--zentry-sidebar-section-margin-bottom) !important;
+}
+
+section[data-testid="stSidebar"] [role="radiogroup"] label {
+    align-items: flex-start !important;
+    gap: var(--zentry-sidebar-radio-option-gap) !important;
+    margin-bottom: var(--zentry-sidebar-radio-item-margin-bottom) !important;
+}
+
+section[data-testid="stSidebar"] [role="radiogroup"] label p {
+    font-size: var(--zentry-sidebar-radio-title-size) !important;
+    font-weight: var(--zentry-sidebar-radio-title-weight) !important;
+    line-height: 1.25 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    font-size: var(--zentry-sidebar-radio-caption-size) !important;
+    font-weight: var(--zentry-sidebar-radio-caption-weight) !important;
+    line-height: 1.35 !important;
+    margin-top: var(--zentry-sidebar-radio-caption-margin-top) !important;
+    opacity: var(--zentry-sidebar-radio-caption-opacity) !important;
+}
+
+/* Fix the Deploy Button overlap caused by our custom font stretching the container */
+.stAppDeployButton {
+    margin-right: 1.5rem !important;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 0rem !important;
+}
+
+/* Ensure the logo container doesn't clip the image and sits below the chevron */
+[data-testid="stLogo"] {
+    display: block !important;
+    margin-top: 1.5rem !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+/* Force the tiny st.logo to be massive, full-width */
+[data-testid="stSidebarHeader"] img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    border-radius: 8px !important;
+}
+
+/* Force Poppins for Metrics and Numbers */
+[data-testid="stMetricValue"], [data-testid="stMetricValue"] *, [data-testid="stMetricDelta"], [data-testid="stMetricDelta"] * {
+    font-family: 'Poppins', sans-serif !important;
+    letter-spacing: 0em;
+}
+
+/* Table Hierarchy and Styling */
+[data-testid="stTable"] {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* Table Headers: Smaller, muted, uppercase for hierarchy */
+[data-testid="stTable"] th {
+    font-size: 0.75rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+    opacity: 0.6;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2) !important;
+    padding-bottom: 0.75rem !important;
+}
+
+/* Table Cells: Regular size, precise */
+[data-testid="stTable"] td {
+    font-size: 0.95rem !important;
+    font-weight: 500;
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.1) !important;
+}
+
+/* Hide the ugly table index column */
+[data-testid="stTable"] tr th:first-child, 
+[data-testid="stTable"] tr td:first-child {
+    display: none;
+}
+
+/* Base App Background & Padding */
+.stApp {
+    background-color: transparent;
+}
+
+/* Gentle page-entry transition for Streamlit reruns and page changes */
+@keyframes zentryPageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(var(--zentry-page-enter-offset-y));
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: var(--zentry-main-padding-top) !important;
+    animation: zentryPageEnter var(--zentry-page-enter-duration) var(--zentry-page-enter-easing) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-testid="stMainBlockContainer"] {
+        animation: none;
+    }
+}
+
+/* Cards & Containers (Removing Borders) */
+div[data-testid="stMetric"] {
+    background-color: var(--secondary-background-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Dataframe soft shadows instead of borders */
+div[data-testid="stDataFrame"] > div {
+    border-radius: 12px;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: var(--secondary-background-color);
+    border-right: 1px solid var(--secondary-background-color);
+}
+
+/* Hide standard header elements if desired */
+header[data-testid="stHeader"] {
+    background-color: transparent !important;
+}

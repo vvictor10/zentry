@@ -1,0 +1,47 @@
+{
+  "benchmarks": {
+    "S&P 500": {
+      "ticker": "SPY",
+      "description": "Investable ETF proxy for the S&P 500 index.",
+      "source": "local_policy"
+    },
+    "Dow Jones": {
+      "ticker": "DIA",
+      "description": "Investable ETF proxy for the Dow Jones Industrial Average.",
+      "source": "local_policy"
+    },
+    "Nasdaq 100": {
+      "ticker": "QQQ",
+      "description": "Investable ETF proxy for the Nasdaq-100 index.",
+      "source": "local_policy"
+    },
+    "Russell 2000": {
+      "ticker": "IWM",
+      "description": "Investable ETF proxy for the Russell 2000 index.",
+      "source": "local_policy"
+    }
+  },
+  "instrument_overrides": {
+    "BND": {"asset_type": "fixed_income", "category": "bond", "source": "local_override"},
+    "AGG": {"asset_type": "fixed_income", "category": "bond", "source": "local_override"},
+    "VCSH": {"asset_type": "fixed_income", "category": "short_term_bond", "source": "local_override"},
+    "BIL": {"asset_type": "cash_equivalent", "category": "treasury_bill", "source": "local_override"},
+    "SHY": {"asset_type": "fixed_income", "category": "short_term_treasury", "source": "local_override"},
+    "IEF": {"asset_type": "fixed_income", "category": "intermediate_treasury", "source": "local_override"},
+    "TLT": {"asset_type": "fixed_income", "category": "long_term_treasury", "source": "local_override"}
+  },
+  "account_rules": [
+    {"contains": ["roth"], "tax_treatment": "tax_free", "confidence": 0.9},
+    {"contains": ["ira", "401k", "403b", "457", "sep", "simple"], "tax_treatment": "tax_deferred", "confidence": 0.85},
+    {"contains": ["hsa"], "tax_treatment": "tax_advantaged", "confidence": 0.85},
+    {"contains": ["taxable", "brokerage", "individual", "joint"], "tax_treatment": "taxable", "confidence": 0.8}
+  ],
+  "policy_thresholds": {
+    "high_yield_cutoff": 0.03,
+    "withdrawal_safe_rate": 0.04,
+    "withdrawal_warning_rate": 0.045,
+    "withdrawal_high_rate": 0.06,
+    "withdrawal_reference_rate": 0.039,
+    "source": "local_policy"
+  }
+}

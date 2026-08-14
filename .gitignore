@@ -1,0 +1,16 @@
+# Local data and secrets
+data/
+*.csv
+.env
+.DS_Store
+.venv/
+.agents/
+__pycache__/
+.pytest_cache/
+.coverage
+*.py[cod]
+docs/winning-rubric.md
+!zentry_app/src/zentry_app/assets/templates/
+!zentry_app/src/zentry_app/assets/templates/*.csv
+!zentry_app/src/zentry_app/assets/mock/
+!zentry_app/src/zentry_app/assets/mock/*.csv

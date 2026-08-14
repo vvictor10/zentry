@@ -1,0 +1,273 @@
+Date,Action,Symbol,Description,Quantity,Price,Fees,Amount,Account Type
+2016-01-04,Buy,AAPL,Initial active core position AAPL,19.8063,22.72,0.0,-450.0,Taxable Brokerage
+2016-01-04,Buy,AMZN,Initial active core position AMZN,7.7096,31.13,0.0,-240.0,Taxable Brokerage
+2016-01-04,Buy,GOOGL,Initial active core position GOOGL,7.1764,36.23,0.0,-260.0,Taxable Brokerage
+2016-01-04,Buy,MSFT,Initial active core position MSFT,8.5784,48.96,0.0,-420.0,Taxable Brokerage
+2016-01-04,Buy,NVDA,Initial active core position NVDA,41.3793,7.25,0.0,-300.0,Taxable Brokerage
+2016-02-05,Buy,TSLA,momentum entry: buy TSLA,165.2346,15.13,0.0,-2500.0,Taxable Brokerage
+2016-02-07,Sell to Open,TSLA 160205C00000016,Covered call premium on TSLA,-1,0.4,0.65,39.35,Taxable Brokerage
+2016-02-29,Buy to Close,TSLA 160205C00000016,Close covered call on TSLA,1,0.14,0.65,-14.65,Taxable Brokerage
+2016-03-06,Buy,AMD,semiconductor rotation: buy AMD,761.2903,3.41,0.0,-2596.0,Taxable Brokerage
+2016-04-07,Buy,NVDA,AI infrastructure add: buy NVDA,422.9665,8.36,0.0,-3536.0,Taxable Brokerage
+2016-05-08,Buy,META,ad-tech recovery trade: buy META,24.7169,112.15,0.0,-2772.0,Taxable Brokerage
+2016-06-09,Buy,CRM,software margin expansion trade: buy CRM,39.2806,70.06,0.0,-2752.0,Taxable Brokerage
+2016-07-10,Buy,PLTR,tactical data-platform trade: buy PLTR,120.3611,9.97,0.0,-1200.0,Taxable Brokerage
+2016-07-12,Sell to Open,PLTR 160710C00000011,Covered call premium on PLTR,-3,0.4,1.95,118.05,Taxable Brokerage
+2016-07-18,Sell,AMD,semiconductor rotation: sell discipline AMD,761.2903,3.58,0.05,2725.37,Taxable Brokerage
+2016-08-03,Expire,PLTR 160710C00000011,Covered call expired on PLTR,3,0,0.0,0.0,Taxable Brokerage
+2016-08-11,Buy,COIN,crypto beta trade: buy COIN,22.4894,68.21,0.0,-1534.0,Taxable Brokerage
+2016-09-12,Buy,MSTR,bitcoin treasury proxy: buy MSTR,126.1596,16.17,0.0,-2040.0,Taxable Brokerage
+2016-09-17,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,120.3611,9.86,0.05,1186.71,Taxable Brokerage
+2016-09-18,Sell,COIN,crypto beta trade: sell discipline COIN,12.3692,58.58,0.05,724.54,Taxable Brokerage
+2016-10-05,Buy,INTC,turnaround trade: buy INTC,44.2105,31.35,0.0,-1386.0,Taxable Brokerage
+2016-10-19,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,126.1596,18.97,0.05,2393.2,Taxable Brokerage
+2016-11-06,Buy,TSLA,momentum entry: buy TSLA,251.0216,17.13,0.0,-4300.0,Taxable Brokerage
+2016-11-19,Sell,NVDA,AI infrastructure add: sell discipline NVDA,422.9665,10.18,0.05,4305.75,Taxable Brokerage
+2016-11-20,Sell,META,ad-tech recovery trade: sell discipline META,13.5943,109.62,0.05,1490.16,Taxable Brokerage
+2016-12-07,Buy,AMD,semiconductor rotation: buy AMD,533.9806,4.12,0.0,-2200.0,Taxable Brokerage
+2016-12-09,Sell to Open,AMD 161207C00000004,Covered call premium on AMD,-2,0.4,1.3,78.7,Taxable Brokerage
+2016-12-31,Buy to Close,AMD 161207C00000004,Close covered call on AMD,2,0.14,1.3,-29.3,Taxable Brokerage
+2017-01-08,Buy,NVDA,AI infrastructure add: buy NVDA,290.8057,10.55,0.0,-3068.0,Taxable Brokerage
+2017-02-09,Buy,META,ad-tech recovery trade: buy META,20.5801,118.95,0.0,-2448.0,Taxable Brokerage
+2017-03-10,Buy,CRM,software margin expansion trade: buy CRM,29.4209,83.75,0.0,-2464.0,Taxable Brokerage
+2017-04-11,Buy,PLTR,tactical data-platform trade: buy PLTR,187.126,11.03,0.0,-2064.0,Taxable Brokerage
+2017-04-17,Sell,AMD,semiconductor rotation: sell discipline AMD,533.9806,4.41,0.05,2354.8,Taxable Brokerage
+2017-04-21,Sell,TSLA,momentum entry: sell discipline TSLA,138.0619,20.32,0.05,2805.37,Taxable Brokerage
+2017-05-12,Buy,COIN,crypto beta trade: buy COIN,17.6582,73.62,0.0,-1300.0,Taxable Brokerage
+2017-05-14,Sell to Open,COIN 170512C00000082,Covered call premium on COIN,-1,1.84,0.65,183.35,Taxable Brokerage
+2017-06-05,Expire,COIN 170512C00000082,Covered call expired on COIN,1,0,0.0,0.0,Taxable Brokerage
+2017-06-05,Buy,MSTR,bitcoin treasury proxy: buy MSTR,94.0489,18.82,0.0,-1770.0,Taxable Brokerage
+2017-06-17,Sell,COIN,crypto beta trade: sell discipline COIN,9.712,62.59,0.05,607.82,Taxable Brokerage
+2017-06-20,Sell,CRM,software margin expansion trade: sell discipline CRM,29.4209,79.29,0.05,2332.73,Taxable Brokerage
+2017-06-21,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,187.126,10.89,0.05,2037.75,Taxable Brokerage
+2017-07-06,Buy,INTC,turnaround trade: buy INTC,40.4361,30.27,0.0,-1224.0,Taxable Brokerage
+2017-08-07,Buy,TSLA,momentum entry: buy TSLA,149.167,25.81,0.0,-3850.0,Taxable Brokerage
+2017-08-18,Sell,NVDA,AI infrastructure add: sell discipline NVDA,290.8057,15.62,0.05,4542.34,Taxable Brokerage
+2017-08-19,Sell,INTC,turnaround trade: sell discipline INTC,40.4361,31.6,0.05,1277.73,Taxable Brokerage
+2017-09-08,Buy,AMD,semiconductor rotation: buy AMD,744.8819,5.08,0.0,-3784.0,Taxable Brokerage
+2017-10-09,Buy,NVDA,AI infrastructure add: buy NVDA,163.4192,15.91,0.0,-2600.0,Taxable Brokerage
+2017-10-11,Sell to Open,NVDA 171009C00000017,Covered call premium on NVDA,-3,0.4,1.95,118.05,Taxable Brokerage
+2017-11-02,Buy to Close,NVDA 171009C00000017,Close covered call on NVDA,3,0.14,1.95,-43.95,Taxable Brokerage
+2017-11-10,Buy,META,ad-tech recovery trade: buy META,17.1886,123.57,0.0,-2124.0,Taxable Brokerage
+2017-12-11,Buy,CRM,software margin expansion trade: buy CRM,24.6349,88.33,0.0,-2176.0,Taxable Brokerage
+2018-01-12,Buy,PLTR,tactical data-platform trade: buy PLTR,151.7241,12.18,0.0,-1848.0,Taxable Brokerage
+2018-01-20,Sell,TSLA,momentum entry: sell discipline TSLA,82.0419,23.71,0.05,1945.16,Taxable Brokerage
+2018-01-21,Sell,AMD,semiconductor rotation: sell discipline AMD,744.8819,5.45,0.05,4059.56,Taxable Brokerage
+2018-02-05,Buy,COIN,crypto beta trade: buy COIN,28.2752,79.08,0.0,-2236.0,Taxable Brokerage
+2018-03-06,Buy,MSTR,bitcoin treasury proxy: buy MSTR,49.3908,30.37,0.0,-1500.0,Taxable Brokerage
+2018-03-08,Sell to Open,MSTR 180306C00000034,Covered call premium on MSTR,-2,0.76,1.3,150.7,Taxable Brokerage
+2018-03-19,Sell,CRM,software margin expansion trade: sell discipline CRM,24.6349,94.65,0.05,2331.64,Taxable Brokerage
+2018-03-20,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,151.7241,15.73,0.05,2386.57,Taxable Brokerage
+2018-03-30,Expire,MSTR 180306C00000034,Covered call expired on MSTR,2,0,0.0,0.0,Taxable Brokerage
+2018-04-07,Buy,INTC,turnaround trade: buy INTC,36.345,29.22,0.0,-1062.0,Taxable Brokerage
+2018-04-17,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,49.3908,26.29,0.05,1298.43,Taxable Brokerage
+2018-05-08,Buy,TSLA,momentum entry: buy TSLA,112.0633,30.34,0.0,-3400.0,Taxable Brokerage
+2018-05-18,Sell,INTC,turnaround trade: sell discipline INTC,36.345,30.54,0.05,1109.93,Taxable Brokerage
+2018-05-18,Sell,META,ad-tech recovery trade: sell discipline META,9.4537,143.62,0.05,1357.69,Taxable Brokerage
+2018-06-09,Buy,AMD,semiconductor rotation: buy AMD,541.2141,6.26,0.0,-3388.0,Taxable Brokerage
+2018-07-10,Buy,NVDA,AI infrastructure add: buy NVDA,222.2664,20.12,0.0,-4472.0,Taxable Brokerage
+2018-08-11,Buy,META,ad-tech recovery trade: buy META,13.7762,130.66,0.0,-1800.0,Taxable Brokerage
+2018-08-13,Sell to Open,META 180811C00000146,Covered call premium on META,-1,3.27,0.65,326.35,Taxable Brokerage
+2018-09-04,Buy to Close,META 180811C00000146,Close covered call on META,1,1.14,0.65,-115.1,Taxable Brokerage
+2018-09-12,Buy,CRM,software margin expansion trade: buy CRM,20.0212,94.3,0.0,-1888.0,Taxable Brokerage
+2018-10-05,Buy,PLTR,tactical data-platform trade: buy PLTR,95.8309,17.03,0.0,-1632.0,Taxable Brokerage
+2018-10-19,Sell,TSLA,momentum entry: sell discipline TSLA,61.6348,34.73,0.05,2140.53,Taxable Brokerage
+2018-11-06,Buy,COIN,crypto beta trade: buy COIN,24.4654,81.83,0.0,-2002.0,Taxable Brokerage
+2018-12-07,Buy,MSTR,bitcoin treasury proxy: buy MSTR,74.1379,34.8,0.0,-2580.0,Taxable Brokerage
+2018-12-18,Sell,CRM,software margin expansion trade: sell discipline CRM,20.0212,99.79,0.05,1997.87,Taxable Brokerage
+2018-12-20,Sell,COIN,crypto beta trade: sell discipline COIN,13.456,94.48,0.05,1271.27,Taxable Brokerage
+2019-01-08,Buy,INTC,turnaround trade: buy INTC,31.9149,28.2,0.0,-900.0,Taxable Brokerage
+2019-01-10,Sell to Open,INTC 190108C00000031,Covered call premium on INTC,-3,0.71,1.95,211.05,Taxable Brokerage
+2019-01-21,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,74.1379,30.95,0.05,2294.52,Taxable Brokerage
+2019-02-01,Expire,INTC 190108C00000031,Covered call expired on INTC,3,0,0.0,0.0,Taxable Brokerage
+2019-02-09,Buy,TSLA,momentum entry: buy TSLA,82.6794,35.68,0.0,-2950.0,Taxable Brokerage
+2019-02-17,Sell,INTC,turnaround trade: sell discipline INTC,31.9149,29.49,0.05,941.12,Taxable Brokerage
+2019-02-17,Sell,META,ad-tech recovery trade: sell discipline META,7.5769,152.3,0.05,1153.91,Taxable Brokerage
+2019-02-21,Sell,NVDA,AI infrastructure add: sell discipline NVDA,222.2664,25.1,0.05,5578.84,Taxable Brokerage
+2019-03-10,Buy,AMD,semiconductor rotation: buy AMD,389.0767,7.69,0.0,-2992.0,Taxable Brokerage
+2019-04-11,Buy,NVDA,AI infrastructure add: buy NVDA,157.4518,25.43,0.0,-4004.0,Taxable Brokerage
+2019-05-12,Buy,META,ad-tech recovery trade: buy META,19.117,161.95,0.0,-3096.0,Taxable Brokerage
+2019-06-05,Buy,CRM,software margin expansion trade: buy CRM,15.9442,100.35,0.0,-1600.0,Taxable Brokerage
+2019-06-07,Sell to Open,CRM 190605C00000112,Covered call premium on CRM,-2,2.51,1.3,500.7,Taxable Brokerage
+2019-06-29,Buy to Close,CRM 190605C00000112,Close covered call on CRM,2,0.88,1.3,-177.0,Taxable Brokerage
+2019-07-06,Buy,PLTR,tactical data-platform trade: buy PLTR,74.881,18.91,0.0,-1416.0,Taxable Brokerage
+2019-07-19,Sell,AMD,semiconductor rotation: sell discipline AMD,389.0767,9.98,0.05,3882.94,Taxable Brokerage
+2019-08-07,Buy,COIN,crypto beta trade: buy COIN,20.2242,87.42,0.0,-1768.0,Taxable Brokerage
+2019-09-08,Buy,MSTR,bitcoin treasury proxy: buy MSTR,56.2454,41.07,0.0,-2310.0,Taxable Brokerage
+2019-09-18,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,74.881,18.8,0.05,1407.71,Taxable Brokerage
+2019-09-19,Sell,COIN,crypto beta trade: sell discipline COIN,11.1233,101.59,0.05,1129.97,Taxable Brokerage
+2019-10-09,Buy,INTC,turnaround trade: buy INTC,51.4799,30.07,0.0,-1548.0,Taxable Brokerage
+2019-10-20,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,56.2454,48.05,0.05,2702.54,Taxable Brokerage
+2019-11-10,Buy,TSLA,momentum entry: buy TSLA,61.7132,40.51,0.0,-2500.0,Taxable Brokerage
+2019-11-12,Sell to Open,TSLA 191110C00000045,Covered call premium on TSLA,-1,1.01,0.65,100.35,Taxable Brokerage
+2019-11-20,Sell,NVDA,AI infrastructure add: sell discipline NVDA,157.4518,30.89,0.05,4863.64,Taxable Brokerage
+2019-11-21,Sell,META,ad-tech recovery trade: sell discipline META,10.5144,158.5,0.05,1666.48,Taxable Brokerage
+2019-12-04,Expire,TSLA 191110C00000045,Covered call expired on TSLA,1,0,0.0,0.0,Taxable Brokerage
+2019-12-11,Buy,AMD,semiconductor rotation: buy AMD,225.543,11.51,0.0,-2596.0,Taxable Brokerage
+2020-01-12,Buy,NVDA,AI infrastructure add: buy NVDA,110.0187,32.14,0.0,-3536.0,Taxable Brokerage
+2020-02-05,Buy,META,ad-tech recovery trade: buy META,16.167,171.46,0.0,-2771.99,Taxable Brokerage
+2020-03-06,Buy,CRM,software margin expansion trade: buy CRM,32.9581,83.5,0.0,-2752.0,Taxable Brokerage
+2020-04-07,Buy,PLTR,tactical data-platform trade: buy PLTR,73.3048,16.37,0.0,-1200.0,Taxable Brokerage
+2020-04-09,Sell to Open,PLTR 200407C00000018,Covered call premium on PLTR,-3,0.41,1.95,121.05,Taxable Brokerage
+2020-04-17,Sell,TSLA,momentum entry: sell discipline TSLA,33.9423,37.21,0.05,1262.94,Taxable Brokerage
+2020-04-18,Sell,AMD,semiconductor rotation: sell discipline AMD,225.543,9.6,0.05,2165.16,Taxable Brokerage
+2020-05-01,Buy to Close,PLTR 200407C00000018,Close covered call on PLTR,3,0.14,1.95,-45.0,Taxable Brokerage
+2020-05-08,Buy,COIN,crypto beta trade: buy COIN,15.5263,98.8,0.0,-1534.0,Taxable Brokerage
+2020-06-09,Buy,MSTR,bitcoin treasury proxy: buy MSTR,42.2273,48.31,0.0,-2040.0,Taxable Brokerage
+2020-06-17,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,73.3048,20.78,0.05,1523.22,Taxable Brokerage
+2020-06-18,Sell,COIN,crypto beta trade: sell discipline COIN,8.5395,108.93,0.05,930.16,Taxable Brokerage
+2020-06-21,Sell,CRM,software margin expansion trade: sell discipline CRM,32.9581,113.75,0.05,3748.93,Taxable Brokerage
+2020-07-10,Buy,INTC,turnaround trade: buy INTC,47.7108,29.05,0.0,-1386.0,Taxable Brokerage
+2020-08-11,Buy,TSLA,momentum entry: buy TSLA,90.9091,47.3,0.0,-4300.0,Taxable Brokerage
+2020-08-19,Sell,NVDA,AI infrastructure add: sell discipline NVDA,110.0187,38.89,0.05,4278.58,Taxable Brokerage
+2020-08-20,Sell,INTC,turnaround trade: sell discipline INTC,47.7108,27.1,0.05,1292.91,Taxable Brokerage
+2020-09-12,Buy,AMD,semiconductor rotation: buy AMD,154.603,14.23,0.0,-2200.0,Taxable Brokerage
+2020-09-14,Sell to Open,AMD 200912C00000015,Covered call premium on AMD,-2,0.4,1.3,78.7,Taxable Brokerage
+2020-10-05,Buy,NVDA,AI infrastructure add: buy NVDA,64.0769,47.88,0.0,-3068.0,Taxable Brokerage
+2020-10-06,Expire,AMD 200912C00000015,Covered call expired on AMD,2,0,0.0,0.0,Taxable Brokerage
+2020-11-06,Buy,META,ad-tech recovery trade: buy META,13.722,178.4,0.0,-2448.0,Taxable Brokerage
+2020-12-07,Buy,CRM,software margin expansion trade: buy CRM,19.4937,126.4,0.0,-2464.0,Taxable Brokerage
+2021-01-08,Buy,PLTR,tactical data-platform trade: buy PLTR,88.8506,23.23,0.0,-2064.0,Taxable Brokerage
+2021-01-17,Sell,AMD,semiconductor rotation: sell discipline AMD,154.603,15.17,0.05,2345.28,Taxable Brokerage
+2021-01-21,Sell,TSLA,momentum entry: sell discipline TSLA,50.0,56.0,0.05,2799.95,Taxable Brokerage
+2021-02-09,Buy,COIN,crypto beta trade: buy COIN,9.496,136.9,0.0,-1300.0,Taxable Brokerage
+2021-02-11,Sell to Open,COIN 210209C00000153,Covered call premium on COIN,-1,3.42,0.65,341.35,Taxable Brokerage
+2021-03-05,Buy to Close,COIN 210209C00000153,Close covered call on COIN,1,1.2,0.65,-120.35,Taxable Brokerage
+2021-03-10,Buy,MSTR,bitcoin treasury proxy: buy MSTR,31.2831,56.58,0.0,-1770.0,Taxable Brokerage
+2021-03-20,Sell,CRM,software margin expansion trade: sell discipline CRM,19.4937,121.25,0.05,2363.56,Taxable Brokerage
+2021-03-21,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,88.8506,22.95,0.05,2039.07,Taxable Brokerage
+2021-04-11,Buy,INTC,turnaround trade: buy INTC,43.6208,28.06,0.0,-1224.0,Taxable Brokerage
+2021-04-18,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,31.2831,67.01,0.05,2096.23,Taxable Brokerage
+2021-05-12,Buy,TSLA,momentum entry: buy TSLA,54.0048,71.29,0.0,-3850.0,Taxable Brokerage
+2021-05-19,Sell,INTC,turnaround trade: sell discipline INTC,43.6208,29.3,0.05,1278.04,Taxable Brokerage
+2021-05-19,Sell,META,ad-tech recovery trade: sell discipline META,7.5471,207.16,0.05,1563.41,Taxable Brokerage
+2021-06-05,Buy,AMD,semiconductor rotation: buy AMD,217.2216,17.42,0.0,-3784.0,Taxable Brokerage
+2021-07-06,Buy,NVDA,AI infrastructure add: buy NVDA,42.8972,60.61,0.0,-2600.0,Taxable Brokerage
+2021-07-08,Sell to Open,NVDA 210706C00000067,Covered call premium on NVDA,-3,1.52,1.95,454.05,Taxable Brokerage
+2021-07-30,Expire,NVDA 210706C00000067,Covered call expired on NVDA,3,0,0.0,0.0,Taxable Brokerage
+2021-08-07,Buy,META,ad-tech recovery trade: buy META,11.2506,188.79,0.0,-2124.0,Taxable Brokerage
+2021-09-08,Buy,CRM,software margin expansion trade: buy CRM,16.1185,135.0,0.0,-2176.0,Taxable Brokerage
+2021-10-09,Buy,PLTR,tactical data-platform trade: buy PLTR,74.7573,24.72,0.0,-1848.0,Taxable Brokerage
+2021-10-20,Sell,TSLA,momentum entry: sell discipline TSLA,29.7026,63.09,0.05,1873.89,Taxable Brokerage
+2021-11-10,Buy,COIN,crypto beta trade: buy COIN,15.7111,142.32,0.0,-2236.0,Taxable Brokerage
+2021-12-11,Buy,MSTR,bitcoin treasury proxy: buy MSTR,16.9511,88.49,0.0,-1500.0,Taxable Brokerage
+2021-12-13,Sell to Open,MSTR 211211C00000099,Covered call premium on MSTR,-2,2.21,1.3,440.7,Taxable Brokerage
+2021-12-19,Sell,CRM,software margin expansion trade: sell discipline CRM,16.1185,143.0,0.05,2304.9,Taxable Brokerage
+2021-12-21,Sell,COIN,crypto beta trade: sell discipline COIN,8.6411,163.06,0.05,1408.97,Taxable Brokerage
+2022-01-04,Buy to Close,MSTR 211211C00000099,Close covered call on MSTR,2,0.77,1.3,-156.0,Taxable Brokerage
+2022-01-12,Buy,INTC,turnaround trade: buy INTC,41.7125,25.46,0.0,-1062.0,Taxable Brokerage
+2022-01-17,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,16.9511,56.78,0.05,962.43,Taxable Brokerage
+2022-02-05,Buy,TSLA,momentum entry: buy TSLA,56.5724,60.1,0.0,-3400.0,Taxable Brokerage
+2022-02-17,Sell,NVDA,AI infrastructure add: sell discipline NVDA,42.8972,54.45,0.05,2335.7,Taxable Brokerage
+2022-02-18,Sell,INTC,turnaround trade: sell discipline INTC,41.7125,26.61,0.05,1109.92,Taxable Brokerage
+2022-02-18,Sell,META,ad-tech recovery trade: sell discipline META,6.1878,158.28,0.05,979.35,Taxable Brokerage
+2022-03-06,Buy,AMD,semiconductor rotation: buy AMD,219.4301,15.44,0.0,-3388.0,Taxable Brokerage
+2022-04-07,Buy,NVDA,AI infrastructure add: buy NVDA,80.9558,55.24,0.0,-4472.0,Taxable Brokerage
+2022-05-08,Buy,META,ad-tech recovery trade: buy META,12.5244,143.72,0.0,-1800.01,Taxable Brokerage
+2022-05-10,Sell to Open,META 220508C00000160,Covered call premium on META,-1,3.59,0.65,358.35,Taxable Brokerage
+2022-06-01,Expire,META 220508C00000160,Covered call expired on META,1,0,0.0,0.0,Taxable Brokerage
+2022-06-09,Buy,CRM,software margin expansion trade: buy CRM,13.9408,135.43,0.0,-1888.0,Taxable Brokerage
+2022-07-10,Buy,PLTR,tactical data-platform trade: buy PLTR,62.9873,25.91,0.0,-1632.0,Taxable Brokerage
+2022-07-20,Sell,AMD,semiconductor rotation: sell discipline AMD,219.4301,20.01,0.05,4390.75,Taxable Brokerage
+2022-08-11,Buy,COIN,crypto beta trade: buy COIN,18.2298,109.82,0.0,-2002.0,Taxable Brokerage
+2022-09-12,Buy,MSTR,bitcoin treasury proxy: buy MSTR,34.2175,75.4,0.0,-2580.0,Taxable Brokerage
+2022-09-19,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,62.9873,25.76,0.05,1622.5,Taxable Brokerage
+2022-09-20,Sell,COIN,crypto beta trade: sell discipline COIN,10.0264,126.56,0.05,1268.89,Taxable Brokerage
+2022-10-05,Buy,INTC,turnaround trade: buy INTC,37.1287,24.24,0.0,-900.0,Taxable Brokerage
+2022-10-07,Sell to Open,INTC 221005C00000027,Covered call premium on INTC,-3,0.61,1.95,181.05,Taxable Brokerage
+2022-10-21,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,34.2175,63.98,0.05,2189.19,Taxable Brokerage
+2022-10-29,Buy to Close,INTC 221005C00000027,Close covered call on INTC,3,0.21,1.95,-66.0,Taxable Brokerage
+2022-11-06,Buy,TSLA,momentum entry: buy TSLA,31.0232,95.09,0.0,-2950.0,Taxable Brokerage
+2022-11-17,Sell,META,ad-tech recovery trade: sell discipline META,6.8884,228.71,0.05,1575.4,Taxable Brokerage
+2022-11-21,Sell,NVDA,AI infrastructure add: sell discipline NVDA,80.9558,93.72,0.05,7587.13,Taxable Brokerage
+2022-12-07,Buy,AMD,semiconductor rotation: buy AMD,93.7931,31.9,0.0,-2992.0,Taxable Brokerage
+2023-01-08,Buy,NVDA,AI infrastructure add: buy NVDA,41.2401,97.09,0.0,-4004.0,Taxable Brokerage
+2023-02-09,Buy,META,ad-tech recovery trade: buy META,12.501,247.66,0.0,-3096.0,Taxable Brokerage
+2023-03-10,Buy,CRM,software margin expansion trade: buy CRM,10.4099,153.7,0.0,-1600.0,Taxable Brokerage
+2023-03-12,Sell to Open,CRM 230310C00000172,Covered call premium on CRM,-2,3.84,1.3,766.7,Taxable Brokerage
+2023-04-03,Expire,CRM 230310C00000172,Covered call expired on CRM,2,0,0.0,0.0,Taxable Brokerage
+2023-04-11,Buy,PLTR,tactical data-platform trade: buy PLTR,35.4089,39.99,0.0,-1416.0,Taxable Brokerage
+2023-04-18,Sell,TSLA,momentum entry: sell discipline TSLA,17.0628,112.09,0.05,1912.52,Taxable Brokerage
+2023-04-19,Sell,AMD,semiconductor rotation: sell discipline AMD,93.7931,34.31,0.05,3217.99,Taxable Brokerage
+2023-05-12,Buy,COIN,crypto beta trade: buy COIN,10.8506,162.94,0.0,-1768.0,Taxable Brokerage
+2023-06-05,Buy,MSTR,bitcoin treasury proxy: buy MSTR,18.8264,122.7,0.0,-2310.0,Taxable Brokerage
+2023-06-17,Sell,CRM,software margin expansion trade: sell discipline CRM,10.4099,162.84,0.05,1695.1,Taxable Brokerage
+2023-06-18,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,35.4089,39.61,0.05,1402.5,Taxable Brokerage
+2023-06-19,Sell,COIN,crypto beta trade: sell discipline COIN,5.9678,188.91,0.05,1127.33,Taxable Brokerage
+2023-07-06,Buy,INTC,turnaround trade: buy INTC,55.5237,27.88,0.0,-1548.0,Taxable Brokerage
+2023-08-07,Buy,TSLA,momentum entry: buy TSLA,22.482,111.2,0.0,-2500.0,Taxable Brokerage
+2023-08-09,Sell to Open,TSLA 230807C00000124,Covered call premium on TSLA,-1,2.78,0.65,277.35,Taxable Brokerage
+2023-08-20,Sell,NVDA,AI infrastructure add: sell discipline NVDA,41.2401,118.04,0.05,4867.93,Taxable Brokerage
+2023-08-21,Sell,INTC,turnaround trade: sell discipline INTC,55.5237,26.04,0.05,1445.79,Taxable Brokerage
+2023-08-31,Buy to Close,TSLA 230807C00000124,Close covered call on TSLA,1,0.97,0.65,-97.95,Taxable Brokerage
+2023-09-08,Buy,AMD,semiconductor rotation: buy AMD,65.7715,39.47,0.0,-2596.0,Taxable Brokerage
+2023-10-09,Buy,NVDA,AI infrastructure add: buy NVDA,29.5974,119.47,0.0,-3536.0,Taxable Brokerage
+2023-11-10,Buy,META,ad-tech recovery trade: buy META,10.7475,257.92,0.0,-2772.0,Taxable Brokerage
+2023-12-11,Buy,CRM,software margin expansion trade: buy CRM,15.1868,181.21,0.0,-2752.0,Taxable Brokerage
+2024-01-12,Buy,PLTR,tactical data-platform trade: buy PLTR,27.0514,44.36,0.0,-1200.0,Taxable Brokerage
+2024-01-14,Sell to Open,PLTR 240112C00000049,Covered call premium on PLTR,-3,1.11,1.95,331.05,Taxable Brokerage
+2024-01-17,Sell,TSLA,momentum entry: sell discipline TSLA,12.3651,131.35,0.05,1624.11,Taxable Brokerage
+2024-01-18,Sell,AMD,semiconductor rotation: sell discipline AMD,65.7715,42.34,0.05,2784.72,Taxable Brokerage
+2024-02-05,Buy,COIN,crypto beta trade: buy COIN,6.5152,235.45,0.0,-1534.0,Taxable Brokerage
+2024-02-05,Expire,PLTR 240112C00000049,Covered call expired on PLTR,3,0,0.0,0.0,Taxable Brokerage
+2024-03-06,Buy,MSTR,bitcoin treasury proxy: buy MSTR,14.1333,144.34,0.0,-2040.0,Taxable Brokerage
+2024-03-17,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,27.0514,43.78,0.05,1184.26,Taxable Brokerage
+2024-03-21,Sell,CRM,software margin expansion trade: sell discipline CRM,15.1868,173.96,0.05,2641.85,Taxable Brokerage
+2024-04-07,Buy,INTC,turnaround trade: buy INTC,51.4477,26.94,0.0,-1386.0,Taxable Brokerage
+2024-04-19,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,14.1333,170.32,0.05,2407.13,Taxable Brokerage
+2024-05-08,Buy,TSLA,momentum entry: buy TSLA,33.1151,129.85,0.0,-4300.0,Taxable Brokerage
+2024-05-20,Sell,INTC,turnaround trade: sell discipline INTC,51.4477,25.13,0.05,1292.83,Taxable Brokerage
+2024-05-20,Sell,META,ad-tech recovery trade: sell discipline META,5.9111,256.35,0.05,1515.26,Taxable Brokerage
+2024-06-09,Buy,AMD,semiconductor rotation: buy AMD,45.1097,48.77,0.0,-2200.0,Taxable Brokerage
+2024-06-11,Sell to Open,AMD 240609C00000054,Covered call premium on AMD,-2,1.22,1.3,242.7,Taxable Brokerage
+2024-07-03,Buy to Close,AMD 240609C00000054,Close covered call on AMD,2,0.43,1.3,-86.7,Taxable Brokerage
+2024-07-10,Buy,NVDA,AI infrastructure add: buy NVDA,16.6866,183.86,0.0,-3068.0,Taxable Brokerage
+2024-08-11,Buy,META,ad-tech recovery trade: buy META,8.9592,273.24,0.0,-2448.01,Taxable Brokerage
+2024-09-12,Buy,CRM,software margin expansion trade: buy CRM,12.7233,193.66,0.0,-2463.99,Taxable Brokerage
+2024-10-05,Buy,PLTR,tactical data-platform trade: buy PLTR,43.6918,47.24,0.0,-2064.0,Taxable Brokerage
+2024-10-21,Sell,TSLA,momentum entry: sell discipline TSLA,18.2133,149.22,0.05,2717.74,Taxable Brokerage
+2024-11-06,Buy,COIN,crypto beta trade: buy COIN,5.2865,245.91,0.0,-1300.0,Taxable Brokerage
+2024-11-08,Sell to Open,COIN 241106C00000275,Covered call premium on COIN,-1,6.15,0.65,614.35,Taxable Brokerage
+2024-11-30,Expire,COIN 241106C00000275,Covered call expired on COIN,1,0,0.0,0.0,Taxable Brokerage
+2024-12-07,Buy,MSTR,bitcoin treasury proxy: buy MSTR,10.9138,162.18,0.0,-1770.0,Taxable Brokerage
+2024-12-17,Sell,COIN,crypto beta trade: sell discipline COIN,2.9076,208.16,0.05,605.2,Taxable Brokerage
+2024-12-20,Sell,CRM,software margin expansion trade: sell discipline CRM,12.7233,182.95,0.05,2327.68,Taxable Brokerage
+2025-01-08,Buy,INTC,turnaround trade: buy INTC,47.0588,26.01,0.0,-1224.0,Taxable Brokerage
+2025-01-18,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,10.9138,201.04,0.05,2194.06,Taxable Brokerage
+2025-02-09,Buy,TSLA,momentum entry: buy TSLA,19.6298,196.13,0.0,-3849.99,Taxable Brokerage
+2025-02-18,Sell,NVDA,AI infrastructure add: sell discipline NVDA,16.6866,228.73,0.05,3816.68,Taxable Brokerage
+2025-02-19,Sell,INTC,turnaround trade: sell discipline INTC,47.0588,27.15,0.05,1277.6,Taxable Brokerage
+2025-02-19,Sell,META,ad-tech recovery trade: sell discipline META,4.9276,317.09,0.05,1562.44,Taxable Brokerage
+2025-03-10,Buy,AMD,semiconductor rotation: buy AMD,62.9408,60.12,0.0,-3784.0,Taxable Brokerage
+2025-04-11,Buy,NVDA,AI infrastructure add: buy NVDA,11.1602,232.97,0.0,-2599.99,Taxable Brokerage
+2025-04-13,Sell to Open,NVDA 250411C00000260,Covered call premium on NVDA,-3,5.82,1.95,1744.05,Taxable Brokerage
+2025-05-05,Buy to Close,NVDA 250411C00000260,Close covered call on NVDA,3,2.04,1.95,-613.05,Taxable Brokerage
+2025-05-12,Buy,META,ad-tech recovery trade: buy META,7.3457,289.15,0.0,-2124.01,Taxable Brokerage
+2025-06-05,Buy,CRM,software margin expansion trade: buy CRM,10.5503,206.25,0.0,-2176.0,Taxable Brokerage
+2025-07-06,Buy,PLTR,tactical data-platform trade: buy PLTR,35.5316,52.01,0.0,-1848.0,Taxable Brokerage
+2025-07-21,Sell,AMD,semiconductor rotation: sell discipline AMD,62.9408,62.56,0.05,3937.53,Taxable Brokerage
+2025-08-07,Buy,COIN,crypto beta trade: buy COIN,8.4601,264.3,0.0,-2236.0,Taxable Brokerage
+2025-09-08,Buy,MSTR,bitcoin treasury proxy: buy MSTR,5.6689,264.6,0.0,-1499.99,Taxable Brokerage
+2025-09-10,Sell to Open,MSTR 250908C00000296,Covered call premium on MSTR,-2,6.62,1.3,1322.7,Taxable Brokerage
+2025-09-20,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,35.5316,67.97,0.05,2415.03,Taxable Brokerage
+2025-09-21,Sell,COIN,crypto beta trade: sell discipline COIN,4.6531,303.37,0.05,1411.56,Taxable Brokerage
+2025-10-02,Expire,MSTR 250908C00000296,Covered call expired on MSTR,2,0,0.0,0.0,Taxable Brokerage
+2025-10-09,Buy,INTC,turnaround trade: buy INTC,42.8744,24.77,0.0,-1062.0,Taxable Brokerage
+2025-10-17,Sell,MSTR,bitcoin treasury proxy: sell discipline MSTR,5.6689,226.99,0.05,1286.73,Taxable Brokerage
+2025-11-10,Buy,TSLA,momentum entry: buy TSLA,15.1725,224.09,0.0,-3400.01,Taxable Brokerage
+2025-11-17,Sell,NVDA,AI infrastructure add: sell discipline NVDA,11.1602,282.61,0.05,3153.93,Taxable Brokerage
+2025-11-18,Sell,META,ad-tech recovery trade: sell discipline META,4.0401,330.28,0.05,1334.31,Taxable Brokerage
+2025-12-11,Buy,AMD,semiconductor rotation: buy AMD,46.9512,72.16,0.0,-3388.0,Taxable Brokerage
+2026-01-12,Buy,NVDA,AI infrastructure add: buy NVDA,15.1501,295.18,0.0,-4472.01,Taxable Brokerage
+2026-02-05,Buy,META,ad-tech recovery trade: buy META,5.8966,305.26,0.0,-1800.0,Taxable Brokerage
+2026-02-07,Sell to Open,META 260205C00000341,Covered call premium on META,-1,7.63,0.65,762.35,Taxable Brokerage
+2026-03-01,Buy to Close,META 260205C00000341,Close covered call on META,1,2.67,0.65,-267.7,Taxable Brokerage
+2026-03-06,Buy,CRM,software margin expansion trade: buy CRM,8.5771,220.12,0.0,-1887.99,Taxable Brokerage
+2026-04-07,Buy,PLTR,tactical data-platform trade: buy PLTR,21.5446,75.75,0.0,-1632.0,Taxable Brokerage
+2026-04-19,Sell,TSLA,momentum entry: sell discipline TSLA,8.3449,263.09,0.05,2195.41,Taxable Brokerage
+2026-04-20,Sell,AMD,semiconductor rotation: sell discipline AMD,46.9512,95.58,0.05,4487.55,Taxable Brokerage
+2026-05-08,Buy,COIN,crypto beta trade: buy COIN,7.068,283.25,0.0,-2002.01,Taxable Brokerage
+2026-06-09,Buy,MSTR,bitcoin treasury proxy: buy MSTR,8.2454,312.9,0.0,-2579.99,Taxable Brokerage
+2026-06-18,Sell,CRM,software margin expansion trade: sell discipline CRM,8.5771,233.44,0.05,2002.19,Taxable Brokerage
+2026-06-19,Sell,PLTR,tactical data-platform trade: sell discipline PLTR,21.5446,75.4,0.05,1624.41,Taxable Brokerage
+2026-06-20,Sell,COIN,crypto beta trade: sell discipline COIN,3.8874,326.87,0.05,1270.62,Taxable Brokerage

@@ -1,0 +1,860 @@
+Date,Action,Symbol,Description,Quantity,Price,Fees,Amount,Account Type
+2016-01-04,Buy,AGG,Opening retirement allocation AGG,2100,100.5,0.0,-211050.0,Traditional IRA
+2016-01-04,Buy,BIL,Opening retirement allocation BIL,1200,90.88,0.0,-109056.0,Traditional IRA
+2016-01-04,Buy,BND,Opening retirement allocation BND,3300,77.61,0.0,-256113.0,Traditional IRA
+2016-01-04,Buy,SCHD,Opening retirement allocation SCHD,800,37.49,0.0,-29992.0,Taxable Brokerage
+2016-01-04,Buy,SHY,Opening retirement allocation SHY,900,81.84,0.0,-73656.0,Taxable Brokerage
+2016-01-04,Buy,VCSH,Opening retirement allocation VCSH,1650,74.75,0.0,-123337.5,Traditional IRA
+2016-01-04,Buy,VIG,Opening retirement allocation VIG,500,74.99,0.0,-37495.0,Taxable Brokerage
+2016-01-04,Buy,VTI,Opening retirement allocation VTI,350,90.16,0.0,-31556.0,Taxable Brokerage
+2017-01-22,Sell,BIL,Planned retirement spending sale BIL,21.6,91.47,0.05,1975.7,Traditional IRA
+2017-01-22,Sell,VCSH,Planned retirement spending sale VCSH,29.4961,75.41,0.05,2224.25,Traditional IRA
+2017-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-02-22,Sell,BIL,Planned retirement spending sale BIL,21.2112,91.62,0.05,1943.32,Traditional IRA
+2017-02-22,Sell,VCSH,Planned retirement spending sale VCSH,29.1691,75.68,0.05,2207.47,Traditional IRA
+2017-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1724.86,Traditional IRA
+2017-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,1194.7,Traditional IRA
+2017-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2163.84,Traditional IRA
+2017-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,305.35,Taxable Brokerage
+2017-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,521.89,Taxable Brokerage
+2017-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,936.56,Traditional IRA
+2017-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,201.02,Taxable Brokerage
+2017-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,157.04,Taxable Brokerage
+2017-03-22,Sell,BIL,Planned retirement spending sale BIL,20.8294,91.77,0.05,1911.46,Traditional IRA
+2017-03-22,Sell,BND,Planned retirement spending sale BND,1.4227,79.48,0.05,113.03,Traditional IRA
+2017-03-22,Sell,VCSH,Planned retirement spending sale VCSH,28.644,75.95,0.05,2175.46,Traditional IRA
+2017-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-04-22,Sell,BIL,Planned retirement spending sale BIL,20.4545,91.66,0.05,1874.81,Traditional IRA
+2017-04-22,Sell,BND,Planned retirement spending sale BND,2.4849,79.07,0.05,196.43,Traditional IRA
+2017-04-22,Sell,VCSH,Planned retirement spending sale VCSH,28.1284,75.68,0.05,2128.71,Traditional IRA
+2017-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-05-22,Sell,BIL,Planned retirement spending sale BIL,20.0863,91.82,0.05,1844.27,Traditional IRA
+2017-05-22,Sell,BND,Planned retirement spending sale BND,3.2408,79.49,0.05,257.56,Traditional IRA
+2017-05-22,Sell,VCSH,Planned retirement spending sale VCSH,27.6221,75.96,0.05,2098.12,Traditional IRA
+2017-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1715.11,Traditional IRA
+2017-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,1130.47,Traditional IRA
+2017-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2148.02,Traditional IRA
+2017-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,305.06,Taxable Brokerage
+2017-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,521.07,Taxable Brokerage
+2017-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,883.97,Traditional IRA
+2017-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,200.71,Taxable Brokerage
+2017-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,155.9,Taxable Brokerage
+2017-06-22,Sell,BIL,Planned retirement spending sale BIL,19.7247,91.71,0.05,1808.9,Traditional IRA
+2017-06-22,Sell,BND,Planned retirement spending sale BND,4.275,79.08,0.05,338.02,Traditional IRA
+2017-06-22,Sell,VCSH,Planned retirement spending sale VCSH,27.1249,75.69,0.05,2053.03,Traditional IRA
+2017-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-07-22,Sell,BIL,Planned retirement spending sale BIL,19.3697,91.86,0.05,1779.25,Traditional IRA
+2017-07-22,Sell,BND,Planned retirement spending sale BND,4.9997,79.5,0.05,397.43,Traditional IRA
+2017-07-22,Sell,VCSH,Planned retirement spending sale VCSH,26.6367,75.96,0.05,2023.27,Traditional IRA
+2017-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-08-22,Sell,BIL,Planned retirement spending sale BIL,19.021,92.02,0.05,1750.26,Traditional IRA
+2017-08-22,Sell,BND,Planned retirement spending sale BND,5.7029,79.93,0.05,455.78,Traditional IRA
+2017-08-22,Sell,VCSH,Planned retirement spending sale VCSH,26.1572,76.23,0.05,1993.91,Traditional IRA
+2017-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1723.68,Traditional IRA
+2017-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,1072.86,Traditional IRA
+2017-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2150.15,Traditional IRA
+2017-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,313.49,Taxable Brokerage
+2017-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,522.52,Taxable Brokerage
+2017-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,840.07,Traditional IRA
+2017-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,206.15,Taxable Brokerage
+2017-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,161.5,Taxable Brokerage
+2017-09-22,Sell,BIL,Planned retirement spending sale BIL,18.6787,91.91,0.05,1716.71,Traditional IRA
+2017-09-22,Sell,BND,Planned retirement spending sale BND,6.6902,79.51,0.05,531.89,Traditional IRA
+2017-09-22,Sell,VCSH,Planned retirement spending sale VCSH,25.6864,75.97,0.05,1951.35,Traditional IRA
+2017-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-10-22,Sell,BIL,Planned retirement spending sale BIL,18.3424,92.06,0.05,1688.55,Traditional IRA
+2017-10-22,Sell,BND,Planned retirement spending sale BND,7.3608,79.94,0.05,588.37,Traditional IRA
+2017-10-22,Sell,VCSH,Planned retirement spending sale VCSH,25.224,76.24,0.05,1923.03,Traditional IRA
+2017-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-11-22,Sell,BIL,Planned retirement spending sale BIL,18.0123,91.95,0.05,1656.18,Traditional IRA
+2017-11-22,Sell,BND,Planned retirement spending sale BND,8.3231,79.52,0.05,661.8,Traditional IRA
+2017-11-22,Sell,VCSH,Planned retirement spending sale VCSH,24.77,75.98,0.05,1881.97,Traditional IRA
+2017-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2017-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1732.42,Traditional IRA
+2017-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,1018.17,Traditional IRA
+2017-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2147.02,Traditional IRA
+2017-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,322.06,Taxable Brokerage
+2017-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,523.97,Taxable Brokerage
+2017-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,798.45,Traditional IRA
+2017-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,211.68,Taxable Brokerage
+2017-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,167.22,Taxable Brokerage
+2017-12-22,Sell,BIL,Planned retirement spending sale BIL,17.6881,92.11,0.05,1629.2,Traditional IRA
+2017-12-22,Sell,BND,Planned retirement spending sale BND,8.9573,79.95,0.05,716.09,Traditional IRA
+2017-12-22,Sell,VCSH,Planned retirement spending sale VCSH,24.3241,76.25,0.05,1854.66,Traditional IRA
+2017-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4200,Checking
+2018-01-22,Sell,BIL,Planned retirement spending sale BIL,17.3697,92.03,0.05,1598.48,Traditional IRA
+2018-01-22,Sell,BND,Planned retirement spending sale BND,12.1218,79.63,0.05,965.21,Traditional IRA
+2018-01-22,Sell,VCSH,Planned retirement spending sale VCSH,23.8863,76.04,0.05,1816.26,Traditional IRA
+2018-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-02-22,Sell,BIL,Planned retirement spending sale BIL,17.057,92.19,0.05,1572.43,Traditional IRA
+2018-02-22,Sell,BND,Planned retirement spending sale BND,12.7083,80.06,0.05,1017.38,Traditional IRA
+2018-02-22,Sell,VCSH,Planned retirement spending sale VCSH,23.4564,76.32,0.05,1790.14,Traditional IRA
+2018-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1743.17,Traditional IRA
+2018-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,966.58,Traditional IRA
+2018-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2139.09,Traditional IRA
+2018-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,331.85,Taxable Brokerage
+2018-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,525.67,Taxable Brokerage
+2018-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,759.48,Traditional IRA
+2018-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,218.05,Taxable Brokerage
+2018-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,173.95,Taxable Brokerage
+2018-03-22,Sell,BIL,Planned retirement spending sale BIL,16.75,92.34,0.05,1546.65,Traditional IRA
+2018-03-22,Sell,BND,Planned retirement spending sale BND,13.2839,80.49,0.05,1069.17,Traditional IRA
+2018-03-22,Sell,VCSH,Planned retirement spending sale VCSH,23.0341,76.59,0.05,1764.13,Traditional IRA
+2018-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-04-22,Sell,BIL,Planned retirement spending sale BIL,16.4485,92.23,0.05,1517.0,Traditional IRA
+2018-04-22,Sell,BND,Planned retirement spending sale BND,14.1967,80.07,0.05,1136.68,Traditional IRA
+2018-04-22,Sell,VCSH,Planned retirement spending sale VCSH,22.6195,76.32,0.05,1726.27,Traditional IRA
+2018-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-05-22,Sell,BIL,Planned retirement spending sale BIL,16.1524,92.38,0.05,1492.11,Traditional IRA
+2018-05-22,Sell,BND,Planned retirement spending sale BND,14.7415,80.5,0.05,1186.64,Traditional IRA
+2018-05-22,Sell,VCSH,Planned retirement spending sale VCSH,22.2124,76.59,0.05,1701.2,Traditional IRA
+2018-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1733.42,Traditional IRA
+2018-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,914.72,Traditional IRA
+2018-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2100.3,Traditional IRA
+2018-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,331.49,Taxable Brokerage
+2018-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,524.85,Taxable Brokerage
+2018-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,716.76,Traditional IRA
+2018-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,217.72,Taxable Brokerage
+2018-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,172.7,Taxable Brokerage
+2018-06-22,Sell,BIL,Planned retirement spending sale BIL,15.8617,92.27,0.05,1463.51,Traditional IRA
+2018-06-22,Sell,BND,Planned retirement spending sale BND,15.6292,80.08,0.05,1251.54,Traditional IRA
+2018-06-22,Sell,VCSH,Planned retirement spending sale VCSH,21.8125,76.33,0.05,1664.9,Traditional IRA
+2018-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-07-22,Sell,BIL,Planned retirement spending sale BIL,15.5762,92.43,0.05,1439.66,Traditional IRA
+2018-07-22,Sell,BND,Planned retirement spending sale BND,16.1425,80.51,0.05,1299.58,Traditional IRA
+2018-07-22,Sell,VCSH,Planned retirement spending sale VCSH,21.4199,76.6,0.05,1640.71,Traditional IRA
+2018-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-08-22,Sell,BIL,Planned retirement spending sale BIL,15.2958,92.32,0.05,1412.06,Traditional IRA
+2018-08-22,Sell,BND,Planned retirement spending sale BND,17.0134,80.08,0.05,1362.38,Traditional IRA
+2018-08-22,Sell,VCSH,Planned retirement spending sale VCSH,21.0344,76.33,0.05,1605.51,Traditional IRA
+2018-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1741.99,Traditional IRA
+2018-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,868.09,Traditional IRA
+2018-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2079.44,Traditional IRA
+2018-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,340.63,Taxable Brokerage
+2018-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,526.3,Taxable Brokerage
+2018-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,681.24,Traditional IRA
+2018-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,223.63,Taxable Brokerage
+2018-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,178.89,Taxable Brokerage
+2018-09-22,Sell,BIL,Planned retirement spending sale BIL,15.0205,92.48,0.05,1389.05,Traditional IRA
+2018-09-22,Sell,BND,Planned retirement spending sale BND,17.4934,80.52,0.05,1408.52,Traditional IRA
+2018-09-22,Sell,VCSH,Planned retirement spending sale VCSH,20.6557,76.61,0.05,1582.38,Traditional IRA
+2018-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-10-22,Sell,BIL,Planned retirement spending sale BIL,14.7501,92.63,0.05,1366.25,Traditional IRA
+2018-10-22,Sell,BND,Planned retirement spending sale BND,17.9663,80.95,0.05,1454.32,Traditional IRA
+2018-10-22,Sell,VCSH,Planned retirement spending sale VCSH,20.2839,76.88,0.05,1559.38,Traditional IRA
+2018-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-11-22,Sell,BIL,Planned retirement spending sale BIL,14.4846,92.52,0.05,1340.07,Traditional IRA
+2018-11-22,Sell,BND,Planned retirement spending sale BND,18.8004,80.53,0.05,1513.95,Traditional IRA
+2018-11-22,Sell,VCSH,Planned retirement spending sale VCSH,19.9188,76.61,0.05,1525.93,Traditional IRA
+2018-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2018-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1750.73,Traditional IRA
+2018-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,823.83,Traditional IRA
+2018-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2054.57,Traditional IRA
+2018-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,349.99,Taxable Brokerage
+2018-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,527.75,Taxable Brokerage
+2018-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,647.47,Traditional IRA
+2018-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,229.64,Taxable Brokerage
+2018-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,185.22,Taxable Brokerage
+2018-12-22,Sell,BIL,Planned retirement spending sale BIL,14.2239,92.67,0.05,1318.08,Traditional IRA
+2018-12-22,Sell,BND,Planned retirement spending sale BND,19.2438,80.96,0.05,1557.93,Traditional IRA
+2018-12-22,Sell,VCSH,Planned retirement spending sale VCSH,19.5603,76.89,0.05,1503.94,Traditional IRA
+2018-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4380,Checking
+2019-01-22,Sell,BIL,Planned retirement spending sale BIL,13.9678,92.6,0.05,1293.37,Traditional IRA
+2019-01-22,Sell,BND,Planned retirement spending sale BND,22.2445,80.64,0.05,1793.75,Traditional IRA
+2019-01-22,Sell,VCSH,Planned retirement spending sale VCSH,19.2082,76.68,0.05,1472.83,Traditional IRA
+2019-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-02-22,Sell,BIL,Planned retirement spending sale BIL,13.7164,92.75,0.05,1272.15,Traditional IRA
+2019-02-22,Sell,BND,Planned retirement spending sale BND,22.6501,81.07,0.05,1836.19,Traditional IRA
+2019-02-22,Sell,VCSH,Planned retirement spending sale VCSH,18.8625,76.96,0.05,1451.61,Traditional IRA
+2019-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1743.0,Traditional IRA
+2019-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,779.89,Traditional IRA
+2019-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,2003.78,Traditional IRA
+2019-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,350.57,Taxable Brokerage
+2019-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,527.25,Taxable Brokerage
+2019-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,611.53,Traditional IRA
+2019-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,229.92,Taxable Brokerage
+2019-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,184.66,Taxable Brokerage
+2019-03-22,Sell,BIL,Planned retirement spending sale BIL,13.4695,92.64,0.05,1247.76,Traditional IRA
+2019-03-22,Sell,BND,Planned retirement spending sale BND,23.4594,80.64,0.05,1891.72,Traditional IRA
+2019-03-22,Sell,VCSH,Planned retirement spending sale VCSH,18.5229,76.69,0.05,1420.47,Traditional IRA
+2019-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-04-22,Sell,BIL,Planned retirement spending sale BIL,13.2271,92.8,0.05,1227.42,Traditional IRA
+2019-04-22,Sell,BND,Planned retirement spending sale BND,23.8378,81.08,0.05,1932.72,Traditional IRA
+2019-04-22,Sell,VCSH,Planned retirement spending sale VCSH,18.1895,76.96,0.05,1399.81,Traditional IRA
+2019-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-05-22,Sell,BIL,Planned retirement spending sale BIL,12.989,92.95,0.05,1207.28,Traditional IRA
+2019-05-22,Sell,BND,Planned retirement spending sale BND,24.2068,81.51,0.05,1973.05,Traditional IRA
+2019-05-22,Sell,VCSH,Planned retirement spending sale VCSH,17.8621,77.24,0.05,1379.62,Traditional IRA
+2019-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1751.74,Traditional IRA
+2019-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,740.12,Traditional IRA
+2019-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1967.13,Traditional IRA
+2019-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,360.29,Taxable Brokerage
+2019-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,528.7,Taxable Brokerage
+2019-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,581.29,Traditional IRA
+2019-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,236.17,Taxable Brokerage
+2019-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,191.29,Taxable Brokerage
+2019-06-22,Sell,BIL,Planned retirement spending sale BIL,12.7552,92.84,0.05,1184.14,Traditional IRA
+2019-06-22,Sell,BND,Planned retirement spending sale BND,24.9822,81.09,0.05,2025.76,Traditional IRA
+2019-06-22,Sell,VCSH,Planned retirement spending sale VCSH,17.5406,76.97,0.05,1350.05,Traditional IRA
+2019-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-07-22,Sell,BIL,Planned retirement spending sale BIL,12.5256,93.0,0.05,1164.83,Traditional IRA
+2019-07-22,Sell,BND,Planned retirement spending sale BND,25.3263,81.52,0.05,2064.55,Traditional IRA
+2019-07-22,Sell,VCSH,Planned retirement spending sale VCSH,17.2249,77.25,0.05,1330.57,Traditional IRA
+2019-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-08-22,Sell,BIL,Planned retirement spending sale BIL,12.3001,92.89,0.05,1142.51,Traditional IRA
+2019-08-22,Sell,BND,Planned retirement spending sale BND,26.0843,81.1,0.05,2115.39,Traditional IRA
+2019-08-22,Sell,VCSH,Planned retirement spending sale VCSH,16.9148,76.98,0.05,1302.05,Traditional IRA
+2019-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1760.64,Traditional IRA
+2019-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,702.38,Traditional IRA
+2019-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1926.67,Traditional IRA
+2019-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,370.22,Taxable Brokerage
+2019-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,530.14,Taxable Brokerage
+2019-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,552.47,Traditional IRA
+2019-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,242.58,Taxable Brokerage
+2019-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,198.15,Taxable Brokerage
+2019-09-22,Sell,BIL,Planned retirement spending sale BIL,12.0787,93.05,0.05,1123.87,Traditional IRA
+2019-09-22,Sell,BND,Planned retirement spending sale BND,26.4078,81.53,0.05,2152.98,Traditional IRA
+2019-09-22,Sell,VCSH,Planned retirement spending sale VCSH,16.6104,77.25,0.05,1283.1,Traditional IRA
+2019-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-10-22,Sell,BIL,Planned retirement spending sale BIL,11.8613,93.2,0.05,1105.42,Traditional IRA
+2019-10-22,Sell,BND,Planned retirement spending sale BND,26.7172,81.97,0.05,2189.96,Traditional IRA
+2019-10-22,Sell,VCSH,Planned retirement spending sale VCSH,16.3114,77.53,0.05,1264.57,Traditional IRA
+2019-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-11-22,Sell,BIL,Planned retirement spending sale BIL,11.6478,93.09,0.05,1084.24,Traditional IRA
+2019-11-22,Sell,BND,Planned retirement spending sale BND,27.45,81.54,0.05,2238.22,Traditional IRA
+2019-11-22,Sell,VCSH,Planned retirement spending sale VCSH,16.0178,77.26,0.05,1237.49,Traditional IRA
+2019-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2019-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1769.38,Traditional IRA
+2019-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,666.56,Traditional IRA
+2019-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1882.58,Traditional IRA
+2019-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,380.3,Taxable Brokerage
+2019-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,531.59,Taxable Brokerage
+2019-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,525.06,Traditional IRA
+2019-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,249.09,Taxable Brokerage
+2019-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,205.17,Taxable Brokerage
+2019-12-22,Sell,BIL,Planned retirement spending sale BIL,11.4382,93.25,0.05,1066.56,Traditional IRA
+2019-12-22,Sell,BND,Planned retirement spending sale BND,27.7364,81.98,0.05,2273.78,Traditional IRA
+2019-12-22,Sell,VCSH,Planned retirement spending sale VCSH,15.7294,77.54,0.05,1219.61,Traditional IRA
+2019-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4560,Checking
+2020-01-22,Sell,BIL,Planned retirement spending sale BIL,11.2323,93.17,0.05,1046.46,Traditional IRA
+2020-01-22,Sell,BND,Planned retirement spending sale BND,30.6041,81.66,0.05,2499.08,Traditional IRA
+2020-01-22,Sell,VCSH,Planned retirement spending sale VCSH,15.4463,77.33,0.05,1194.41,Traditional IRA
+2020-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-02-22,Sell,BIL,Planned retirement spending sale BIL,11.0301,93.33,0.05,1029.39,Traditional IRA
+2020-02-22,Sell,BND,Planned retirement spending sale BND,30.8581,82.1,0.05,2533.4,Traditional IRA
+2020-02-22,Sell,VCSH,Planned retirement spending sale VCSH,15.1683,77.61,0.05,1177.16,Traditional IRA
+2020-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1814.4,Traditional IRA
+2020-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,649.96,Traditional IRA
+2020-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1869.61,Traditional IRA
+2020-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,297.22,Taxable Brokerage
+2020-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,546.97,Taxable Brokerage
+2020-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,510.81,Traditional IRA
+2020-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,194.58,Taxable Brokerage
+2020-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,159.59,Taxable Brokerage
+2020-03-22,Sell,BIL,Planned retirement spending sale BIL,10.8315,96.01,0.05,1039.88,Traditional IRA
+2020-03-22,Sell,BND,Planned retirement spending sale BND,29.8867,84.11,0.05,2513.72,Traditional IRA
+2020-03-22,Sell,VCSH,Planned retirement spending sale VCSH,14.8952,79.65,0.05,1186.35,Traditional IRA
+2020-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-04-22,Sell,BIL,Planned retirement spending sale BIL,10.6366,96.17,0.05,1022.87,Traditional IRA
+2020-04-22,Sell,BND,Planned retirement spending sale BND,30.1276,84.57,0.05,2547.84,Traditional IRA
+2020-04-22,Sell,VCSH,Planned retirement spending sale VCSH,14.6271,79.94,0.05,1169.24,Traditional IRA
+2020-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-05-22,Sell,BIL,Planned retirement spending sale BIL,10.4451,96.33,0.05,1006.13,Traditional IRA
+2020-05-22,Sell,BND,Planned retirement spending sale BND,30.3636,85.02,0.05,2581.46,Traditional IRA
+2020-05-22,Sell,VCSH,Planned retirement spending sale VCSH,14.3638,80.23,0.05,1152.36,Traditional IRA
+2020-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1770.38,Traditional IRA
+2020-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,598.82,Traditional IRA
+2020-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1764.14,Traditional IRA
+2020-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,391.61,Taxable Brokerage
+2020-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,532.54,Taxable Brokerage
+2020-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,471.33,Traditional IRA
+2020-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,256.24,Taxable Brokerage
+2020-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,211.95,Taxable Brokerage
+2020-06-22,Sell,BIL,Planned retirement spending sale BIL,10.2571,93.42,0.05,958.17,Traditional IRA
+2020-06-22,Sell,BND,Planned retirement spending sale BND,32.7248,82.11,0.05,2686.98,Traditional IRA
+2020-06-22,Sell,VCSH,Planned retirement spending sale VCSH,14.1053,77.62,0.05,1094.8,Traditional IRA
+2020-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-07-22,Sell,BIL,Planned retirement spending sale BIL,10.0725,93.57,0.05,942.43,Traditional IRA
+2020-07-22,Sell,BND,Planned retirement spending sale BND,32.9328,82.55,0.05,2718.55,Traditional IRA
+2020-07-22,Sell,VCSH,Planned retirement spending sale VCSH,13.8514,77.9,0.05,1078.97,Traditional IRA
+2020-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-08-22,Sell,BIL,Planned retirement spending sale BIL,9.8912,93.46,0.05,924.38,Traditional IRA
+2020-08-22,Sell,BND,Planned retirement spending sale BND,33.6062,82.12,0.05,2759.69,Traditional IRA
+2020-08-22,Sell,VCSH,Planned retirement spending sale VCSH,13.6021,77.63,0.05,1055.88,Traditional IRA
+2020-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1779.29,Traditional IRA
+2020-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,568.34,Traditional IRA
+2020-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1706.2,Traditional IRA
+2020-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,402.41,Taxable Brokerage
+2020-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,533.99,Taxable Brokerage
+2020-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,448.01,Traditional IRA
+2020-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,263.2,Taxable Brokerage
+2020-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,219.54,Taxable Brokerage
+2020-09-22,Sell,BIL,Planned retirement spending sale BIL,9.7131,93.62,0.05,909.29,Traditional IRA
+2020-09-22,Sell,BND,Planned retirement spending sale BND,33.7907,82.57,0.05,2790.05,Traditional IRA
+2020-09-22,Sell,VCSH,Planned retirement spending sale VCSH,13.3572,77.91,0.05,1040.61,Traditional IRA
+2020-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-10-22,Sell,BIL,Planned retirement spending sale BIL,9.5383,93.78,0.05,894.45,Traditional IRA
+2020-10-22,Sell,BND,Planned retirement spending sale BND,33.9734,83.01,0.05,2820.08,Traditional IRA
+2020-10-22,Sell,VCSH,Planned retirement spending sale VCSH,13.1168,78.18,0.05,1025.42,Traditional IRA
+2020-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-11-22,Sell,BIL,Planned retirement spending sale BIL,9.3666,93.67,0.05,877.32,Traditional IRA
+2020-11-22,Sell,BND,Planned retirement spending sale BND,34.6233,82.58,0.05,2859.14,Traditional IRA
+2020-11-22,Sell,VCSH,Planned retirement spending sale VCSH,12.8807,77.91,0.05,1003.49,Traditional IRA
+2020-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2020-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1788.19,Traditional IRA
+2020-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,539.35,Traditional IRA
+2020-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1645.38,Traditional IRA
+2020-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,413.42,Taxable Brokerage
+2020-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,535.44,Taxable Brokerage
+2020-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,425.77,Traditional IRA
+2020-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,270.25,Taxable Brokerage
+2020-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,227.32,Taxable Brokerage
+2020-12-22,Sell,BIL,Planned retirement spending sale BIL,9.198,93.82,0.05,862.91,Traditional IRA
+2020-12-22,Sell,BND,Planned retirement spending sale BND,34.7882,83.02,0.05,2888.07,Traditional IRA
+2020-12-22,Sell,VCSH,Planned retirement spending sale VCSH,12.6489,78.19,0.05,988.97,Traditional IRA
+2020-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4740,Checking
+2021-01-22,Sell,BIL,Planned retirement spending sale BIL,9.0324,93.74,0.05,846.65,Traditional IRA
+2021-01-22,Sell,BND,Planned retirement spending sale BND,37.5473,82.69,0.05,3104.74,Traditional IRA
+2021-01-22,Sell,VCSH,Planned retirement spending sale VCSH,12.4212,77.98,0.05,968.56,Traditional IRA
+2021-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-02-22,Sell,BIL,Planned retirement spending sale BIL,8.8699,93.9,0.05,832.83,Traditional IRA
+2021-02-22,Sell,BND,Planned retirement spending sale BND,37.6791,83.14,0.05,3132.59,Traditional IRA
+2021-02-22,Sell,VCSH,Planned retirement spending sale VCSH,12.1976,78.26,0.05,954.53,Traditional IRA
+2021-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1780.3,Traditional IRA
+2021-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,510.53,Traditional IRA
+2021-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1563.8,Traditional IRA
+2021-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,414.14,Taxable Brokerage
+2021-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,534.87,Taxable Brokerage
+2021-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,402.16,Traditional IRA
+2021-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,270.61,Taxable Brokerage
+2021-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,226.65,Taxable Brokerage
+2021-03-22,Sell,BIL,Planned retirement spending sale BIL,8.7102,93.79,0.05,816.88,Traditional IRA
+2021-03-22,Sell,BND,Planned retirement spending sale BND,38.324,82.69,0.05,3168.96,Traditional IRA
+2021-03-22,Sell,VCSH,Planned retirement spending sale VCSH,11.978,77.99,0.05,934.11,Traditional IRA
+2021-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-04-22,Sell,BIL,Planned retirement spending sale BIL,8.5534,93.95,0.05,803.54,Traditional IRA
+2021-04-22,Sell,BND,Planned retirement spending sale BND,38.4396,83.14,0.05,3195.82,Traditional IRA
+2021-04-22,Sell,VCSH,Planned retirement spending sale VCSH,11.7624,78.27,0.05,920.59,Traditional IRA
+2021-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-05-22,Sell,BIL,Planned retirement spending sale BIL,8.3995,94.1,0.05,790.34,Traditional IRA
+2021-05-22,Sell,BND,Planned retirement spending sale BND,38.5501,83.59,0.05,3222.35,Traditional IRA
+2021-05-22,Sell,VCSH,Planned retirement spending sale VCSH,11.5507,78.55,0.05,907.26,Traditional IRA
+2021-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1789.2,Traditional IRA
+2021-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,484.53,Traditional IRA
+2021-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1493.41,Traditional IRA
+2021-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,425.59,Taxable Brokerage
+2021-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,536.38,Taxable Brokerage
+2021-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,382.25,Traditional IRA
+2021-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,277.95,Taxable Brokerage
+2021-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,234.79,Taxable Brokerage
+2021-06-22,Sell,BIL,Planned retirement spending sale BIL,8.2483,93.99,0.05,775.21,Traditional IRA
+2021-06-22,Sell,BND,Planned retirement spending sale BND,39.1707,83.15,0.05,3256.99,Traditional IRA
+2021-06-22,Sell,VCSH,Planned retirement spending sale VCSH,11.3428,78.27,0.05,887.75,Traditional IRA
+2021-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-07-22,Sell,BIL,Planned retirement spending sale BIL,8.0998,94.15,0.05,762.55,Traditional IRA
+2021-07-22,Sell,BND,Planned retirement spending sale BND,38.4859,83.6,0.05,3217.37,Traditional IRA
+2021-07-22,Sell,VCSH,Planned retirement spending sale VCSH,11.1386,78.55,0.05,874.89,Traditional IRA
+2021-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-08-22,Sell,AGG,Planned retirement spending sale AGG,1.625,106.49,0.05,173.0,Traditional IRA
+2021-08-22,Sell,BIL,Planned retirement spending sale BIL,7.954,94.04,0.05,747.94,Traditional IRA
+2021-08-22,Sell,BND,Planned retirement spending sale BND,37.7932,83.16,0.05,3142.83,Traditional IRA
+2021-08-22,Sell,VCSH,Planned retirement spending sale VCSH,10.9381,78.28,0.05,856.18,Traditional IRA
+2021-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1796.88,Traditional IRA
+2021-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,459.81,Traditional IRA
+2021-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1422.04,Traditional IRA
+2021-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,437.33,Taxable Brokerage
+2021-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,537.83,Taxable Brokerage
+2021-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,363.32,Traditional IRA
+2021-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,285.5,Taxable Brokerage
+2021-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,243.19,Taxable Brokerage
+2021-09-22,Sell,AGG,Planned retirement spending sale AGG,2.2189,107.05,0.05,237.48,Traditional IRA
+2021-09-22,Sell,BIL,Planned retirement spending sale BIL,7.8108,94.2,0.05,735.73,Traditional IRA
+2021-09-22,Sell,BND,Planned retirement spending sale BND,37.1129,83.61,0.05,3102.96,Traditional IRA
+2021-09-22,Sell,VCSH,Planned retirement spending sale VCSH,10.7412,78.56,0.05,843.78,Traditional IRA
+2021-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-10-22,Sell,AGG,Planned retirement spending sale AGG,3.2092,106.46,0.05,341.6,Traditional IRA
+2021-10-22,Sell,BIL,Planned retirement spending sale BIL,7.6702,94.09,0.05,721.64,Traditional IRA
+2021-10-22,Sell,BND,Planned retirement spending sale BND,36.4449,83.17,0.05,3031.07,Traditional IRA
+2021-10-22,Sell,VCSH,Planned retirement spending sale VCSH,10.5479,78.28,0.05,825.64,Traditional IRA
+2021-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-11-22,Sell,AGG,Planned retirement spending sale AGG,3.7733,107.02,0.05,403.77,Traditional IRA
+2021-11-22,Sell,BIL,Planned retirement spending sale BIL,7.5322,94.24,0.05,709.78,Traditional IRA
+2021-11-22,Sell,BND,Planned retirement spending sale BND,35.7889,83.62,0.05,2992.62,Traditional IRA
+2021-11-22,Sell,VCSH,Planned retirement spending sale VCSH,10.358,78.57,0.05,813.78,Traditional IRA
+2021-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2021-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1797.86,Traditional IRA
+2021-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,436.4,Traditional IRA
+2021-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1354.04,Traditional IRA
+2021-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,449.28,Taxable Brokerage
+2021-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,539.34,Taxable Brokerage
+2021-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,345.27,Traditional IRA
+2021-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,293.15,Taxable Brokerage
+2021-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,251.79,Taxable Brokerage
+2021-12-22,Sell,AGG,Planned retirement spending sale AGG,4.3249,107.58,0.05,465.22,Traditional IRA
+2021-12-22,Sell,BIL,Planned retirement spending sale BIL,7.3966,94.4,0.05,698.19,Traditional IRA
+2021-12-22,Sell,BND,Planned retirement spending sale BND,35.1447,84.07,0.05,2954.56,Traditional IRA
+2021-12-22,Sell,VCSH,Planned retirement spending sale VCSH,10.1716,78.85,0.05,801.98,Traditional IRA
+2021-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-4920,Checking
+2022-01-22,Sell,AGG,Planned retirement spending sale AGG,9.9432,100.71,0.05,1001.33,Traditional IRA
+2022-01-22,Sell,BIL,Planned retirement spending sale BIL,7.2634,88.66,0.05,643.92,Traditional IRA
+2022-01-22,Sell,BND,Planned retirement spending sale BND,34.5121,78.71,0.05,2716.4,Traditional IRA
+2022-01-22,Sell,VCSH,Planned retirement spending sale VCSH,9.9885,73.92,0.05,738.3,Traditional IRA
+2022-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-02-22,Sell,AGG,Planned retirement spending sale AGG,10.4434,101.23,0.05,1057.14,Traditional IRA
+2022-02-22,Sell,BIL,Planned retirement spending sale BIL,7.1327,88.81,0.05,633.41,Traditional IRA
+2022-02-22,Sell,BND,Planned retirement spending sale BND,33.8909,79.13,0.05,2681.74,Traditional IRA
+2022-02-22,Sell,VCSH,Planned retirement spending sale VCSH,9.8087,74.19,0.05,727.66,Traditional IRA
+2022-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1662.64,Traditional IRA
+2022-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,388.3,Traditional IRA
+2022-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1200.62,Traditional IRA
+2022-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,423.07,Taxable Brokerage
+2022-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,506.46,Taxable Brokerage
+2022-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,306.56,Traditional IRA
+2022-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,275.93,Taxable Brokerage
+2022-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,236.01,Taxable Brokerage
+2022-03-22,Sell,AGG,Planned retirement spending sale AGG,11.3958,100.68,0.05,1147.28,Traditional IRA
+2022-03-22,Sell,BIL,Planned retirement spending sale BIL,7.0043,88.7,0.05,621.23,Traditional IRA
+2022-03-22,Sell,BND,Planned retirement spending sale BND,33.2808,78.71,0.05,2619.48,Traditional IRA
+2022-03-22,Sell,VCSH,Planned retirement spending sale VCSH,9.6322,73.92,0.05,711.96,Traditional IRA
+2022-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-04-22,Sell,AGG,Planned retirement spending sale AGG,11.8647,101.21,0.05,1200.78,Traditional IRA
+2022-04-22,Sell,BIL,Planned retirement spending sale BIL,6.8782,88.85,0.05,611.08,Traditional IRA
+2022-04-22,Sell,BND,Planned retirement spending sale BND,32.6818,79.14,0.05,2586.39,Traditional IRA
+2022-04-22,Sell,VCSH,Planned retirement spending sale VCSH,9.4588,74.19,0.05,701.7,Traditional IRA
+2022-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-05-22,Sell,AGG,Planned retirement spending sale AGG,12.7916,100.66,0.05,1287.55,Traditional IRA
+2022-05-22,Sell,BIL,Planned retirement spending sale BIL,6.7544,88.75,0.05,599.4,Traditional IRA
+2022-05-22,Sell,BND,Planned retirement spending sale BND,32.0935,78.72,0.05,2526.35,Traditional IRA
+2022-05-22,Sell,VCSH,Planned retirement spending sale VCSH,9.2885,73.93,0.05,686.65,Traditional IRA
+2022-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1641.88,Traditional IRA
+2022-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,368.5,Traditional IRA
+2022-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1143.16,Traditional IRA
+2022-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,434.74,Taxable Brokerage
+2022-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,507.84,Taxable Brokerage
+2022-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,291.36,Traditional IRA
+2022-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,283.43,Taxable Brokerage
+2022-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,244.47,Taxable Brokerage
+2022-06-22,Sell,AGG,Planned retirement spending sale AGG,13.2359,101.18,0.05,1339.16,Traditional IRA
+2022-06-22,Sell,BIL,Planned retirement spending sale BIL,6.6329,88.9,0.05,589.61,Traditional IRA
+2022-06-22,Sell,BND,Planned retirement spending sale BND,31.5158,79.15,0.05,2494.43,Traditional IRA
+2022-06-22,Sell,VCSH,Planned retirement spending sale VCSH,9.1213,74.2,0.05,676.75,Traditional IRA
+2022-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-07-22,Sell,AGG,Planned retirement spending sale AGG,13.6722,101.71,0.05,1390.55,Traditional IRA
+2022-07-22,Sell,BIL,Planned retirement spending sale BIL,6.5135,89.05,0.05,579.98,Traditional IRA
+2022-07-22,Sell,BND,Planned retirement spending sale BND,30.9485,79.57,0.05,2462.52,Traditional IRA
+2022-07-22,Sell,VCSH,Planned retirement spending sale VCSH,8.9571,74.46,0.05,666.9,Traditional IRA
+2022-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-08-22,Sell,AGG,Planned retirement spending sale AGG,14.5593,101.16,0.05,1472.77,Traditional IRA
+2022-08-22,Sell,BIL,Planned retirement spending sale BIL,6.3962,88.94,0.05,568.83,Traditional IRA
+2022-08-22,Sell,BND,Planned retirement spending sale BND,30.3915,79.16,0.05,2405.74,Traditional IRA
+2022-08-22,Sell,VCSH,Planned retirement spending sale VCSH,8.7959,74.2,0.05,652.61,Traditional IRA
+2022-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1616.26,Traditional IRA
+2022-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,349.74,Traditional IRA
+2022-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1088.55,Traditional IRA
+2022-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,446.76,Taxable Brokerage
+2022-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,509.23,Taxable Brokerage
+2022-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,276.91,Traditional IRA
+2022-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,291.1,Taxable Brokerage
+2022-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,253.22,Taxable Brokerage
+2022-09-22,Sell,AGG,Planned retirement spending sale AGG,14.9701,101.69,0.05,1522.26,Traditional IRA
+2022-09-22,Sell,BIL,Planned retirement spending sale BIL,6.2811,89.09,0.05,559.53,Traditional IRA
+2022-09-22,Sell,BND,Planned retirement spending sale BND,29.8444,79.58,0.05,2374.97,Traditional IRA
+2022-09-22,Sell,VCSH,Planned retirement spending sale VCSH,8.6376,74.47,0.05,643.19,Traditional IRA
+2022-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-10-22,Sell,AGG,Planned retirement spending sale AGG,15.835,101.14,0.05,1601.5,Traditional IRA
+2022-10-22,Sell,BIL,Planned retirement spending sale BIL,6.168,88.99,0.05,548.84,Traditional IRA
+2022-10-22,Sell,BND,Planned retirement spending sale BND,29.3072,79.17,0.05,2320.2,Traditional IRA
+2022-10-22,Sell,VCSH,Planned retirement spending sale VCSH,8.4821,74.21,0.05,629.41,Traditional IRA
+2022-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-11-22,Sell,AGG,Planned retirement spending sale AGG,13.2123,108.16,0.05,1428.99,Traditional IRA
+2022-11-22,Sell,BIL,Planned retirement spending sale BIL,6.057,94.83,0.05,574.34,Traditional IRA
+2022-11-22,Sell,BND,Planned retirement spending sale BND,28.7797,84.67,0.05,2436.73,Traditional IRA
+2022-11-22,Sell,VCSH,Planned retirement spending sale VCSH,8.3294,79.23,0.05,659.89,Traditional IRA
+2022-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2022-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1689.72,Traditional IRA
+2022-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,353.09,Traditional IRA
+2022-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1102.58,Traditional IRA
+2022-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,488.23,Taxable Brokerage
+2022-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,543.25,Taxable Brokerage
+2022-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,280.01,Traditional IRA
+2022-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,317.99,Taxable Brokerage
+2022-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,278.89,Taxable Brokerage
+2022-12-22,Sell,AGG,Planned retirement spending sale AGG,13.6033,108.72,0.05,1478.9,Traditional IRA
+2022-12-22,Sell,BIL,Planned retirement spending sale BIL,5.948,94.98,0.05,564.89,Traditional IRA
+2022-12-22,Sell,BND,Planned retirement spending sale BND,28.2616,85.13,0.05,2405.86,Traditional IRA
+2022-12-22,Sell,VCSH,Planned retirement spending sale VCSH,8.1795,79.51,0.05,650.3,Traditional IRA
+2022-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5100,Checking
+2023-01-22,Sell,AGG,Planned retirement spending sale AGG,16.0314,108.27,0.05,1735.67,Traditional IRA
+2023-01-22,Sell,BIL,Planned retirement spending sale BIL,5.8409,94.9,0.05,554.25,Traditional IRA
+2023-01-22,Sell,BND,Planned retirement spending sale BND,27.7529,84.79,0.05,2353.12,Traditional IRA
+2023-01-22,Sell,VCSH,Planned retirement spending sale VCSH,8.0323,79.3,0.05,636.91,Traditional IRA
+2023-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-02-22,Sell,AGG,Planned retirement spending sale AGG,16.3889,108.84,0.05,1783.72,Traditional IRA
+2023-02-22,Sell,BIL,Planned retirement spending sale BIL,5.7358,95.06,0.05,545.2,Traditional IRA
+2023-02-22,Sell,BND,Planned retirement spending sale BND,27.2534,85.25,0.05,2323.3,Traditional IRA
+2023-02-22,Sell,VCSH,Planned retirement spending sale VCSH,7.8877,79.59,0.05,627.73,Traditional IRA
+2023-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1642.41,Traditional IRA
+2023-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,334.22,Traditional IRA
+2023-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,1040.06,Traditional IRA
+2023-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,489.1,Taxable Brokerage
+2023-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,542.68,Taxable Brokerage
+2023-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,264.46,Traditional IRA
+2023-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,318.42,Taxable Brokerage
+2023-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,278.12,Taxable Brokerage
+2023-03-22,Sell,AGG,Planned retirement spending sale AGG,17.2015,108.24,0.05,1861.84,Traditional IRA
+2023-03-22,Sell,BIL,Planned retirement spending sale BIL,5.6325,94.95,0.05,534.76,Traditional IRA
+2023-03-22,Sell,BND,Planned retirement spending sale BND,26.7628,84.79,0.05,2269.17,Traditional IRA
+2023-03-22,Sell,VCSH,Planned retirement spending sale VCSH,7.7457,79.3,0.05,614.18,Traditional IRA
+2023-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-04-22,Sell,AGG,Planned retirement spending sale AGG,17.5374,108.81,0.05,1908.19,Traditional IRA
+2023-04-22,Sell,BIL,Planned retirement spending sale BIL,5.5311,95.11,0.05,526.01,Traditional IRA
+2023-04-22,Sell,BND,Planned retirement spending sale BND,26.2811,85.25,0.05,2240.41,Traditional IRA
+2023-04-22,Sell,VCSH,Planned retirement spending sale VCSH,7.6063,79.59,0.05,605.34,Traditional IRA
+2023-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-05-22,Sell,AGG,Planned retirement spending sale AGG,18.3259,108.22,0.05,1983.18,Traditional IRA
+2023-05-22,Sell,BIL,Planned retirement spending sale BIL,5.4316,95.0,0.05,515.95,Traditional IRA
+2023-05-22,Sell,BND,Planned retirement spending sale BND,25.808,84.8,0.05,2188.47,Traditional IRA
+2023-05-22,Sell,VCSH,Planned retirement spending sale VCSH,7.4694,79.31,0.05,592.35,Traditional IRA
+2023-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1604.58,Traditional IRA
+2023-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,317.2,Traditional IRA
+2023-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,990.24,Traditional IRA
+2023-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,502.63,Taxable Brokerage
+2023-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,544.19,Taxable Brokerage
+2023-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,251.35,Traditional IRA
+2023-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,327.06,Taxable Brokerage
+2023-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,288.08,Taxable Brokerage
+2023-06-22,Sell,AGG,Planned retirement spending sale AGG,18.6413,108.79,0.05,2027.94,Traditional IRA
+2023-06-22,Sell,BIL,Planned retirement spending sale BIL,5.3338,95.15,0.05,507.46,Traditional IRA
+2023-06-22,Sell,BND,Planned retirement spending sale BND,25.3435,85.26,0.05,2160.74,Traditional IRA
+2023-06-22,Sell,VCSH,Planned retirement spending sale VCSH,7.3349,79.6,0.05,583.81,Traditional IRA
+2023-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-07-22,Sell,AGG,Planned retirement spending sale AGG,18.9504,109.35,0.05,2072.18,Traditional IRA
+2023-07-22,Sell,BIL,Planned retirement spending sale BIL,5.2378,95.31,0.05,499.16,Traditional IRA
+2023-07-22,Sell,BND,Planned retirement spending sale BND,24.8873,85.72,0.05,2133.29,Traditional IRA
+2023-07-22,Sell,VCSH,Planned retirement spending sale VCSH,7.2029,79.88,0.05,575.32,Traditional IRA
+2023-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-08-22,Sell,AGG,Planned retirement spending sale AGG,19.7087,108.76,0.05,2143.47,Traditional IRA
+2023-08-22,Sell,BIL,Planned retirement spending sale BIL,5.1435,95.2,0.05,489.61,Traditional IRA
+2023-08-22,Sell,BND,Planned retirement spending sale BND,24.4393,85.27,0.05,2083.89,Traditional IRA
+2023-08-22,Sell,VCSH,Planned retirement spending sale VCSH,7.0732,79.6,0.05,562.98,Traditional IRA
+2023-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1562.43,Traditional IRA
+2023-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,301.04,Traditional IRA
+2023-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,942.9,Traditional IRA
+2023-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,516.46,Taxable Brokerage
+2023-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,545.71,Taxable Brokerage
+2023-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,238.89,Traditional IRA
+2023-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,335.92,Taxable Brokerage
+2023-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,298.38,Taxable Brokerage
+2023-09-22,Sell,AGG,Planned retirement spending sale AGG,19.9956,109.33,0.05,2186.07,Traditional IRA
+2023-09-22,Sell,BIL,Planned retirement spending sale BIL,5.0509,95.36,0.05,481.6,Traditional IRA
+2023-09-22,Sell,BND,Planned retirement spending sale BND,23.9994,85.73,0.05,2057.42,Traditional IRA
+2023-09-22,Sell,VCSH,Planned retirement spending sale VCSH,6.9459,79.89,0.05,554.86,Traditional IRA
+2023-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-10-22,Sell,AGG,Planned retirement spending sale AGG,20.7363,108.74,0.05,2254.82,Traditional IRA
+2023-10-22,Sell,BIL,Planned retirement spending sale BIL,4.96,95.25,0.05,472.39,Traditional IRA
+2023-10-22,Sell,BND,Planned retirement spending sale BND,23.5674,85.28,0.05,2009.78,Traditional IRA
+2023-10-22,Sell,VCSH,Planned retirement spending sale VCSH,6.8209,79.61,0.05,542.96,Traditional IRA
+2023-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-11-22,Sell,AGG,Planned retirement spending sale AGG,21.0047,109.31,0.05,2295.97,Traditional IRA
+2023-11-22,Sell,BIL,Planned retirement spending sale BIL,4.8708,95.41,0.05,464.67,Traditional IRA
+2023-11-22,Sell,BND,Planned retirement spending sale BND,23.1432,85.74,0.05,1984.25,Traditional IRA
+2023-11-22,Sell,VCSH,Planned retirement spending sale VCSH,6.6981,79.89,0.05,535.06,Traditional IRA
+2023-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2023-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1516.03,Traditional IRA
+2023-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,285.67,Traditional IRA
+2023-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,897.79,Traditional IRA
+2023-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,530.57,Taxable Brokerage
+2023-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,547.15,Taxable Brokerage
+2023-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,227.07,Traditional IRA
+2023-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,344.94,Taxable Brokerage
+2023-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,308.92,Taxable Brokerage
+2023-12-22,Sell,AGG,Planned retirement spending sale AGG,21.265,109.88,0.05,2336.55,Traditional IRA
+2023-12-22,Sell,BIL,Planned retirement spending sale BIL,4.7831,95.57,0.05,457.07,Traditional IRA
+2023-12-22,Sell,BND,Planned retirement spending sale BND,22.7267,86.2,0.05,1958.99,Traditional IRA
+2023-12-22,Sell,VCSH,Planned retirement spending sale VCSH,6.5776,80.18,0.05,527.34,Traditional IRA
+2023-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5280,Checking
+2024-01-22,Sell,AGG,Planned retirement spending sale AGG,23.5688,109.42,0.05,2578.85,Traditional IRA
+2024-01-22,Sell,BIL,Planned retirement spending sale BIL,4.697,95.49,0.05,448.47,Traditional IRA
+2024-01-22,Sell,BND,Planned retirement spending sale BND,22.3176,85.86,0.05,1916.14,Traditional IRA
+2024-01-22,Sell,VCSH,Planned retirement spending sale VCSH,6.4592,79.97,0.05,516.49,Traditional IRA
+2024-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-02-22,Sell,AGG,Planned retirement spending sale AGG,23.8032,109.99,0.05,2618.06,Traditional IRA
+2024-02-22,Sell,BIL,Planned retirement spending sale BIL,4.6124,95.65,0.05,441.13,Traditional IRA
+2024-02-22,Sell,BND,Planned retirement spending sale BND,21.9159,86.32,0.05,1891.73,Traditional IRA
+2024-02-22,Sell,VCSH,Planned retirement spending sale VCSH,6.3429,80.26,0.05,509.03,Traditional IRA
+2024-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1449.34,Traditional IRA
+2024-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,270.43,Traditional IRA
+2024-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,846.92,Traditional IRA
+2024-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,531.65,Taxable Brokerage
+2024-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,546.65,Taxable Brokerage
+2024-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,214.46,Traditional IRA
+2024-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,345.49,Taxable Brokerage
+2024-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,308.17,Taxable Brokerage
+2024-03-22,Sell,AGG,Planned retirement spending sale AGG,24.5088,109.4,0.05,2681.21,Traditional IRA
+2024-03-22,Sell,BIL,Planned retirement spending sale BIL,4.5294,95.54,0.05,432.69,Traditional IRA
+2024-03-22,Sell,BND,Planned retirement spending sale BND,21.5214,85.87,0.05,1847.99,Traditional IRA
+2024-03-22,Sell,VCSH,Planned retirement spending sale VCSH,6.2287,79.97,0.05,498.06,Traditional IRA
+2024-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-04-22,Sell,AGG,Planned retirement spending sale AGG,24.7256,109.97,0.05,2719.02,Traditional IRA
+2024-04-22,Sell,BIL,Planned retirement spending sale BIL,4.4479,95.7,0.05,425.61,Traditional IRA
+2024-04-22,Sell,BND,Planned retirement spending sale BND,21.134,86.33,0.05,1824.45,Traditional IRA
+2024-04-22,Sell,VCSH,Planned retirement spending sale VCSH,6.1166,80.26,0.05,490.87,Traditional IRA
+2024-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-05-22,Sell,AGG,Planned retirement spending sale AGG,25.4179,109.37,0.05,2779.91,Traditional IRA
+2024-05-22,Sell,BIL,Planned retirement spending sale BIL,4.3678,95.58,0.05,417.42,Traditional IRA
+2024-05-22,Sell,BND,Planned retirement spending sale BND,20.7536,85.88,0.05,1782.27,Traditional IRA
+2024-05-22,Sell,VCSH,Planned retirement spending sale VCSH,6.0065,79.98,0.05,480.35,Traditional IRA
+2024-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1390.97,Traditional IRA
+2024-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,256.66,Traditional IRA
+2024-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,806.39,Traditional IRA
+2024-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,546.34,Taxable Brokerage
+2024-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,548.1,Taxable Brokerage
+2024-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,203.83,Traditional IRA
+2024-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,354.87,Taxable Brokerage
+2024-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,319.19,Taxable Brokerage
+2024-06-22,Sell,AGG,Planned retirement spending sale AGG,25.6179,109.94,0.05,2816.38,Traditional IRA
+2024-06-22,Sell,BIL,Planned retirement spending sale BIL,4.2892,95.74,0.05,410.6,Traditional IRA
+2024-06-22,Sell,BND,Planned retirement spending sale BND,20.38,86.34,0.05,1759.56,Traditional IRA
+2024-06-22,Sell,VCSH,Planned retirement spending sale VCSH,5.8984,80.27,0.05,473.41,Traditional IRA
+2024-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-07-22,Sell,AGG,Planned retirement spending sale AGG,25.8099,110.52,0.05,2852.46,Traditional IRA
+2024-07-22,Sell,BIL,Planned retirement spending sale BIL,4.212,95.9,0.05,403.88,Traditional IRA
+2024-07-22,Sell,BND,Planned retirement spending sale BND,20.0132,86.8,0.05,1737.1,Traditional IRA
+2024-07-22,Sell,VCSH,Planned retirement spending sale VCSH,5.7922,80.55,0.05,466.51,Traditional IRA
+2024-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-08-22,Sell,AGG,Planned retirement spending sale AGG,26.4768,109.92,0.05,2910.28,Traditional IRA
+2024-08-22,Sell,BIL,Planned retirement spending sale BIL,4.1362,95.79,0.05,396.16,Traditional IRA
+2024-08-22,Sell,BND,Planned retirement spending sale BND,19.6529,86.35,0.05,1696.98,Traditional IRA
+2024-08-22,Sell,VCSH,Planned retirement spending sale VCSH,5.688,80.27,0.05,456.53,Traditional IRA
+2024-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1329.07,Traditional IRA
+2024-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,243.58,Traditional IRA
+2024-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,767.87,Traditional IRA
+2024-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,561.38,Taxable Brokerage
+2024-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,549.61,Taxable Brokerage
+2024-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,193.74,Traditional IRA
+2024-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,364.47,Taxable Brokerage
+2024-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,330.58,Taxable Brokerage
+2024-09-22,Sell,AGG,Planned retirement spending sale AGG,26.6506,110.5,0.05,2944.84,Traditional IRA
+2024-09-22,Sell,BIL,Planned retirement spending sale BIL,4.0617,95.95,0.05,389.67,Traditional IRA
+2024-09-22,Sell,BND,Planned retirement spending sale BND,19.2992,86.82,0.05,1675.51,Traditional IRA
+2024-09-22,Sell,VCSH,Planned retirement spending sale VCSH,5.5856,80.56,0.05,449.93,Traditional IRA
+2024-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-10-22,Sell,AGG,Planned retirement spending sale AGG,26.5852,109.9,0.05,2921.66,Traditional IRA
+2024-10-22,Sell,BIL,Planned retirement spending sale BIL,3.9886,95.84,0.05,382.22,Traditional IRA
+2024-10-22,Sell,BND,Planned retirement spending sale BND,18.9518,86.36,0.05,1636.63,Traditional IRA
+2024-10-22,Sell,VCSH,Planned retirement spending sale VCSH,5.485,80.28,0.05,440.29,Traditional IRA
+2024-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-11-22,Sell,AGG,Planned retirement spending sale AGG,26.1067,110.47,0.05,2883.96,Traditional IRA
+2024-11-22,Sell,BIL,Planned retirement spending sale BIL,3.9168,96.0,0.05,375.96,Traditional IRA
+2024-11-22,Sell,BND,Planned retirement spending sale BND,18.6107,86.83,0.05,1615.92,Traditional IRA
+2024-11-22,Sell,SHY,Planned retirement spending sale SHY,1.7212,87.29,0.05,150.19,Taxable Brokerage
+2024-11-22,Sell,VCSH,Planned retirement spending sale VCSH,5.3863,80.57,0.05,433.92,Traditional IRA
+2024-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2024-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1251.76,Traditional IRA
+2024-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,230.49,Traditional IRA
+2024-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,723.38,Traditional IRA
+2024-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,560.66,Taxable Brokerage
+2024-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,547.74,Taxable Brokerage
+2024-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,182.83,Traditional IRA
+2024-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,363.8,Taxable Brokerage
+2024-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,328.04,Taxable Brokerage
+2024-12-22,Sell,AGG,Planned retirement spending sale AGG,25.6367,109.87,0.05,2816.65,Traditional IRA
+2024-12-22,Sell,BIL,Planned retirement spending sale BIL,3.8463,95.89,0.05,368.77,Traditional IRA
+2024-12-22,Sell,BND,Planned retirement spending sale BND,18.2757,86.37,0.05,1578.42,Traditional IRA
+2024-12-22,Sell,SHY,Planned retirement spending sale SHY,3.1166,87.12,0.05,271.47,Taxable Brokerage
+2024-12-22,Sell,VCSH,Planned retirement spending sale VCSH,5.2894,80.29,0.05,424.64,Traditional IRA
+2024-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5460,Checking
+2025-01-22,Sell,AGG,Planned retirement spending sale AGG,25.1753,110.59,0.05,2784.09,Traditional IRA
+2025-01-22,Sell,BIL,Planned retirement spending sale BIL,3.7771,96.08,0.05,362.85,Traditional IRA
+2025-01-22,Sell,BND,Planned retirement spending sale BND,17.9467,86.95,0.05,1560.42,Traditional IRA
+2025-01-22,Sell,SHY,Planned retirement spending sale SHY,5.8812,87.37,0.05,513.79,Taxable Brokerage
+2025-01-22,Sell,VCSH,Planned retirement spending sale VCSH,5.1941,80.64,0.05,418.8,Traditional IRA
+2025-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-02-22,Sell,AGG,Planned retirement spending sale AGG,24.7221,111.17,0.05,2748.31,Traditional IRA
+2025-02-22,Sell,BIL,Planned retirement spending sale BIL,3.7091,96.24,0.05,356.91,Traditional IRA
+2025-02-22,Sell,BND,Planned retirement spending sale BND,17.6237,87.42,0.05,1540.61,Traditional IRA
+2025-02-22,Sell,SHY,Planned retirement spending sale SHY,6.6395,87.57,0.05,581.37,Taxable Brokerage
+2025-02-22,Sell,VCSH,Planned retirement spending sale VCSH,5.1007,80.93,0.05,412.75,Traditional IRA
+2025-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1192.82,Traditional IRA
+2025-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,218.81,Traditional IRA
+2025-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,689.62,Traditional IRA
+2025-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,577.8,Taxable Brokerage
+2025-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,539.94,Taxable Brokerage
+2025-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,173.91,Traditional IRA
+2025-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,374.77,Taxable Brokerage
+2025-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,341.35,Taxable Brokerage
+2025-03-22,Sell,AGG,Planned retirement spending sale AGG,24.2771,110.56,0.05,2684.03,Traditional IRA
+2025-03-22,Sell,BIL,Planned retirement spending sale BIL,3.6423,96.12,0.05,350.05,Traditional IRA
+2025-03-22,Sell,BND,Planned retirement spending sale BND,17.3064,86.95,0.05,1504.74,Traditional IRA
+2025-03-22,Sell,SHY,Planned retirement spending sale SHY,7.9779,87.4,0.05,697.22,Taxable Brokerage
+2025-03-22,Sell,VCSH,Planned retirement spending sale VCSH,5.0088,80.65,0.05,403.91,Traditional IRA
+2025-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-04-22,Sell,AGG,Planned retirement spending sale AGG,23.8401,111.14,0.05,2649.54,Traditional IRA
+2025-04-22,Sell,BIL,Planned retirement spending sale BIL,3.5768,96.28,0.05,344.32,Traditional IRA
+2025-04-22,Sell,BND,Planned retirement spending sale BND,16.9949,87.42,0.05,1485.64,Traditional IRA
+2025-04-22,Sell,SHY,Planned retirement spending sale SHY,8.7035,87.6,0.05,762.38,Taxable Brokerage
+2025-04-22,Sell,VCSH,Planned retirement spending sale VCSH,4.9187,80.94,0.05,398.07,Traditional IRA
+2025-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-05-22,Sell,AGG,Planned retirement spending sale AGG,23.411,110.53,0.05,2587.57,Traditional IRA
+2025-05-22,Sell,BIL,Planned retirement spending sale BIL,3.5124,96.17,0.05,337.74,Traditional IRA
+2025-05-22,Sell,BND,Planned retirement spending sale BND,16.689,86.96,0.05,1451.23,Traditional IRA
+2025-05-22,Sell,SHY,Planned retirement spending sale SHY,9.995,87.44,0.05,873.91,Taxable Brokerage
+2025-05-22,Sell,VCSH,Planned retirement spending sale VCSH,4.8301,80.65,0.05,389.5,Traditional IRA
+2025-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1135.18,Traditional IRA
+2025-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,207.66,Traditional IRA
+2025-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,656.65,Traditional IRA
+2025-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,593.78,Taxable Brokerage
+2025-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,525.12,Taxable Brokerage
+2025-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,165.3,Traditional IRA
+2025-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,384.94,Taxable Brokerage
+2025-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,353.56,Taxable Brokerage
+2025-06-22,Sell,AGG,Planned retirement spending sale AGG,22.9896,111.11,0.05,2554.32,Traditional IRA
+2025-06-22,Sell,BIL,Planned retirement spending sale BIL,3.4492,96.33,0.05,332.21,Traditional IRA
+2025-06-22,Sell,BND,Planned retirement spending sale BND,16.3886,87.43,0.05,1432.81,Traditional IRA
+2025-06-22,Sell,SHY,Planned retirement spending sale SHY,10.6892,87.64,0.05,936.75,Taxable Brokerage
+2025-06-22,Sell,VCSH,Planned retirement spending sale VCSH,4.7432,80.94,0.05,383.86,Traditional IRA
+2025-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-07-22,Sell,AGG,Planned retirement spending sale AGG,22.5758,110.51,0.05,2494.8,Traditional IRA
+2025-07-22,Sell,BIL,Planned retirement spending sale BIL,3.3871,96.22,0.05,325.86,Traditional IRA
+2025-07-22,Sell,BND,Planned retirement spending sale BND,16.0936,86.97,0.05,1399.61,Traditional IRA
+2025-07-22,Sell,SHY,Planned retirement spending sale SHY,11.9364,87.47,0.05,1044.03,Taxable Brokerage
+2025-07-22,Sell,VCSH,Planned retirement spending sale VCSH,4.6578,80.66,0.05,375.65,Traditional IRA
+2025-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-08-22,Sell,AGG,Planned retirement spending sale AGG,22.1694,111.09,0.05,2462.75,Traditional IRA
+2025-08-22,Sell,BIL,Planned retirement spending sale BIL,3.3261,96.38,0.05,320.52,Traditional IRA
+2025-08-22,Sell,BND,Planned retirement spending sale BND,15.8039,87.44,0.05,1381.84,Traditional IRA
+2025-08-22,Sell,SHY,Planned retirement spending sale SHY,12.5989,87.68,0.05,1104.62,Taxable Brokerage
+2025-08-22,Sell,VCSH,Planned retirement spending sale VCSH,4.574,80.95,0.05,370.22,Traditional IRA
+2025-08-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-09-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1080.39,Traditional IRA
+2025-09-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,197.08,Traditional IRA
+2025-09-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,625.31,Traditional IRA
+2025-09-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,610.13,Taxable Brokerage
+2025-09-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,504.89,Taxable Brokerage
+2025-09-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,157.09,Traditional IRA
+2025-09-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,395.34,Taxable Brokerage
+2025-09-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,366.18,Taxable Brokerage
+2025-09-22,Sell,AGG,Planned retirement spending sale AGG,21.7704,111.67,0.05,2431.05,Traditional IRA
+2025-09-22,Sell,BIL,Planned retirement spending sale BIL,3.2662,96.54,0.05,315.27,Traditional IRA
+2025-09-22,Sell,BND,Planned retirement spending sale BND,15.5195,87.91,0.05,1364.27,Traditional IRA
+2025-09-22,Sell,SHY,Planned retirement spending sale SHY,13.2516,87.88,0.05,1164.5,Taxable Brokerage
+2025-09-22,Sell,VCSH,Planned retirement spending sale VCSH,4.4917,81.24,0.05,364.86,Traditional IRA
+2025-09-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-10-22,Sell,AGG,Planned retirement spending sale AGG,21.3785,111.07,0.05,2374.46,Traditional IRA
+2025-10-22,Sell,BIL,Planned retirement spending sale BIL,3.2075,96.43,0.05,309.25,Traditional IRA
+2025-10-22,Sell,BND,Planned retirement spending sale BND,15.2401,87.45,0.05,1332.7,Traditional IRA
+2025-10-22,Sell,SHY,Planned retirement spending sale SHY,14.4401,87.71,0.05,1266.49,Taxable Brokerage
+2025-10-22,Sell,VCSH,Planned retirement spending sale VCSH,4.4108,80.96,0.05,357.05,Traditional IRA
+2025-10-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-11-22,Sell,AGG,Planned retirement spending sale AGG,20.9937,111.65,0.05,2343.9,Traditional IRA
+2025-11-22,Sell,BIL,Planned retirement spending sale BIL,3.1497,96.59,0.05,304.18,Traditional IRA
+2025-11-22,Sell,BND,Planned retirement spending sale BND,14.9658,87.92,0.05,1315.74,Traditional IRA
+2025-11-22,Sell,SHY,Planned retirement spending sale SHY,14.2749,87.92,0.05,1255.0,Taxable Brokerage
+2025-11-22,Sell,VCSH,Planned retirement spending sale VCSH,4.3314,81.25,0.05,351.88,Traditional IRA
+2025-11-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2025-12-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,1017.32,Traditional IRA
+2025-12-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,186.49,Traditional IRA
+2025-12-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,589.05,Traditional IRA
+2025-12-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,609.26,Taxable Brokerage
+2025-12-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,478.31,Taxable Brokerage
+2025-12-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,148.27,Traditional IRA
+2025-12-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,394.63,Taxable Brokerage
+2025-12-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,363.38,Taxable Brokerage
+2025-12-22,Sell,AGG,Planned retirement spending sale AGG,20.6158,111.04,0.05,2289.13,Traditional IRA
+2025-12-22,Sell,BIL,Planned retirement spending sale BIL,3.093,96.48,0.05,298.36,Traditional IRA
+2025-12-22,Sell,BND,Planned retirement spending sale BND,14.6964,87.46,0.05,1285.3,Traditional IRA
+2025-12-22,Sell,SCHD,Planned retirement spending sale SCHD,2.2778,84.68,0.05,192.83,Taxable Brokerage
+2025-12-22,Sell,SHY,Planned retirement spending sale SHY,14.0179,87.75,0.05,1230.02,Taxable Brokerage
+2025-12-22,Sell,VCSH,Planned retirement spending sale VCSH,4.2534,80.96,0.05,344.31,Traditional IRA
+2025-12-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5640,Checking
+2026-01-22,Sell,AGG,Planned retirement spending sale AGG,20.2447,111.76,0.05,2262.5,Traditional IRA
+2026-01-22,Sell,BIL,Planned retirement spending sale BIL,3.0373,96.67,0.05,293.57,Traditional IRA
+2026-01-22,Sell,BND,Planned retirement spending sale BND,14.4319,88.04,0.05,1270.53,Traditional IRA
+2026-01-22,Sell,SCHD,Planned retirement spending sale SCHD,5.1116,86.56,0.05,442.41,Taxable Brokerage
+2026-01-22,Sell,SHY,Planned retirement spending sale SHY,13.7656,88.0,0.05,1211.32,Taxable Brokerage
+2026-01-22,Sell,VCSH,Planned retirement spending sale VCSH,4.1769,81.32,0.05,339.62,Traditional IRA
+2026-01-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5820,Checking
+2026-02-22,Sell,AGG,Planned retirement spending sale AGG,19.8803,111.16,0.05,2209.84,Traditional IRA
+2026-02-22,Sell,BIL,Planned retirement spending sale BIL,2.9827,96.56,0.05,287.96,Traditional IRA
+2026-02-22,Sell,BND,Planned retirement spending sale BND,14.1721,87.58,0.05,1241.14,Traditional IRA
+2026-02-22,Sell,SCHD,Planned retirement spending sale SCHD,6.551,85.71,0.05,561.44,Taxable Brokerage
+2026-02-22,Sell,SHY,Planned retirement spending sale SHY,13.5178,87.83,0.05,1187.22,Taxable Brokerage
+2026-02-22,Sell,VCSH,Planned retirement spending sale VCSH,4.1017,81.04,0.05,332.35,Traditional IRA
+2026-02-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5820,Checking
+2026-03-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,969.36,Traditional IRA
+2026-03-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,177.04,Traditional IRA
+2026-03-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,561.57,Traditional IRA
+2026-03-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,616.97,Taxable Brokerage
+2026-03-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,454.44,Taxable Brokerage
+2026-03-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,141.03,Traditional IRA
+2026-03-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,406.53,Taxable Brokerage
+2026-03-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,378.12,Taxable Brokerage
+2026-03-22,Sell,AGG,Planned retirement spending sale AGG,19.5225,111.73,0.05,2181.2,Traditional IRA
+2026-03-22,Sell,BIL,Planned retirement spending sale BIL,2.929,96.72,0.05,283.24,Traditional IRA
+2026-03-22,Sell,BND,Planned retirement spending sale BND,13.917,88.05,0.05,1225.34,Traditional IRA
+2026-03-22,Sell,SCHD,Planned retirement spending sale SCHD,7.2673,87.27,0.05,634.17,Taxable Brokerage
+2026-03-22,Sell,SHY,Planned retirement spending sale SHY,13.2745,88.03,0.05,1168.5,Taxable Brokerage
+2026-03-22,Sell,VCSH,Planned retirement spending sale VCSH,4.0279,81.32,0.05,327.5,Traditional IRA
+2026-03-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5820,Checking
+2026-04-22,Sell,AGG,Planned retirement spending sale AGG,19.1711,112.32,0.05,2153.25,Traditional IRA
+2026-04-22,Sell,BIL,Planned retirement spending sale BIL,2.8763,96.88,0.05,278.61,Traditional IRA
+2026-04-22,Sell,BND,Planned retirement spending sale BND,13.6665,88.52,0.05,1209.71,Traditional IRA
+2026-04-22,Sell,SCHD,Planned retirement spending sale SCHD,7.9342,88.91,0.05,705.38,Taxable Brokerage
+2026-04-22,Sell,SHY,Planned retirement spending sale SHY,13.0356,88.24,0.05,1150.21,Taxable Brokerage
+2026-04-22,Sell,VCSH,Planned retirement spending sale VCSH,3.9554,81.62,0.05,322.79,Traditional IRA
+2026-04-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5820,Checking
+2026-05-22,Sell,AGG,Planned retirement spending sale AGG,18.826,111.71,0.05,2103.0,Traditional IRA
+2026-05-22,Sell,BIL,Planned retirement spending sale BIL,2.8245,96.76,0.05,273.25,Traditional IRA
+2026-05-22,Sell,BND,Planned retirement spending sale BND,13.4205,88.06,0.05,1181.76,Traditional IRA
+2026-05-22,Sell,SCHD,Planned retirement spending sale SCHD,9.3015,88.03,0.05,818.76,Taxable Brokerage
+2026-05-22,Sell,SHY,Planned retirement spending sale SHY,12.8009,88.07,0.05,1127.33,Taxable Brokerage
+2026-05-22,Sell,VCSH,Planned retirement spending sale VCSH,3.8842,81.33,0.05,315.85,Traditional IRA
+2026-05-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5820,Checking
+2026-06-19,Qualified Dividend,AGG,AGG quarterly dividend,0,0,0.0,922.55,Traditional IRA
+2026-06-19,Qualified Dividend,BIL,BIL quarterly dividend,0,0,0.0,168.01,Traditional IRA
+2026-06-19,Qualified Dividend,BND,BND quarterly dividend,0,0,0.0,534.75,Traditional IRA
+2026-06-19,Qualified Dividend,SCHD,SCHD quarterly dividend,0,0,0.0,614.26,Taxable Brokerage
+2026-06-19,Qualified Dividend,SHY,SHY quarterly dividend,0,0,0.0,431.51,Taxable Brokerage
+2026-06-19,Qualified Dividend,VCSH,VCSH quarterly dividend,0,0,0.0,134.04,Traditional IRA
+2026-06-19,Qualified Dividend,VIG,VIG quarterly dividend,0,0,0.0,417.55,Taxable Brokerage
+2026-06-19,Qualified Dividend,VTI,VTI quarterly dividend,0,0,0.0,391.63,Taxable Brokerage
+2026-06-22,Sell,AGG,Planned retirement spending sale AGG,18.4871,112.29,0.05,2075.87,Traditional IRA
+2026-06-22,Sell,BIL,Planned retirement spending sale BIL,2.7737,96.93,0.05,268.8,Traditional IRA
+2026-06-22,Sell,BND,Planned retirement spending sale BND,13.1789,88.54,0.05,1166.81,Traditional IRA
+2026-06-22,Sell,SCHD,Planned retirement spending sale SCHD,9.8972,89.68,0.05,887.53,Taxable Brokerage
+2026-06-22,Sell,SHY,Planned retirement spending sale SHY,12.5705,88.28,0.05,1109.67,Taxable Brokerage
+2026-06-22,Sell,VCSH,Planned retirement spending sale VCSH,3.8143,81.62,0.05,311.27,Traditional IRA
+2026-06-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5820,Checking
+2026-07-22,Sell,AGG,Planned retirement spending sale AGG,18.1544,111.68,0.05,2027.43,Traditional IRA
+2026-07-22,Sell,BIL,Planned retirement spending sale BIL,2.7237,96.81,0.05,263.63,Traditional IRA
+2026-07-22,Sell,BND,Planned retirement spending sale BND,12.9417,88.07,0.05,1139.73,Traditional IRA
+2026-07-22,Sell,SCHD,Planned retirement spending sale SCHD,11.2299,88.78,0.05,996.94,Taxable Brokerage
+2026-07-22,Sell,SHY,Planned retirement spending sale SHY,12.3442,88.11,0.05,1087.6,Taxable Brokerage
+2026-07-22,Sell,VCSH,Planned retirement spending sale VCSH,3.7456,81.34,0.05,304.62,Traditional IRA
+2026-07-24,Transfer,,Monthly retirement withdrawal to checking,0,0,0.0,-5820,Checking
