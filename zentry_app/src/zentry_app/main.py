@@ -504,17 +504,18 @@ def render_dashboard(persona, benchmark):  # pragma: no cover
     
     if state.positions:
         df_assets = pd.DataFrame(get_position_rows(state))
-        df_assets["Slice Label"] = df_assets["% of Account"].apply(lambda pct: f"{pct:.1f}%" if pct >= 3 else "")
+        df_assets_chart = df_assets.copy()
+        df_assets_chart["Slice Label"] = df_assets_chart["% of Account"].apply(lambda pct: f"{pct:.1f}%" if pct >= 3 else "")
         
         fig_pie = px.pie(
-            df_assets, 
+            df_assets_chart, 
             values="Market Value", 
             names="Symbol", 
             hole=0.5,
             title="Holdings Distribution by Market Value"
         )
         fig_pie.update_traces(
-            text=df_assets["Slice Label"],
+            text=df_assets_chart["Slice Label"],
             textinfo="text",
             textposition="inside",
             insidetextorientation="auto",
