@@ -605,7 +605,7 @@ def render_dashboard(persona, benchmark):  # pragma: no cover
                 df_dca = pd.DataFrame({
                     "Date": state.history_series.index,
                     "Portfolio Value": state.history_series.values,
-                    "Cumulative Net Contributions": cumulative_contrib.reindex(state.history_series.index).fillna(method="ffill").fillna(0.0).values
+                    "Cumulative Net Contributions": cumulative_contrib.reindex(state.history_series.index).ffill().fillna(0.0).values
                 })
                 
                 fig_dca = px.line(df_dca, x="Date", y=["Portfolio Value", "Cumulative Net Contributions"])
