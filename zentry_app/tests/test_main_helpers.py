@@ -34,14 +34,12 @@ def test_get_app_version_reads_static_file_and_falls_back(tmp_path):
     assert main.get_app_version(version_file) == "v0.0.0"
 
 
-def test_is_dashboard_page_url_handles_navigation_paths():
-    assert main.is_dashboard_page_url("")
-    assert main.is_dashboard_page_url("https://zentry.streamlit.app/")
-    assert main.is_dashboard_page_url("https://zentry.streamlit.app/dashboard")
-    assert main.is_dashboard_page_url("https://zentry.streamlit.app/Dashboard")
-    assert not main.is_dashboard_page_url("https://zentry.streamlit.app/upload")
-    assert not main.is_dashboard_page_url("https://zentry.streamlit.app/data-and-assumptions")
-    assert not main.is_dashboard_page_url("https://zentry.streamlit.app/settings")
+def test_is_dashboard_page_uses_app_route_identity():
+    assert main.is_dashboard_page(SimpleNamespace(url_path=main.DASHBOARD_PAGE_PATH))
+    assert not main.is_dashboard_page(SimpleNamespace(url_path=main.UPLOAD_PAGE_PATH))
+    assert not main.is_dashboard_page(SimpleNamespace(url_path=main.ASSUMPTIONS_PAGE_PATH))
+    assert not main.is_dashboard_page(SimpleNamespace(url_path=main.SETTINGS_PAGE_PATH))
+    assert not main.is_dashboard_page(SimpleNamespace())
 
 
 def test_downloadable_templates_match_current_scrubber_schema():

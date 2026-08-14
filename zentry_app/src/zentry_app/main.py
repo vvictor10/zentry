@@ -5,7 +5,6 @@ import hashlib
 import io
 import json
 import html
-from urllib.parse import urlparse
 import streamlit.components.v1 as components
 
 # Dynamically add the sibling modules to the Python path
@@ -68,6 +67,11 @@ DISCLOSURE_POINTS = [
     "Tax, retirement, and scenario charts use simplifying assumptions and should be read as estimates or rules of thumb.",
 ]
 
+DASHBOARD_PAGE_PATH = "dashboard"
+UPLOAD_PAGE_PATH = "upload"
+ASSUMPTIONS_PAGE_PATH = "data-and-assumptions"
+SETTINGS_PAGE_PATH = "settings"
+
 def get_app_version(version_path=None):
     version_path = version_path or os.path.join(os.path.dirname(__file__), "VERSION")
     try:
@@ -77,14 +81,8 @@ def get_app_version(version_path=None):
         return "v0.0.0"
     return version or "v0.0.0"
 
-def is_dashboard_page_url(url):
-    if not url:
-        return True
-    path = urlparse(str(url)).path.strip("/")
-    if not path:
-        return True
-    slug = path.rsplit("/", 1)[-1].lower().replace("_", "-")
-    return slug == "dashboard"
+def is_dashboard_page(page):
+    return getattr(page, "url_path", None) == DASHBOARD_PAGE_PATH
 
 @st.cache_resource(show_spinner="Starting analytics engine...")
 def get_orchestrator():  # pragma: no cover
@@ -169,10 +167,10 @@ def load_persona_data(_orchestrator, persona_name: str) -> pa.Table:  # pragma: 
         ])
         return pa.Table.from_arrays([[]]*5, schema=schema)
 
-def render_sidebar():  # pragma: no cover
+def render_sidebar(selected_page):  # pragma: no cover
     """Renders the left navigation and persona picker."""
     with st.sidebar:
-        dashboard_controls_enabled = is_dashboard_page_url(getattr(st.context, "url", ""))
+        dashboard_controls_enabled = is_dashboard_page(selected_page)
 
         if dashboard_controls_enabled and st.query_params.get("clear_uploaded") == "1":
             clear_uploaded_data()
@@ -1330,15 +1328,25 @@ def main():  # pragma: no cover
     if os.path.exists(logo_path):
         st.logo(logo_path, size="large")
     
-    persona, benchmark = render_sidebar()
-    
     # Lambda wrapper to pass arguments to the dashboard page
-    dashboard_page = st.Page(lambda: render_dashboard(persona, benchmark), title="Dashboard", icon="📊", default=True)
-    upload_page = st.Page(render_upload, title="Upload", icon="☁️")
-    assumptions_page = st.Page(render_data_assumptions, title="Data & Assumptions", icon="ℹ️")
-    settings_page = st.Page(render_settings, title="Settings", icon="⚙️")
+    dashboard_page = st.Page(
+        lambda: render_dashboard(persona, benchmark),
+        title="Dashboard",
+        icon="📊",
+        url_path=DASHBOARD_PAGE_PATH,
+        default=True,
+    )
+    upload_page = st.Page(render_upload, title="Upload", icon="☁️", url_path=UPLOAD_PAGE_PATH)
+    assumptions_page = st.Page(
+        render_data_assumptions,
+        title="Data & Assumptions",
+        icon="ℹ️",
+        url_path=ASSUMPTIONS_PAGE_PATH,
+    )
+    settings_page = st.Page(render_settings, title="Settings", icon="⚙️", url_path=SETTINGS_PAGE_PATH)
     
     pg = st.navigation([dashboard_page, upload_page, assumptions_page, settings_page])
+    persona, benchmark = render_sidebar(pg)
     pg.run()
 
 if __name__ == "__main__":  # pragma: no cover
