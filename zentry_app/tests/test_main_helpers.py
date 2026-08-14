@@ -34,14 +34,6 @@ def test_get_app_version_reads_static_file_and_falls_back(tmp_path):
     assert main.get_app_version(version_file) == "v0.0.0"
 
 
-def test_is_dashboard_page_uses_app_route_identity():
-    assert main.is_dashboard_page(SimpleNamespace(url_path=main.DASHBOARD_PAGE_PATH))
-    assert not main.is_dashboard_page(SimpleNamespace(url_path=main.UPLOAD_PAGE_PATH))
-    assert not main.is_dashboard_page(SimpleNamespace(url_path=main.ASSUMPTIONS_PAGE_PATH))
-    assert not main.is_dashboard_page(SimpleNamespace(url_path=main.SETTINGS_PAGE_PATH))
-    assert not main.is_dashboard_page(SimpleNamespace())
-
-
 def test_downloadable_templates_match_current_scrubber_schema():
     template_dir = os.path.join(os.path.dirname(main.__file__), "assets", "templates")
     holdings = read_broker_csv(os.path.join(template_dir, "template_current_holdings.csv"))

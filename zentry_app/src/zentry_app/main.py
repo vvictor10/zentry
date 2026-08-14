@@ -71,6 +71,18 @@ DASHBOARD_PAGE_PATH = "dashboard"
 UPLOAD_PAGE_PATH = "upload"
 ASSUMPTIONS_PAGE_PATH = "data-and-assumptions"
 SETTINGS_PAGE_PATH = "settings"
+PERSONA_OPTIONS = [
+    "The 'FIRE' Accumulator",
+    "The Yield Architect",
+    "The Decumulator",
+    "The Active Alpha Seeker",
+]
+PERSONA_CAPTIONS = [
+    "Aggressively building wealth for the future.",
+    "Maximizing passive income and dividend yield.",
+    "Safely spending wealth without running out.",
+    "Actively trading to beat the market.",
+]
 
 def get_app_version(version_path=None):
     version_path = version_path or os.path.join(os.path.dirname(__file__), "VERSION")
@@ -80,9 +92,6 @@ def get_app_version(version_path=None):
     except FileNotFoundError:
         return "v0.0.0"
     return version or "v0.0.0"
-
-def is_dashboard_page(page):
-    return getattr(page, "url_path", None) == DASHBOARD_PAGE_PATH
 
 @st.cache_resource(show_spinner="Starting analytics engine...")
 def get_orchestrator():  # pragma: no cover
@@ -167,12 +176,10 @@ def load_persona_data(_orchestrator, persona_name: str) -> pa.Table:  # pragma: 
         ])
         return pa.Table.from_arrays([[]]*5, schema=schema)
 
-def render_sidebar(selected_page):  # pragma: no cover
+def render_sidebar():  # pragma: no cover
     """Renders the left navigation and persona picker."""
     with st.sidebar:
-        dashboard_controls_enabled = is_dashboard_page(selected_page)
-
-        if dashboard_controls_enabled and st.query_params.get("clear_uploaded") == "1":
+        if st.query_params.get("clear_uploaded") == "1":
             clear_uploaded_data()
             st.query_params.clear()
             st.rerun()
@@ -187,37 +194,21 @@ def render_sidebar(selected_page):  # pragma: no cover
                 f"<style>{get_uploaded_data_badge_css()}</style>",
                 unsafe_allow_html=True,
             )
-            badge_help = upload_name if dashboard_controls_enabled else "Open Dashboard to clear uploaded data."
             if st.button(
                 get_uploaded_data_badge_label(),
                 key="clear_uploaded_data_badge",
-                help=badge_help,
-                disabled=not dashboard_controls_enabled,
+                help=upload_name,
             ):
                 clear_uploaded_data()
                 st.rerun()
         
         persona = st.radio(
             "Investor Persona",
-            [
-                "The 'FIRE' Accumulator", 
-                "The Yield Architect", 
-                "The Decumulator", 
-                "The Active Alpha Seeker"
-            ],
-            captions=[
-                "Aggressively building wealth for the future.", 
-                "Maximizing passive income and dividend yield.", 
-                "Safely spending wealth without running out.",
-                "Actively trading to beat the market."
-            ],
-            help=(
-                "Your persona dictates the specific analytics and behavioral metrics shown on the dashboard."
-                if dashboard_controls_enabled
-                else "Open Dashboard to change investor persona."
-            ),
+            PERSONA_OPTIONS,
+            captions=PERSONA_CAPTIONS,
+            help="Your persona dictates the specific analytics and behavioral metrics shown on the dashboard.",
+            key="selected_persona",
             label_visibility="collapsed",
-            disabled=not dashboard_controls_enabled,
         )
                 
         st.write("") # Tiny spacer
@@ -225,9 +216,11 @@ def render_sidebar(selected_page):  # pragma: no cover
         benchmark_options = get_benchmark_options(reference_provider)
         st.markdown("<div class='zentry-sidebar-section-title'>Baseline Benchmark</div>", unsafe_allow_html=True)
         benchmark = st.radio(
-            "Baseline Benchmark", 
+            "Baseline Benchmark",
             benchmark_options,
-            label_visibility="collapsed"
+            help="The baseline benchmark is used to compare portfolio outcomes against a broad market reference.",
+            key="selected_benchmark",
+            label_visibility="collapsed",
         )
 
         st.write("")
@@ -1328,6 +1321,8 @@ def main():  # pragma: no cover
     if os.path.exists(logo_path):
         st.logo(logo_path, size="large")
     
+    persona, benchmark = render_sidebar()
+    
     # Lambda wrapper to pass arguments to the dashboard page
     dashboard_page = st.Page(
         lambda: render_dashboard(persona, benchmark),
@@ -1346,7 +1341,6 @@ def main():  # pragma: no cover
     settings_page = st.Page(render_settings, title="Settings", icon="⚙️", url_path=SETTINGS_PAGE_PATH)
     
     pg = st.navigation([dashboard_page, upload_page, assumptions_page, settings_page])
-    persona, benchmark = render_sidebar(pg)
     pg.run()
 
 if __name__ == "__main__":  # pragma: no cover
