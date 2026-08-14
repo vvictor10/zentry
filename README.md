@@ -29,11 +29,7 @@ That means the app can answer more useful questions:
 
 ## Live Demo
 
-If this project is deployed on Streamlit Community Cloud, add the public URL here:
-
-```text
-https://your-streamlit-app-url.streamlit.app
-```
+[https://zentry.streamlit.app/](https://zentry.streamlit.app/)
 
 The app works with built-in persona mock data when demo files are present, and it also supports user-uploaded CSVs.
 
